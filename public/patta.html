@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>శ్రీ వేద సభాలు పరీక్షలు 2025 - Patta Marks Entry</title>
+    <link rel="icon" type="image/png" href="notebook-pen.png">
+    <style>
+        /* ================================
+           Patta Marks Entry Page Styles
+           ================================ */
+        
+        /* Base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        /* Main container */
+        .patta-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* Header */
+        .patta-header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 25px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .patta-header h1 {
+            font-size: 28px;
+            color: white;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+        
+        .patta-header p {
+            font-size: 18px;
+            color: rgba(255, 255, 255, 0.9);
+            font-weight: 500;
+        }
+        
+        /* Tabs */
+
+        /* .tab-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+} */
+
+.tab-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            background: #f8f9fa;
+            padding: 10px 0;
+            margin-bottom: 8px;
+            gap: 5px;
+        }
+
+.tab-button {
+    padding: 10px 20px;
+    background-color: #f2f2f2;
+    border: none;
+    border-radius: 6px 6px 0 0;
+    cursor: pointer;
+    font-size: 14px;
+    color: #333;
+    transition: background-color 0.3s;
+}
+
+.tab-button.active {
+    background-color: #4a90e2;
+    color: white;
+}
+
+.tab-button:hover {
+    background-color: #c62884;
+    color: white;
+}
+
+.tab-content {
+    display: none;
+    width: 100%;
+}
+        /* .tab-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            background: #f8f9fa;
+            border-bottom: 1px solid #dee2e6;
+            padding: 10px 0;
+            margin-bottom: 20px;
+            gap: 5px;
+            border-radius: 8px;
+        } */
+        
+        /* .tab-button {
+            background: #fff;
+            border: 1px solid #dee2e6;
+            padding: 10px 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 500;
+            border-radius: 4px;
+            color: #495057;
+        }
+        
+        .tab-button:hover {
+            background: #e9ecef;
+            border-color: #adb5bd;
+        }
+        
+        .patta-tab-active {
+            background: #3498db;
+            color: white;
+            border-color: #3498db;
+        } */
+        
+        /* Form container */
+        .patta-form-container {
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            margin-top: 0;
+        }
+        
+        .patta-form {
+            width: 100%;
+        }
+        
+        /* Form sections */
+        .patta-form-section {
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border: 1px solid #e9ecef;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+        }
+        
+        .patta-form-section-title {
+            font-size: 18px;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #3498db;
+            font-weight: 600;
+        }
+        
+        /* Form rows - 2 column layout */
+        .patta-form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 15px;
+            align-items: start;
+        }
+        
+        /* Form groups */
+        .patta-form-group {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .patta-form-label {
+            font-weight: 600;
+            margin-bottom: 8px;
+            font-size: 14px;
+            color: #2c3e50;
+        }
+        
+        /* Required field indicator */
+        .patta-required::after {
+            content: " *";
+            color: #e74c3c;
+        }
+        
+        /* Form inputs */
+        .patta-form-input {
+            padding: 10px 12px;
+            border: 1px solid #dcdfe6;
+            border-radius: 4px;
+            font-size: 14px;
+            width: 100%;
+            box-sizing: border-box;
+            transition: all 0.3s ease;
+            background: #fff;
+        }
+        
+        .patta-form-input:focus {
+            border-color: #3498db;
+            outline: none;
+            box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.1);
+        }
+        
+        .patta-form-select {
+            padding: 10px 12px;
+            border: 1px solid #dcdfe6;
+            border-radius: 4px;
+            font-size: 14px;
+            width: 100%;
+            box-sizing: border-box;
+            background-color: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .patta-form-select:focus {
+            border-color: #3498db;
+            outline: none;
+            box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.1);
+        }
+        
+        .patta-form-select:disabled {
+            background-color: #f8f9fa;
+            cursor: not-allowed;
+            opacity: 0.7;
+        }
+        
+        /* Readonly fields */
+        .patta-readonly-field {
+            background-color: #f8f9fa;
+            color: #6c757d;
+            cursor: not-allowed;
+        }
+        
+        /* Radio group */
+        .patta-radio-group {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 4px;
+            border: 1px solid #e9ecef;
+        }
+        
+        .patta-radio-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 10px;
+            margin-top: 8px;
+        }
+        
+        .patta-radio-option {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 10px;
+            background: white;
+            border-radius: 3px;
+            border: 1px solid #e9ecef;
+            transition: all 0.2s ease;
+        }
+        
+        .patta-radio-option:hover {
+            background: #e3f2fd;
+            border-color: #3498db;
+        }
+        
+        .patta-radio-option input[type="radio"] {
+            margin: 0;
+            cursor: pointer;
+        }
+        
+        .patta-radio-option label {
+            cursor: pointer;
+            font-weight: normal;
+            margin-bottom: 0;
+            color: #2c3e50;
+            font-size: 14px;
+        }
+        
+        /* Textarea */
+        .patta-form-textarea {
+            padding: 10px 12px;
+            border: 1px solid #dcdfe6;
+            border-radius: 4px;
+            font-size: 14px;
+            width: 100%;
+            box-sizing: border-box;
+            resize: vertical;
+            min-height: 80px;
+            font-family: inherit;
+            transition: all 0.3s ease;
+        }
+        
+        .patta-form-textarea:focus {
+            border-color: #3498db;
+            outline: none;
+            box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.1);
+        }
+        
+        /* Full width form groups */
+        .patta-form-group-full {
+            grid-column: 1 / -1;
+        }
+        
+        /* Form footer */
+        .patta-form-footer {
+            text-align: center;
+            margin-top: 25px;
+            padding-top: 20px;
+            border-top: 1px solid #e9ecef;
+        }
+        
+        /* Buttons */
+        .patta-btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 12px 30px;
+            font-size: 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin: 0 10px;
+            transition: all 0.3s ease;
+            font-weight: 600;
+            min-width: 120px;
+        }
+        
+        .patta-btn:hover {
+            background: #2980b9;
+        }
+        
+        .patta-btn-reset {
+            background: #95a5a6;
+        }
+        
+        .patta-btn-reset:hover {
+            background: #7f8c8d;
+        }
+        
+        /* Messages */
+        .patta-success-message {
+            background: #d4edda;
+            color: #155724;
+            padding: 12px 15px;
+            border-radius: 4px;
+            margin-top: 15px;
+            border: 1px solid #c3e6cb;
+            text-align: center;
+            font-weight: 500;
+        }
+        
+        .patta-error-message {
+            color: #e74c3c;
+            font-size: 13px;
+            margin-top: 5px;
+            font-weight: 500;
+        }
+        
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .patta-container {
+                margin: 10px;
+            }
+            
+            .patta-form-container {
+                padding: 20px;
+            }
+            
+            .patta-form-row {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+            
+            .patta-form-section {
+                padding: 20px 15px;
+            }
+            
+            .patta-tab-container {
+                flex-direction: column;
+            }
+            
+            .tab-button {
+                min-width: auto;
+                padding: 12px 20px;
+            }
+            
+            .patta-radio-options {
+                grid-template-columns: 1fr;
+            }
+            
+            .patta-btn {
+                display: block;
+                width: 100%;
+                margin: 5px 0;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .patta-form-section-title {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="tab-container">
+        <button class="tab-button" onclick="window.location.href='index.html'">Home</button>
+        <button class="tab-button" onclick="window.location.href='submit-marks.html'">Submit Marks</button>
+        <button class="tab-button active">Patta Marks</button>
+        <button class="tab-button" onclick="window.location.href='fetch-student.html'">Fetch Student Data</button>
+        <button class="tab-button" onclick="window.location.href='patta-list.html'">Patta List Students</button>
+        <button class="tab-button" onclick="window.location.href='register-student.html'">Register Student</button>
+        <button class="tab-button" onclick="window.location.href='assign-students.html'">Assign Students</button>
+        <button class="tab-button" onclick="window.location.href='admin-actions.html'">Admin Actions</button>
+        <button class="tab-button" onclick="window.location.href='view-logs.html'">View Logs</button>
+    </div>
+
+    <div class="patta-container">
+        <!-- Header -->
+        <!-- <header class="patta-header">
+            <h1>శ్రీ వేద సభాలు పరీక్షలు 2025</h1>
+            <p>Patta Marks Entry</p>
+        </header> -->
+
+        <!-- Tabs -->
+
+        <!-- Form container -->
+        <div class="patta-form-container">
+            <form id="pattaMarksForm" class="patta-form">
+                <!-- Exam Details Section 1 -->
+                <div class="patta-form-section">
+                    <h2 class="patta-form-section-title">పరీక్ష వివరాలు / Exam Details</h2>
+
+                    <div class="patta-form-row">
+                        <div class="patta-form-group">
+                            <label class="patta-form-label patta-required" for="examEvent">పరీక్ష ఈవెంట్ / Exam Event</label>
+                            <select class="patta-form-select" id="examEvent" name="examEvent" required>
+                                <option value="">Select Exam Event</option>
+                                <option value="1">2025 - Hyderabad (Annual)</option>
+                                <option value="2">2025 - Vijayawada (Special)</option>
+                            </select>
+                        </div>
+
+                        <div class="patta-form-group">
+                            <label class="patta-form-label patta-required" for="vidhyarthiSankhya">విద్యార్థి సంఖ్య / Vidhyarthi Sankhya</label>
+                            <input type="text" class="patta-form-input" id="vidhyarthiSankhya" name="vidhyarthiSankhya" required>
+                            <div class="patta-error-message" id="studentError"></div>
+                        </div>
+                    </div>
+
+                    <div class="patta-form-row">
+                        <div class="patta-form-group">
+                            <label class="patta-form-label" for="studentName">విద్యార్థి పేరు / Student Name</label>
+                            <input type="text" class="patta-form-input patta-readonly-field" id="studentName" name="studentName" readonly>
+                        </div>
+
+                        <div class="patta-form-group">
+                            <label class="patta-form-label patta-required" for="pattaDate">పట్ట తేదీ / Patta Date</label>
+                            <input type="date" class="patta-form-input" id="pattaDate" name="pattaDate" required>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vedam & Sakha Section -->
+                <div class="patta-form-section">
+                    <h2 class="patta-form-section-title">వేదం & శాఖ / Vedam & Sakha</h2>
+
+                    <div class="patta-form-row">
+                        <div class="patta-form-group">
+                            <label class="patta-form-label patta-required" for="vedam">వేదం / Vedam</label>
+                            <select class="patta-form-select" id="vedam" name="vedam" required>
+                                <option value="">Select Vedam</option>
+                                <option value="1">Rig Veda</option>
+                                <option value="2">Shukla Yajurveda</option>
+                                <option value="3">Krishna Yajurveda</option>
+                                <option value="4">Sama Veda</option>
+                                <option value="5">Atharva Veda</option>
+                            </select>
+                        </div>
+
+                        <div class="patta-form-group">
+                            <label class="patta-form-label patta-required" for="sakha">శాఖ / Sakha</label>
+                            <select class="patta-form-select" id="sakha" name="sakha" required disabled>
+                                <option value="">Select Sakha</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exam Details Section 2 -->
+                <div class="patta-form-section">
+                    <h2 class="patta-form-section-title">పరీక్ష వివరాలు / Exam Details</h2>
+
+                    <div class="patta-form-group patta-form-group-full">
+                        <label class="patta-form-label patta-required">పరీక్ష రకం / Exam Type</label>
+                        <div class="patta-radio-group">
+                            <div class="patta-radio-options" id="examTypeOptions">
+                                <p>Please select Vedam and Sakha first</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="patta-form-row">
+                        <div class="patta-form-group">
+                            <label class="patta-form-label patta-required" for="pattaPercentage">పట్ట శాతం / Patta Percentage</label>
+                            <input type="number" class="patta-form-input" id="pattaPercentage" name="pattaPercentage" min="0" max="100" step="0.01" required>
+                        </div>
+
+                        <div class="patta-form-group">
+                            <label class="patta-form-label" for="sreni">శ్రేణి / Sreni</label>
+                            <input type="text" class="patta-form-input patta-readonly-field" id="sreni" name="sreni" readonly>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Other Details Section -->
+                <div class="patta-form-section">
+                    <h2 class="patta-form-section-title">ఇతర వివరాలు / Other Details</h2>
+
+                    <div class="patta-form-group patta-form-group-full">
+                        <label class="patta-form-label" for="remarks">Remarks</label>
+                        <textarea class="patta-form-textarea" id="remarks" name="remarks" rows="3"></textarea>
+                    </div>
+                </div>
+
+                <!-- Form Footer -->
+                <div class="patta-form-footer">
+                    <button type="submit" class="patta-btn" id="submitBtn">Submit</button>
+                    <button type="reset" class="patta-btn patta-btn-reset">Reset</button>
+                </div>
+
+                <div class="patta-success-message" id="successMessage" style="display: none;"></div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // DOM elements
+            const examEventSelect = document.getElementById('examEvent');
+            const vidhyarthiSankhyaInput = document.getElementById('vidhyarthiSankhya');
+            const studentNameInput = document.getElementById('studentName');
+            const vedamSelect = document.getElementById('vedam');
+            const sakhaSelect = document.getElementById('sakha');
+            const pattaPercentageInput = document.getElementById('pattaPercentage');
+            const sreniInput = document.getElementById('sreni');
+            const form = document.getElementById('pattaMarksForm');
+            const studentError = document.getElementById('studentError');
+            const successMessage = document.getElementById('successMessage');
+            const examTypeOptions = document.getElementById('examTypeOptions');
+            const submitBtn = document.getElementById('submitBtn');
+
+            // Initialize the form
+            initializeForm();
+
+            // Event listeners
+            vidhyarthiSankhyaInput.addEventListener('blur', fetchStudentDetails);
+            vedamSelect.addEventListener('change', updateSakhaOptions);
+            sakhaSelect.addEventListener('change', fetchExamTypes);
+            pattaPercentageInput.addEventListener('input', calculateSreni);
+            form.addEventListener('reset', resetForm);
+            form.addEventListener('submit', handleSubmit);
+
+            // Initialize form with data
+            function initializeForm() {
+                // Set today's date as default
+                const today = new Date().toISOString().split('T')[0];
+                document.getElementById('pattaDate').value = today;
+
+                // Populate exam events
+                fetchExamEvents();
+
+                // Populate Vedam dropdown
+                populateVedamDropdown();
+            }
+
+            // Reset form function
+            function resetForm() {
+                // Clear error messages
+                studentError.textContent = '';
+                successMessage.style.display = 'none';
+
+                // Re-initialize form after browser reset completes
+                setTimeout(function () {
+                    // Set today's date as default
+                    const today = new Date().toISOString().split('T')[0];
+                    document.getElementById('pattaDate').value = today;
+
+                    // Clear student name
+                    studentNameInput.value = '';
+
+                    // Reset dependent fields
+                    sakhaSelect.disabled = true;
+                    sakhaSelect.innerHTML = '<option value="">Select Sakha</option>';
+                    examTypeOptions.innerHTML = '<p>Please select Vedam and Sakha first</p>';
+                    sreniInput.value = '';
+                }, 0);
+            }
+
+            // Fetch exam events from API
+            function fetchExamEvents() {
+                fetch('/api/events')
+                    .then(response => {
+                        if (!response.ok) {
+                            throw new Error('Failed to fetch events');
+                        }
+                        return response.json();
+                    })
+                    .then(events => {
+                        examEventSelect.innerHTML = '<option value="">Select Exam Event</option>';
+                        events.forEach(event => {
+                            const option = document.createElement('option');
+                            option.value = event.event_id;
+                            option.textContent = `${event.year} - ${event.location} (${event.event_type_name})`;
+                            examEventSelect.appendChild(option);
+                        });
+                    })
+                    .catch(error => {
+                        console.error('Error fetching exam events:', error);
+                        examEventSelect.innerHTML = '<option value="">Error loading events</option>';
+                    });
+            }
+
+            // Populate Vedam dropdown
+            function populateVedamDropdown() {
+                fetch('/api/vedams')
+                    .then(response => {
+                        if (!response.ok) {
+                            throw new Error('Failed to fetch vedams');
+                        }
+                        return response.json();
+                    })
+                    .then(vedams => {
+                        vedamSelect.innerHTML = '<option value="">Select Vedam</option>';
+                        vedams.forEach(vedam => {
+                            const option = document.createElement('option');
+                            option.value = vedam.vedam_id;
+                            option.textContent = vedam.vedam;
+                            vedamSelect.appendChild(option);
+                        });
+                    })
+                    .catch(error => {
+                        console.error('Error fetching vedams:', error);
+                        // Fallback to static data if API fails
+                        const vedamData = [
+                            { vedam_id: '1', vedam: 'Rig Veda' },
+                            { vedam_id: '2', vedam: 'Shukla Yajurveda' },
+                            { vedam_id: '3', vedam: 'Krishna Yajurveda' },
+                            { vedam_id: '4', vedam: 'Sama Veda' },
+                            { vedam_id: '5', vedam: 'Atharva Veda' }
+                        ];
+
+                        vedamSelect.innerHTML = '<option value="">Select Vedam</option>';
+                        vedamData.forEach(vedam => {
+                            const option = document.createElement('option');
+                            option.value = vedam.vedam_id;
+                            option.textContent = vedam.vedam;
+                            vedamSelect.appendChild(option);
+                        });
+                    });
+            }
+
+            // Update Sakha options based on selected Vedam
+            function updateSakhaOptions() {
+                const vedamId = vedamSelect.value;
+                const vedamName = vedamSelect.options[vedamSelect.selectedIndex].text;
+
+                if (vedamId) {
+                    sakhaSelect.disabled = false;
+                    sakhaSelect.innerHTML = '<option value="">Loading sakhas...</option>';
+
+                    // Try multiple approaches to fetch sakhas
+                    const endpointsToTry = [
+                        `/api/sakhas/${vedamId}`,
+                        `/api/sakhas-by-vedam/${encodeURIComponent(vedamName)}`,
+                        `/api/answer_sheets/${vedamId}`
+                    ];
+
+                    let triedEndpoints = 0;
+
+                    const tryNextEndpoint = () => {
+                        if (triedEndpoints >= endpointsToTry.length) {
+                            // Final fallback - use hardcoded sakhas based on vedam
+                            useHardcodedSakhas(vedamId, vedamName);
+                            return;
+                        }
+
+                        const endpoint = endpointsToTry[triedEndpoints];
+                        triedEndpoints++;
+
+                        fetch(endpoint)
+                            .then(response => {
+                                if (!response.ok) {
+                                    throw new Error(`HTTP error! status: ${response.status}`);
+                                }
+                                return response.json();
+                            })
+                            .then(data => {
+                                let sakhas = [];
+
+                                if (endpoint.includes('/api/sakhas')) {
+                                    // Direct sakha endpoint
+                                    sakhas = data.map(item => ({
+                                        sakha_id: item.sakha_id || item.ID,
+                                        sakha_name: item.sakha_name || item.ShakhaName
+                                    })).filter(s => s.sakha_id && s.sakha_name);
+                                } else {
+                                    // Answer sheets endpoint
+                                    sakhas = [...new Set(data.map(item => ({
+                                        sakha_id: item.sakha_id || item.ID, // Fallback to ID if available
+                                        sakha_name: item.sakha || item.ShakhaName
+                                    })))].filter(s => s.sakha_name);
+                                }
+
+                                if (sakhas.length > 0) {
+                                    populateSakhaDropdown(sakhas);
+                                } else {
+                                    throw new Error('No sakhas found in response');
+                                }
+                            })
+                            .catch(error => {
+                                console.error(`Error fetching from ${endpoint}:`, error);
+                                tryNextEndpoint();
+                            });
+                    };
+
+                    tryNextEndpoint();
+                } else {
+                    sakhaSelect.disabled = true;
+                    sakhaSelect.innerHTML = '<option value="">Select Sakha</option>';
+                    examTypeOptions.innerHTML = '<p>Please select Vedam and Sakha first</p>';
+                }
+            }
+
+            function useHardcodedSakhas(vedamId, vedamName) {
+                const vedamSakhaMap = {
+                    '1': [
+                        { sakha_id: '1', sakha_name: 'Sakala' },
+                        { sakha_id: '2', sakha_name: 'Baṣkala' },
+                        { sakha_id: '11', sakha_name: 'Rukh' }
+                    ],
+                    '2': [
+                        { sakha_id: '3', sakha_name: 'Madhyandina' },
+                        { sakha_id: '4', sakha_name: 'Kānva' }
+                    ],
+                    '3': [
+                        { sakha_id: '5', sakha_name: 'Taittiriya' },
+                        { sakha_id: '6', sakha_name: 'Maitrayani' }
+                    ],
+                    '4': [
+                        { sakha_id: '7', sakha_name: 'Kauthuma' },
+                        { sakha_id: '8', sakha_name: 'Ranayaniya' },
+                        { sakha_id: '9', sakha_name: 'Jaiminiya' }
+                    ],
+                    '5': [
+                        { sakha_id: '10', sakha_name: 'Shaunaka' }
+                    ]
+                };
+
+                const sakhas = vedamSakhaMap[vedamId] || [];
+                populateSakhaDropdown(sakhas);
+            }
+
+            function populateSakhaDropdown(sakhas) {
+                sakhaSelect.innerHTML = '<option value="">Select Sakha</option>';
+
+                if (sakhas.length === 0) {
+                    sakhaSelect.innerHTML = '<option value="">No sakhas found</option>';
+                    examTypeOptions.innerHTML = '<p>No sakhas available for this vedam</p>';
+                    return;
+                }
+
+                sakhas.forEach(sakha => {
+                    const option = document.createElement('option');
+                    option.value = sakha.sakha_id; // Use sakha_id as value
+                    option.textContent = sakha.sakha_name;
+                    sakhaSelect.appendChild(option);
+                });
+
+                examTypeOptions.innerHTML = '<p>Please select a Sakha</p>';
+            }
+
+            // Fetch exam types based on selected Vedam and Sakha
+            function fetchExamTypes() {
+                const vedamId = vedamSelect.value;
+                const vedamName = vedamSelect.options[vedamSelect.selectedIndex].text;
+                const sakha = sakhaSelect.value;
+
+                if (!vedamId || !sakha) {
+                    examTypeOptions.innerHTML = '<p>Please select Vedam and Sakha first</p>';
+                    return;
+                }
+
+                examTypeOptions.innerHTML = '<p>Loading exam types...</p>';
+
+                const endpointsToTry = [
+                    `/api/exam-types/${vedamId}/${encodeURIComponent(sakha)}`,
+                    `/api/exam-types/${encodeURIComponent(vedamName)}/${encodeURIComponent(sakha)}`,
+                    `/api/answer_sheets/${vedamId}`,
+                    `/api/answer_sheets/${encodeURIComponent(vedamName)}`
+                ];
+
+                let triedEndpoints = 0;
+
+                const tryNextEndpoint = () => {
+                    if (triedEndpoints >= endpointsToTry.length) {
+                        // Final fallback - use hardcoded exam types
+                        useHardcodedExamTypes(vedamId, vedamName, sakha);
+                        return;
+                    }
+
+                    const endpoint = endpointsToTry[triedEndpoints];
+                    triedEndpoints++;
+
+                    fetch(endpoint)
+                        .then(response => {
+                            if (!response.ok) {
+                                throw new Error(`HTTP error! status: ${response.status}`);
+                            }
+                            return response.json();
+                        })
+                        .then(data => {
+                            console.log('Exam types API response from', endpoint, ':', data);
+
+                            let examTypes = [];
+
+                            if (Array.isArray(data)) {
+                                if (data.length > 0 && data[0].exam_type) {
+                                    // Direct exam types array
+                                    examTypes = data.map(item => item.exam_type).filter(t => t);
+                                } else if (data.length > 0 && data[0].name) {
+                                    // Answer sheets format with name field
+                                    examTypes = data.map(item => {
+                                        const name = item.name || '';
+                                        return name.split(' (')[0]; // Remove sakha part from name
+                                    }).filter(t => t);
+                                } else {
+                                    // Try to find exam_type in any property
+                                    data.forEach(item => {
+                                        if (item.exam_type) examTypes.push(item.exam_type);
+                                        if (item.name) {
+                                            const examType = item.name.split(' (')[0];
+                                            examTypes.push(examType);
+                                        }
+                                    });
+                                    examTypes = [...new Set(examTypes)]; // Remove duplicates
+                                }
+                            }
+
+                            if (examTypes.length > 0) {
+                                populateExamTypes(examTypes);
+                            } else {
+                                throw new Error('No exam types found in response');
+                            }
+                        })
+                        .catch(error => {
+                            console.error(`Error fetching from ${endpoint}:`, error);
+                            tryNextEndpoint();
+                        });
+                };
+
+                tryNextEndpoint();
+            }
+
+            function useHardcodedExamTypes(vedamId, vedamName, sakha) {
+                const examTypes = [
+                    'Samhita', 'Brahmanam', 'Mulantham', 'Kramantham', 'Votti_Kramam',
+                    'Jata', 'Ghana', 'Jata+Ghana', 'Satapatha_Brahmanam', 'Kramantham+Sata',
+                    'Purva Archikam', 'Uttara Archikam', 'Mottam'
+                ];
+
+                populateExamTypes(examTypes);
+            }
+
+            function populateExamTypes(examTypes) {
+                examTypeOptions.innerHTML = '';
+
+                if (examTypes.length === 0) {
+                    examTypeOptions.innerHTML = '<p>No exam types found for this combination</p>';
+                    return;
+                }
+
+                examTypes.forEach(examType => {
+                    const div = document.createElement('div');
+                    div.className = 'radio-option';
+
+                    const input = document.createElement('input');
+                    input.type = 'radio';
+                    input.id = `examType_${examType.replace(/\s+/g, '_')}`;
+                    input.name = 'examType';
+                    input.value = examType;
+                    input.required = true;
+
+                    const label = document.createElement('label');
+                    label.setAttribute('for', `examType_${examType.replace(/\s+/g, '_')}`);
+                    label.textContent = examType;
+
+                    div.appendChild(input);
+                    div.appendChild(label);
+                    examTypeOptions.appendChild(div);
+                });
+            }
+
+            // Fetch student details when Vidhyarthi Sankhya is entered
+            function fetchStudentDetails() {
+                const vidhyarthiSankhya = vidhyarthiSankhyaInput.value.trim();
+
+                if (!vidhyarthiSankhya) {
+                    studentError.textContent = '';
+                    studentNameInput.value = '';
+                    return;
+                }
+
+                fetch(`/api/student/${vidhyarthiSankhya}`)
+                    .then(response => {
+                        if (!response.ok) {
+                            throw new Error('Student not found');
+                        }
+                        return response.json();
+                    })
+                    .then(student => {
+                        studentError.textContent = '';
+                        studentNameInput.value = student.name_english || student.name_telugu || student.name_sanskrit || '';
+                    })
+                    .catch(error => {
+                        studentError.textContent = error.message;
+                        studentNameInput.value = '';
+                    });
+            }
+
+            // Calculate Sreni based on percentage
+            function calculateSreni() {
+                const percentage = parseFloat(pattaPercentageInput.value);
+
+                if (isNaN(percentage)) {
+                    sreniInput.value = '';
+                    return;
+                }
+
+                if (percentage >= 80) {
+                    sreniInput.value = 'Uttama';
+                } else if (percentage >= 70) {
+                    sreniInput.value = 'Pradhama';
+                } else if (percentage >= 50) {
+                    sreniInput.value = 'Dwitiya';
+                } else {
+                    sreniInput.value = 'Fail';
+                }
+            }
+
+            // Handle form submission
+            function handleSubmit(event) {
+                event.preventDefault();
+
+                // Basic validation - let browser handle required field messages
+                if (!form.checkValidity()) {
+                    // This will trigger browser's native validation messages
+                    form.reportValidity();
+                    return;
+                }
+
+                // Get the selected exam type
+                const examTypeRadio = document.querySelector('input[name="examType"]:checked');
+                if (!examTypeRadio) {
+                    // Use native alert for exam type selection
+                    alert('Please select an exam type');
+                    return;
+                }
+
+                // Prepare data for submission
+                const formData = {
+                    vidhyarthiSankhya: vidhyarthiSankhyaInput.value,
+                    eventId: examEventSelect.value,
+                    vedamId: vedamSelect.value,
+                    sakhaId: sakhaSelect.value,
+                    examType: examTypeRadio.value,
+                    pattaPercentage: parseFloat(pattaPercentageInput.value),
+                    pattaDate: document.getElementById('pattaDate').value,
+                    remarks: document.getElementById('remarks').value,
+                    sreni: sreniInput.value
+                };
+
+                console.log('Form data to submit:', formData);
+
+                // Show loading state
+                const originalText = submitBtn.textContent;
+                submitBtn.innerHTML = '<span class="loading"></span> Submitting...';
+                submitBtn.disabled = true;
+
+                // Submit to server
+                fetch('/api/patta-marks', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(formData)
+                })
+                    .then(response => {
+                        if (!response.ok) {
+                            return response.text().then(text => { throw new Error(text) });
+                        }
+                        return response.json();
+                    })
+                    .then(result => {
+                        console.log('Success response:', result);
+
+                        // Show success message using native alert
+                        alert('Patta details submitted successfully!');
+
+                        // Reset form after successful submission
+                        form.reset();
+                        initializeForm();
+                    })
+                    .catch(error => {
+                        console.error('Error submitting patta marks:', error);
+
+                        let errorMessage = 'Error submitting patta details';
+                        try {
+                            const errorData = JSON.parse(error.message);
+                            errorMessage = errorData.error || errorMessage;
+                        } catch (e) {
+                            // If it's not JSON, use the raw error message
+                            if (error.message.includes('Patta record already exists')) {
+                                errorMessage = 'Patta record already exists for this student, event, and exam type';
+                            } else if (error.message) {
+                                errorMessage = error.message;
+                            }
+                        }
+
+                        // Show error message using native alert
+                        alert(errorMessage);
+                    })
+                    .finally(() => {
+                        // Restore button state
+                        submitBtn.textContent = originalText;
+                        submitBtn.disabled = false;
+                    });
+            }
+
+        });
+    </script>
+    
+</body>
+
+</html>

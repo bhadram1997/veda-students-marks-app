@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Student - Sri Vedha Sabhalu Pariksha 2025</title>
+    <link rel="icon" type="image/png" href="notebook-pen.png">
+    <link rel="stylesheet" href="styles.css">
+    <!-- <link rel="stylesheet" href="register-student.css"> New isolated CSS -->
+</head>
+
+<body>
+    <!-- Tabs -->
+    <div class="tab-container">
+        <button class="tab-button" onclick="window.location.href='index.html'">Home</button>
+        <button class="tab-button" onclick="window.location.href='submit-marks.html'">Submit Marks</button>
+        <button class="tab-button" onclick="window.location.href='patta.html'">Patta Marks</button>
+        <button class="tab-button" onclick="window.location.href='fetch-student.html'">Fetch Student Data</button>
+        <button class="tab-button" onclick="window.location.href='patta-list.html'">Patta List Students</button>
+        <button class="tab-button active" onclick="window.location.href='register-student.html'">Register Student</button>
+        <button class="tab-button" onclick="window.location.href='assign-students.html'">Assign Students</button>
+        <button class="tab-button" onclick="window.location.href='admin-actions.html'">Admin Actions</button>
+        <button class="tab-button" onclick="window.location.href='view-logs.html'">View Logs</button>
+    </div>
+    <div class="registration-container">
+        <h2>Register New Student</h2>
+
+        <div id="lastVidhyarthiContainer" class="last-vidhyarthi" style="display: none;">
+            Last Registered Vidhyarthi Sankhya: <span id="lastVidhyarthiSankhya"></span>
+        </div>
+
+        <form id="studentForm">
+            <div class="form-group">
+                <label for="name-english" class="required">Student Name</label>
+                <input type="text" id="name-english" placeholder="Enter Name in English" required>
+            </div>
+
+            <div class="form-group">
+                <label for="vidhyarthi-sankhya" class="required">Vidhyarthi Sankhya</label>
+                <input type="number" id="vidhyarthi-sankhya" placeholder="Enter Vidhyarthi Sankhya" required>
+            </div>
+
+            <div class="form-group">
+                <label for="sakha" class="required">Sakha</label>
+                <select id="sakha">
+                    <option value="">Select Sakha</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="gotram" class="required">Gotram</label>
+                <input type="text" id="gotram" placeholder="Enter Gotram">
+            </div>
+
+            <div class="form-group">
+                <label for="sutram" class="required">Sutram</label>
+                <input type="text" id="sutram" placeholder="Enter Sutram">
+            </div>
+
+            <div class="form-group">
+                <label for="aadhar-number" class="required">Aadhar Number</label>
+                <input type="text" id="aadhar-number" placeholder="Enter Aadhar Number" maxlength="12">
+            </div>
+
+            <div class="form-group">
+                <label for="date-of-birth" class="required">Date of Birth</label>
+                <input type="date" id="date-of-birth">
+            </div>
+
+            <div class="form-group">
+                <label for="vedam" class="required">Vedam</label>
+                <select id="vedam" required>
+                    <option value="">Select Vedam</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="pathasala" class="required">Pathasala</label>
+                <select id="pathasala" required>
+                    <option value="">Select Pathasala</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="father-name" class="required">Father's Name</label>
+                <input type="text" id="father-name" placeholder="Enter Father's Name">
+            </div>
+
+            <div class="form-group">
+                <label for="guruvu-name" class="required">Guruvu Name</label>
+                <input type="text" id="guruvu-name" placeholder="Enter Guruvu Name">
+            </div>
+
+            <div class="form-group">
+                <label for="address">Address</label>
+                <textarea id="address" placeholder="Enter Address"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="city" class="required">City</label>
+                <input type="text" id="city" placeholder="Enter City">
+            </div>
+
+            <div class="form-group">
+                <label for="state" class="required">State</label>
+                <input type="text" id="state" placeholder="Enter State">
+            </div>
+
+            <div class="form-group">
+                <label for="pincode" class="required">Pincode</label>
+                <input type="text" id="pincode" placeholder="Enter Pincode">
+            </div>
+
+            <div class="form-group">
+                <label for="cell-no" class="required">Cell Number</label>
+                <input type="text" id="cell-no" placeholder="Enter Cell Number">
+            </div>
+
+            <div class="button-container">
+                <button type="button" onclick="registerStudent()">Register Student</button>
+            </div>
+        </form>
+    </div>
+
+    <script>
+        // Load dropdown data when the page loads
+        document.addEventListener('DOMContentLoaded', function () {
+            loadSakhas();
+            loadVedams();
+            loadPathasalas();
+            loadLastVidhyarthiSankhya(); // Load the last Vidhyarthi Sankhya
+        });
+
+        // Load Sakhas dropdown
+        async function loadSakhas() {
+            try {
+                const response = await fetch('/api/sakhas');
+                if (response.ok) {
+                    const sakhas = await response.json();
+                    populateDropdown('sakha', sakhas, 'ID', 'ShakhaName');
+                } else {
+                    console.error('Failed to load Sakhas');
+                    alert('Failed to load Sakhas. Please try again.');
+                }
+            } catch (error) {
+                console.error('Error loading Sakhas:', error);
+                alert('Error loading Sakhas. Please check your connection and try again.');
+            }
+        }
+
+        // Load Vedams dropdown
+        async function loadVedams() {
+            try {
+                const response = await fetch('/api/vedams');
+                if (response.ok) {
+                    const vedams = await response.json();
+                    populateDropdown('vedam', vedams, 'vedam_id', 'vedam');
+                } else {
+                    console.error('Failed to load Vedams');
+                    alert('Failed to load Vedams. Please try again.');
+                }
+            } catch (error) {
+                console.error('Error loading Vedams:', error);
+                alert('Error loading Vedams. Please check your connection and try again.');
+            }
+        }
+
+        // Load Pathasalas dropdown
+        async function loadPathasalas() {
+            try {
+                const response = await fetch('/api/pathasalas');
+                if (response.ok) {
+                    const pathasalas = await response.json();
+                    populateDropdown('pathasala', pathasalas, 'ID', 'PathashalaName');
+                } else {
+                    console.error('Failed to load Pathasalas');
+                    alert('Failed to load Pathasalas. Please try again.');
+                }
+            } catch (error) {
+                console.error('Error loading Pathasalas:', error);
+                alert('Error loading Pathasalas. Please check your connection and try again.');
+            }
+        }
+
+        // Load the last registered Vidhyarthi Sankhya
+        async function loadLastVidhyarthiSankhya() {
+            try {
+                const response = await fetch('/api/students/last-vidhyarthi');
+                if (response.ok) {
+                    const data = await response.json();
+                    if (data.vidhyarthi_sankhya) {
+                        document.getElementById('lastVidhyarthiSankhya').textContent = data.vidhyarthi_sankhya;
+                        document.getElementById('lastVidhyarthiContainer').style.display = 'block';
+                    }
+                } else {
+                    console.error('Failed to load last Vidhyarthi Sankhya');
+                }
+            } catch (error) {
+                console.error('Error loading last Vidhyarthi Sankhya:', error);
+            }
+        }
+
+        // Generic function to populate dropdowns
+        function populateDropdown(dropdownId, data, valueKey, textKey) {
+            const dropdown = document.getElementById(dropdownId);
+            // Clear existing options except the first one
+            while (dropdown.options.length > 1) {
+                dropdown.remove(1);
+            }
+
+            // Add new options
+            data.forEach(item => {
+                const option = document.createElement('option');
+                option.value = item[valueKey];
+                option.textContent = item[textKey];
+                dropdown.appendChild(option);
+            });
+        }
+
+        async function registerStudent() {
+            const student = {
+                name_english: document.getElementById('name-english').value,
+                vidhyarthi_sankhya: document.getElementById('vidhyarthi-sankhya').value,
+                sakha_id: document.getElementById('sakha').value,
+                gotram: document.getElementById('gotram').value,
+                sutram: document.getElementById('sutram').value,
+                aadhar_number: document.getElementById('aadhar-number').value,
+                date_of_birth: document.getElementById('date-of-birth').value,
+                veda_id: document.getElementById('vedam').value,
+                pathasala_id: document.getElementById('pathasala').value,
+                father_name: document.getElementById('father-name').value,
+                guruvu_name: document.getElementById('guruvu-name').value,
+                address: document.getElementById('address').value,
+                city: document.getElementById('city').value,
+                state: document.getElementById('state').value,
+                pincode: document.getElementById('pincode').value,
+                cell_no: document.getElementById('cell-no').value,
+            };
+
+            try {
+                const response = await fetch('/api/students', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(student)
+                });
+
+                if (response.ok) {
+                    alert('Student registered successfully!');
+                    document.getElementById('studentForm').reset();
+                    // Update the last Vidhyarthi Sankhya after successful registration
+                    loadLastVidhyarthiSankhya();
+                } else {
+                    const error = await response.json();
+                    alert('Failed to register student: ' + error.error);
+                }
+            } catch (err) {
+                console.error('Error:', err);
+                alert('Error registering student. Please try again.');
+            }
+        }
+    </script>
+
+</body>
+
+</html>

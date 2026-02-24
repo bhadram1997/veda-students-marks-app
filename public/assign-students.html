@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="te">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assign Students to Events</title>
+    <link rel="icon" type="image/png" href="notebook-pen.png">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Add tooltip styling */
+        [data-tooltip] {
+            position: relative;
+            cursor: help;
+        }
+        
+        [data-tooltip]:hover::after {
+            content: attr(data-tooltip);
+            position: absolute;
+            left: 0;
+            top: 100%;
+            background: #fff;
+            border: 1px solid #ccc;
+            padding: 5px;
+            z-index: 100;
+            white-space: pre-line;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            min-width: 200px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Tabs -->
+    <div class="tab-container">
+        <button class="tab-button" onclick="window.location.href='index.html'">Home</button>
+        <button class="tab-button" onclick="window.location.href='submit-marks.html'">Submit Marks</button>
+        <button class="tab-button" onclick="window.location.href='patta.html'">Patta Marks</button>
+        <button class="tab-button" onclick="window.location.href='fetch-Student.html'">Fetch Student Data</button>
+        <button class="tab-button" onclick="window.location.href='patta-list.html'">Patta List Students</button>
+        <button class="tab-button" onclick="window.location.href='register-student.html'">Register Student</button>
+        <button class="tab-button active" onclick="window.location.href='assign-students.html'">Assign Students</button>
+        <button class="tab-button" onclick="window.location.href='admin-actions.html'">Admin Actions</button>
+        <button class="tab-button" onclick="window.location.href='view-logs.html'">View Logs</button>
+    </div>
+
+    <div class="assign-students-page">
+        <div>
+            <h2>Assign Students to Events</h2>
+
+            <div class="page-layout">
+                <!-- Left Card -->
+                <div class="card search-card">
+                    <h3>🔍 Search & Filter</h3>
+                    <div class="form-group">
+                        <label for="studentSearch">Search Student</label>
+                        <input type="text" id="studentSearch" placeholder="Search by name or ID (comma separated)..."
+                            oninput="filterStudents()">
+                        <!-- <div class="help-text">Enter multiple names/IDs separated by commas</div> -->
+                    </div>
+                    <div class="form-group">
+                        <label for="eventFilter">Filter by Event</label>
+                        <select id="eventFilter" onchange="filterStudents()">
+                            <option value="">All Events</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Right Card -->
+                <div class="card assignment-form">
+                    <h3 >📝 Select Students to Assign</h3>
+                    <div class="form-group">
+                        <label for="eventSelect" class="required">Choose Event</label>
+                        <select id="eventSelect" required>
+                            <option value="">Select Event</option>
+                        </select>
+                    </div>
+
+                    <div class="students-list-container">
+                        <div class="table-wrapper">
+                            <table id="studentsTable">
+                                <thead>
+                                    <tr>
+                                        <th><input type="checkbox" id="selectAll" onchange="toggleSelectAll(this)"></th>
+                                        <th>ID</th>
+                                        <th>Name</th>
+                                        <th>Vidhyarthi Sankhya</th>
+                                        <th>Vedam</th>
+                                        <th>Pathasala</th>
+                                        <th>Previous Events</th>
+                                        <th>Total Events</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="studentsList">
+                                    <tr>
+                                        <td colspan="8" style="text-align:center;">Loading students...</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <button onclick="assignStudentsToEvent()" class="submit-btn">
+                        Assign Selected Students
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Global variables
+        let allStudents = [];
+        let allEvents = [];
+        let filteredStudents = [];
+
+        // Initialize the page
+        document.addEventListener('DOMContentLoaded', function () {
+            loadEvents();
+            loadUnassignedStudents();
+        });
+
+        // Load all events for dropdowns
+        async function loadEvents() {
+            try {
+                const response = await fetch('/api/events');
+                if (response.ok) {
+                    allEvents = await response.json();
+                    populateEventDropdowns();
+                } else {
+                    console.error('Failed to load events');
+                    alert('Failed to load events. Please try again.');
+                }
+            } catch (error) {
+                console.error('Error loading events:', error);
+                alert('Error loading events. Please check your connection and try again.');
+            }
+        }
+
+        // Populate event dropdowns
+        function populateEventDropdowns() {
+            const eventSelect = document.getElementById('eventSelect');
+            const eventFilter = document.getElementById('eventFilter');
+
+            // Clear existing options
+            eventSelect.innerHTML = '<option value="">Select Event</option>';
+            eventFilter.innerHTML = '<option value="">All Events</option>';
+
+            // Add events to dropdowns
+            allEvents.forEach(event => {
+                const option = document.createElement('option');
+                option.value = event.event_id;
+                option.textContent = `${event.year} - ${event.location} (${event.event_type_name})`;
+
+                eventSelect.appendChild(option.cloneNode(true));
+                eventFilter.appendChild(option);
+            });
+        }
+
+        // Load unassigned students
+        async function loadUnassignedStudents() {
+            try {
+                const response = await fetch('/api/students/unassigned');
+                if (response.ok) {
+                    allStudents = await response.json();
+                    filteredStudents = [...allStudents];
+                    renderStudents();
+                } else {
+                    console.error('Failed to load unassigned students');
+                    const tbody = document.getElementById('studentsList');
+                    tbody.innerHTML = '<tr><td colspan="8" style="text-align: center;">Failed to load students. Please try again.</td></tr>';
+                }
+            } catch (error) {
+                console.error('Error loading unassigned students:', error);
+                const tbody = document.getElementById('studentsList');
+                tbody.innerHTML = '<tr><td colspan="8" style="text-align: center;">Error loading students. Please check your connection.</td></tr>';
+            }
+        }
+
+        // Render students in the table
+        function renderStudents() {
+            const tbody = document.getElementById('studentsList');
+            tbody.innerHTML = '';
+
+            if (filteredStudents.length === 0) {
+                tbody.innerHTML = '<tr><td colspan="8" style="text-align: center;">No unassigned students found</td></tr>';
+                return;
+            }
+
+            filteredStudents.forEach(student => {
+                const row = document.createElement('tr');
+
+                row.innerHTML = `
+                    <td><input type="checkbox" class="student-checkbox" data-id="${student.id}"></td>
+                    <td>${student.id}</td>
+                    <td>${student.name_english || '-'}</td>
+                    <td>${student.vidhyarthi_sankhya || '-'}</td>
+                    <td>${student.veda_name || '-'}</td>
+                    <td>${student.pathasala_name || '-'}</td>
+                    <td>
+                        ${student.previous_events ? 
+                            `<span data-tooltip="${student.previous_events.replace(/;/g, '\n')}">
+                                ${student.previous_events.split('; ').slice(0, 2).join('; ')}
+                                ${student.previous_events.split('; ').length > 2 ? '...' : ''}
+                            </span>` : 
+                            'None'}
+                    </td>
+                    <td style="text-align: center;">${student.total_events_attended || 0}</td>
+                `;
+
+                tbody.appendChild(row);
+            });
+        }
+
+        // Filter students based on search input
+        function filterStudents() {
+            const searchText = document.getElementById('studentSearch').value.toLowerCase();
+            const eventFilter = document.getElementById('eventFilter').value;
+
+            // If search text is empty, show all students
+            if (!searchText.trim()) {
+                filteredStudents = [...allStudents];
+                renderStudents();
+                return;
+            }
+
+            // Split search terms by commas and trim whitespace
+            const searchTerms = searchText.split(',').map(term => term.trim()).filter(term => term.length > 0);
+
+            filteredStudents = allStudents.filter(student => {
+                // Check if student matches any of the search terms
+                return searchTerms.some(term => {
+                    // Check if term matches ID, name (English or Telugu), or vidhyarthi sankhya
+                    return (
+                        (student.id && student.id.toString().includes(term)) ||
+                        (student.name_english && student.name_english.toLowerCase().includes(term)) ||
+                        (student.name_telugu && student.name_telugu.toLowerCase().includes(term)) ||
+                        (student.vidhyarthi_sankhya && student.vidhyarthi_sankhya.toLowerCase().includes(term))
+                    );
+                });
+            });
+
+            renderStudents();
+        }
+
+        // Toggle select all checkbox
+        function toggleSelectAll(checkbox) {
+            const studentCheckboxes = document.querySelectorAll('.student-checkbox');
+            studentCheckboxes.forEach(cb => {
+                cb.checked = checkbox.checked;
+            });
+        }
+
+        // Assign selected students to event
+        async function assignStudentsToEvent() {
+            const eventSelect = document.getElementById('eventSelect');
+            const selectedEventId = eventSelect.value;
+
+            if (!selectedEventId) {
+                alert('Please select an event');
+                return;
+            }
+
+            const selectedStudents = [];
+            document.querySelectorAll('.student-checkbox:checked').forEach(checkbox => {
+                selectedStudents.push(parseInt(checkbox.getAttribute('data-id')));
+            });
+
+            if (selectedStudents.length === 0) {
+                alert('Please select at least one student');
+                return;
+            }
+
+            if (!confirm(`Are you sure you want to assign ${selectedStudents.length} student(s) to this event?`)) {
+                return;
+            }
+
+            try {
+                const response = await fetch('/api/students/assign', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        event_id: parseInt(selectedEventId),
+                        student_ids: selectedStudents
+                    })
+                });
+
+                const result = await response.json();
+
+                if (response.ok) {
+                    alert(`Successfully assigned ${selectedStudents.length} student(s) to the event!`);
+                    loadUnassignedStudents(); // Refresh the list
+                    document.getElementById('selectAll').checked = false;
+                } else {
+                    // Handle duplicate assignment error
+                    if (result.error && result.error.includes('already assigned')) {
+                        let errorMessage = result.error;
+                        
+                        if (result.details && result.details.existingStudents) {
+                            errorMessage += '\n\nStudents already assigned:\n';
+                            result.details.existingStudents.forEach(student => {
+                                errorMessage += `- ${student.name_english} (${student.vidhyarthi_sankhya})\n`;
+                            });
+                        }
+                        
+                        alert(errorMessage);
+                    } else {
+                        alert('Failed to assign students: ' + (result.error || 'Unknown error'));
+                    }
+                }
+            } catch (error) {
+                console.error('Error assigning students:', error);
+                alert('Error assigning students. Please try again.');
+            }
+        }
+    </script>
+</body>
+</html>

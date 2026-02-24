@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="te">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Actions</title>
+    <link rel="icon" type="image/png" href="notebook-pen.png">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Aadara Amount Section Styles */
+        .aadara-container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+            background: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .aadara-header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .aadara-header h2 {
+            font-size: 24px;
+            color: white;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .aadara-form-section {
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border: 1px solid #e9ecef;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+        }
+
+        .aadara-form-section-title {
+            font-size: 18px;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #3498db;
+            font-weight: 600;
+        }
+
+        .aadara-form-group {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 20px;
+        }
+
+        .aadara-form-label {
+            font-weight: 600;
+            margin-bottom: 8px;
+            font-size: 14px;
+            color: #2c3e50;
+        }
+
+        .aadara-required::after {
+            content: " *";
+            color: #e74c3c;
+        }
+
+        .aadara-form-input {
+            padding: 10px 12px;
+            border: 1px solid #dcdfe6;
+            border-radius: 4px;
+            font-size: 14px;
+            width: 100%;
+            box-sizing: 40px;
+            transition: all 0.3s ease;
+            background: #fff;
+        }
+
+        .aadara-form-input:focus {
+            border-color: #3498db;
+            outline: none;
+            box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.1);
+        }
+
+        .selected-students {
+            margin-top: 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .student-item {
+            display: flex;
+            align-items: center;
+            padding: 10px;
+            background: #f8f9fa;
+            border-radius: 4px;
+            border: 1px solid #e9ecef;
+            transition: all 0.3s ease;
+        }
+
+        .student-item.removed {
+            opacity: 0.6;
+            background: #e9ecef;
+        }
+
+        .student-checkbox {
+            margin-right: 15px;
+            transform: scale(1.2);
+        }
+
+        .student-info {
+            flex: 1;
+        }
+
+        .student-id {
+            font-weight: bold;
+            color: #2c3e50;
+            font-size: 14px;
+        }
+
+        .student-name {
+            color: #495057;
+            font-size: 20px;
+        }
+
+        .aadara-amount-display {
+            background: #e8f5e8;
+            padding: 15px;
+            border-radius: 4px;
+            text-align: center;
+            margin-bottom: 20px;
+            border: 1px solid #c3e6cb;
+        }
+
+        .aadara-amount-value {
+            font-size: 24px;
+            font-weight: bold;
+            color: #155724;
+        }
+
+        .aadara-form-footer {
+            text-align: center;
+            margin-top: 25px;
+            padding-top: 20px;
+            border-top: 1px solid #e9ecef;
+        }
+
+        .aadara-btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 12px 30px;
+            font-size: 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin: 0 10px;
+            transition: all 0.3s ease;
+            font-weight: 600;
+            min-width: 120px;
+        }
+
+        .aadara-btn:hover {
+            background: #2980b9;
+        }
+
+        .aadara-btn-reset {
+            background: #95a5a6;
+        }
+
+        .aadara-btn-reset:hover {
+            background: #7f8c8d;
+        }
+
+        .aadara-success-message {
+            background: #d4edda;
+            color: #155724;
+            padding: 12px 15px;
+            border-radius: 4px;
+            margin-top: 15px;
+            border: 1px solid #c3e6cb;
+            text-align: center;
+            font-weight: 500;
+            display: none;
+        }
+
+        .aadara-error-message {
+            color: #e74c3c;
+            font-size: 18px;
+            margin-top: 5px;
+            font-weight: 500;
+        }
+
+        .aadara-info-message {
+            color: #3498db;
+            font-size: 13px;
+            margin-top: 5px;
+            font-weight: 500;
+        }
+
+        .search-instruction {
+            font-size: 12px;
+            color: #6c757d;
+            margin-top: 5px;
+        }
+
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .aadara-container {
+                margin: 10px;
+                padding: 15px;
+            }
+
+            .aadara-form-section {
+                padding: 20px 15px;
+            }
+
+            .aadara-btn {
+                display: block;
+                width: 100%;
+                margin: 5px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="tab-container">
+        <button class="tab-button" onclick="window.location.href='index.html'">Home</button>
+        <button class="tab-button" onclick="window.location.href='submit-marks.html'">Submit Marks</button>
+        <button class="tab-button" onclick="window.location.href='fetch-Student.html'">Fetch Student Data</button>
+        <button class="tab-button" onclick="window.location.href='patta-list.html'">Patta List Students</button>
+        <button class="tab-button" onclick="window.location.href='register-student.html'">Register Student</button>
+        <button class="tab-button" onclick="window.location.href='assign-students.html'">Assign Students</button>
+        <button class="tab-button active" onclick="window.location.href='admin-actions.html'">Admin Actions</button>
+        <button class="tab-button" onclick="window.location.href='view-logs.html'">View Logs</button>
+    </div>
+
+    <div class="home-header">
+        <h1>Admin Actions</h1>
+        <button onclick="window.location.href='ta-entry.html'">TA Amount</button>
+        <button onclick="window.location.href='aadara-entry.html'">Aadara Amount</button>
+    </div>
+
+    <!-- <div class="aadara-container">
+        <div class="aadara-header">
+            <h2>ఆదర ధనం / Aadara Amount</h2>
+            <p>Select students to provide Aadara amount</p>
+        </div>
+
+        <div class="aadara-amount-display">
+            <div class="aadara-amount-value">₹200 per student</div>
+            <p>Fixed Aadara Amount</p>
+        </div>
+
+        <div class="aadara-form-section">
+            <h2 class="aadara-form-section-title">విద్యార్థుల ఎంపిక / Student Selection</h2>
+            
+            <div class="aadara-form-group">
+                <label class="aadara-form-label aadara-required" for="studentSearch">విద్యార్థి సంఖ్య / Vidhyarthi Sankhya</label>
+                <input type="text" class="aadara-form-input" id="studentSearch" name="studentSearch" 
+                       placeholder="Enter student IDs separated by commas (e.g., 12, 13, 14) and press Enter">
+                <div class="search-instruction">You can enter multiple student IDs separated by commas, spaces, or press Enter after each ID</div>
+                <div class="aadara-info-message" id="studentInfo"></div>
+                <div class="aadara-error-message" id="studentError"></div>
+            </div>
+            
+            <div class="selected-students" id="selectedStudents">
+                <p>No students selected. Uncheck students to remove them from the list.</p>
+            </div>
+        </div>
+
+        <div class="aadara-form-footer">
+            <button type="button" class="aadara-btn" id="submitAadaraBtn">Submit Aadara (₹200 each)</button>
+            <button type="button" class="aadara-btn aadara-btn-reset" id="resetBtn">Reset All</button>
+        </div>
+
+        <div class="aadara-success-message" id="successMessage"></div>
+    </div> -->
+
+    <div class="aadara-container">
+        <div class="aadara-header">
+            <h2>ఆదర ధనం / Aadara Amount</h2>
+            <p>Select event and students to provide Aadara amount</p>
+        </div>
+
+        <div class="aadara-amount-display">
+            <div class="aadara-amount-value">₹200 per student</div>
+            <p>Fixed Aadara Amount</p>
+        </div>
+
+        <!-- NEW: Event Selection Section -->
+        <div class="aadara-form-section">
+            <h2 class="aadara-form-section-title">ఈవెంట్ ఎంపిక / Event Selection</h2>
+
+            <div class="aadara-form-group">
+                <label class="aadara-form-label aadara-required" for="eventSelect">ఈవెంట్ / Event</label>
+                <select class="aadara-form-input" id="eventSelect" name="eventSelect">
+                    <option value="">Select an event...</option>
+                </select>
+                <div class="aadara-error-message" id="eventError"></div>
+            </div>
+        </div>
+
+        <div class="aadara-form-section">
+            <h2 class="aadara-form-section-title">విద్యార్థుల ఎంపిక / Student Selection</h2>
+
+            <div class="aadara-form-group">
+                <label class="aadara-form-label aadara-required" for="studentSearch">విద్యార్థి సంఖ్య / Vidhyarthi
+                    Sankhya</label>
+                <input type="text" class="aadara-form-input" id="studentSearch" name="studentSearch"
+                    placeholder="Enter student IDs separated by commas (e.g., 12, 13, 14) and press Enter" disabled>
+                <div class="search-instruction">You can enter multiple student IDs separated by commas, spaces, or press
+                    Enter after each ID</div>
+                <div class="aadara-info-message" id="studentInfo"></div>
+                <div class="aadara-error-message" id="studentError"></div>
+            </div>
+
+            <div class="selected-students" id="selectedStudents">
+                <p>No students selected. Uncheck students to remove them from the list.</p>
+            </div>
+        </div>
+
+        <div class="aadara-form-footer">
+            <button type="button" class="aadara-btn" id="submitAadaraBtn" disabled>Submit Aadara (₹200 each)</button>
+            <button type="button" class="aadara-btn aadara-btn-reset" id="resetBtn">Reset All</button>
+        </div>
+
+        <div class="aadara-success-message" id="successMessage"></div>
+    </div>
+
+    <!-- <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // DOM elements
+            const studentSearchInput = document.getElementById('studentSearch');
+            const selectedStudentsContainer = document.getElementById('selectedStudents');
+            const submitAadaraBtn = document.getElementById('submitAadaraBtn');
+            const resetBtn = document.getElementById('resetBtn');
+            const successMessage = document.getElementById('successMessage');
+            const studentError = document.getElementById('studentError');
+            const studentInfo = document.getElementById('studentInfo');
+
+            // Store selected students
+            let selectedStudents = [];
+
+            // Event listeners
+            studentSearchInput.addEventListener('keypress', function (e) {
+                if (e.key === 'Enter') {
+                    e.preventDefault();
+                    processStudentSearch();
+                }
+            });
+
+            studentSearchInput.addEventListener('blur', function () {
+                setTimeout(() => {
+                    const input = studentSearchInput.value.trim();
+                    if (input) {
+                        processStudentSearch();
+                    }
+                }, 200);
+            });
+
+            submitAadaraBtn.addEventListener('click', handleSubmit);
+            resetBtn.addEventListener('click', resetForm);
+
+            // Process student search - handle single or multiple IDs
+            function processStudentSearch() {
+                const input = studentSearchInput.value.trim();
+
+                if (!input) {
+                    clearMessages();
+                    return;
+                }
+
+                console.log('Processing search input:', input);
+
+                // Check if input contains commas (multiple IDs)
+                if (input.includes(',') || input.includes(' ')) {
+                    processMultipleStudents(input);
+                } else {
+                    // Single student ID
+                    searchSingleStudent(input);
+                }
+            }
+
+            // Search for single student by vidhyarthi_sankhya
+            function searchSingleStudent(vidhyarthiSankhya) {
+                console.log('Searching for single student by vidhyarthi_sankhya:', vidhyarthiSankhya);
+
+                // Show loading
+                studentInfo.textContent = 'Searching...';
+                studentError.textContent = '';
+
+                fetch(`/api/student/${vidhyarthiSankhya}`)
+                    .then(response => {
+                        if (!response.ok) {
+                            if (response.status === 404) {
+                                throw new Error(`Student ${vidhyarthiSankhya} not found`);
+                            } else {
+                                throw new Error('Server error');
+                            }
+                        }
+                        return response.json();
+                    })
+                    .then(student => {
+                        console.log('Student found:', student);
+                        studentInfo.textContent = '';
+                        addStudent(student);
+                        studentSearchInput.value = '';
+                    })
+                    .catch(error => {
+                        console.error('Error fetching student:', error);
+                        studentInfo.textContent = '';
+                        studentError.textContent = error.message;
+                    });
+            }
+
+            // Process multiple student IDs by vidhyarthi_sankhya
+            function processMultipleStudents(input) {
+                // Split by commas or spaces and clean up
+                const studentIds = input.split(/[, ]+/)
+                    .map(id => id.trim())
+                    .filter(id => id.length > 0);
+
+                console.log('Processing multiple student IDs by vidhyarthi_sankhya:', studentIds);
+
+                if (studentIds.length === 0) {
+                    studentError.textContent = 'No valid student IDs found';
+                    return;
+                }
+
+                // Show loading
+                studentInfo.textContent = `Searching for ${studentIds.length} students...`;
+                studentError.textContent = '';
+
+                // Use batch endpoint to fetch all students at once
+                fetch('/api/students/batch', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ studentIds: studentIds })
+                })
+                    .then(response => {
+                        if (!response.ok) {
+                            throw new Error('Failed to fetch students');
+                        }
+                        return response.json();
+                    })
+                    .then(students => {
+                        console.log('Batch students found:', students);
+
+                        if (students.length === 0) {
+                            studentInfo.textContent = '';
+                            studentError.textContent = 'No students found';
+                            return;
+                        }
+
+                        // Add all found students
+                        students.forEach(student => {
+                            addStudent(student);
+                        });
+
+                        studentInfo.textContent = `Found ${students.length} student(s)`;
+                        studentSearchInput.value = '';
+
+                        // Clear info message after 3 seconds
+                        setTimeout(() => {
+                            studentInfo.textContent = '';
+                        }, 3000);
+
+                    })
+                    .catch(error => {
+                        console.error('Error batch fetching students:', error);
+                        studentInfo.textContent = '';
+                        studentError.textContent = error.message;
+                    });
+            }
+
+            // Add student to selected list
+            function addStudent(student) {
+                // Debug the student object
+                console.log('Adding student:', student);
+
+                // Check if student object has the expected structure
+                if (!student || !student.vidhyarthi_sankhya) {
+                    console.error('Invalid student object:', student);
+                    studentError.textContent = 'Invalid student data received';
+                    return;
+                }
+
+                // Check if student is already selected
+                if (selectedStudents.some(s => s.vidhyarthi_sankhya === student.vidhyarthi_sankhya)) {
+                    studentError.textContent = `Student ${student.vidhyarthi_sankhya} already selected`;
+                    return;
+                }
+
+                // Ensure name is properly set
+                const studentWithName = {
+                    vidhyarthi_sankhya: student.vidhyarthi_sankhya,
+                    name: student.name || student.name_english || student.name_telugu || student.name_sanskrit || `Student ${student.vidhyarthi_sankhya}`,
+                    selected: true
+                };
+
+                console.log('Student with processed name:', studentWithName);
+
+                // Add to selected students array
+                selectedStudents.push(studentWithName);
+
+                // Update UI
+                renderSelectedStudents();
+
+                // Clear error
+                studentError.textContent = '';
+            }
+
+            // Handle checkbox change
+            function handleCheckboxChange(vidhyarthiSankhya, isChecked) {
+                const studentIndex = selectedStudents.findIndex(s => s.vidhyarthi_sankhya === vidhyarthiSankhya);
+                if (studentIndex !== -1) {
+                    selectedStudents[studentIndex].selected = isChecked;
+
+                    // If unchecked, remove from list after a delay for smooth UX
+                    if (!isChecked) {
+                        setTimeout(() => {
+                            selectedStudents = selectedStudents.filter(s => s.selected);
+                            renderSelectedStudents();
+                        }, 300);
+                    }
+                }
+            }
+
+            // Render selected students in UI
+            function renderSelectedStudents() {
+                selectedStudentsContainer.innerHTML = '';
+
+                const selectedCount = selectedStudents.filter(s => s.selected).length;
+
+                if (selectedCount === 0) {
+                    selectedStudentsContainer.innerHTML = '<p>No students selected. Uncheck students to remove them from the list.</p>';
+                    submitAadaraBtn.textContent = 'Submit Aadara (₹200 each)';
+                    return;
+                }
+
+                selectedStudents.forEach(student => {
+                    const studentItem = document.createElement('div');
+                    studentItem.className = `student-item ${!student.selected ? 'removed' : ''}`;
+                    studentItem.innerHTML = `
+                        <input type="checkbox" class="student-checkbox" 
+                               ${student.selected ? 'checked' : ''} 
+                               data-vidhyarthi-sankhya="${student.vidhyarthi_sankhya}">
+                        <div class="student-info">
+                            <div class="student-id">${student.vidhyarthi_sankhya}</div>
+                            <div class="student-name">${student.name}</div>
+                        </div>
+                    `;
+
+                    // Add event listener to checkbox
+                    const checkbox = studentItem.querySelector('.student-checkbox');
+                    checkbox.addEventListener('change', function () {
+                        handleCheckboxChange(student.vidhyarthi_sankhya, this.checked);
+                    });
+
+                    selectedStudentsContainer.appendChild(studentItem);
+                });
+
+                // Update submit button text with count
+                submitAadaraBtn.textContent = `Submit Aadara (₹${200 * selectedCount} for ${selectedCount} student${selectedCount !== 1 ? 's' : ''})`;
+            }
+
+            // Handle form submission
+            async function handleSubmit() {
+                // Get only selected students
+                const finalSelectedStudents = selectedStudents.filter(student => student.selected);
+
+                if (finalSelectedStudents.length === 0) {
+                    alert('Please select at least one student to receive Aadara amount');
+                    return;
+                }
+
+                // Prepare data for submission
+                const formData = {
+                    students: finalSelectedStudents.map(student => student.vidhyarthi_sankhya)
+                };
+
+                console.log('Aadara form data to submit:', formData);
+
+                // Show loading state
+                const originalText = submitAadaraBtn.textContent;
+                submitAadaraBtn.innerHTML = '<span class="loading"></span> Submitting...';
+                submitAadaraBtn.disabled = true;
+
+                try {
+                    // Submit to server
+                    const response = await fetch('/api/aadara-amount', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json'
+                        },
+                        body: JSON.stringify(formData)
+                    });
+
+                    const result = await response.json();
+
+                    if (!response.ok) {
+                        throw new Error(result.error || 'Failed to submit Aadara amount');
+                    }
+
+                    console.log('Success response:', result);
+
+                    // Show success message
+                    successMessage.textContent = result.message;
+                    successMessage.style.display = 'block';
+
+                    // Reset form after successful submission
+                    setTimeout(() => {
+                        resetForm();
+                    }, 5000);
+
+                } catch (error) {
+                    console.error('Error submitting Aadara amount:', error);
+                    alert(`Error: ${error.message}`);
+                } finally {
+                    // Restore button state
+                    submitAadaraBtn.textContent = originalText;
+                    submitAadaraBtn.disabled = false;
+                }
+            }
+
+            // Clear messages
+            function clearMessages() {
+                studentInfo.textContent = '';
+                studentError.textContent = '';
+            }
+
+            // Reset form
+            function resetForm() {
+                selectedStudents = [];
+                renderSelectedStudents();
+                studentSearchInput.value = '';
+                successMessage.style.display = 'none';
+                clearMessages();
+            }
+        });
+    </script> -->
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // DOM elements
+            const eventSelect = document.getElementById('eventSelect');
+            const studentSearchInput = document.getElementById('studentSearch');
+            const selectedStudentsContainer = document.getElementById('selectedStudents');
+            const submitAadaraBtn = document.getElementById('submitAadaraBtn');
+            const resetBtn = document.getElementById('resetBtn');
+            const successMessage = document.getElementById('successMessage');
+            const studentError = document.getElementById('studentError');
+            const studentInfo = document.getElementById('studentInfo');
+            const eventError = document.getElementById('eventError');
+
+            // Store selected students and event
+            let selectedStudents = [];
+            let selectedEventId = null;
+
+            // Initialize - Load events
+            loadEvents();
+
+            // Event listeners
+            eventSelect.addEventListener('change', function () {
+                selectedEventId = this.value;
+                updateFormState();
+            });
+
+            studentSearchInput.addEventListener('keypress', function (e) {
+                if (e.key === 'Enter') {
+                    e.preventDefault();
+                    if (selectedEventId) {
+                        processStudentSearch();
+                    }
+                }
+            });
+
+            studentSearchInput.addEventListener('blur', function () {
+                setTimeout(() => {
+                    const input = studentSearchInput.value.trim();
+                    if (input && selectedEventId) {
+                        processStudentSearch();
+                    }
+                }, 200);
+            });
+
+            submitAadaraBtn.addEventListener('click', handleSubmit);
+            resetBtn.addEventListener('click', resetForm);
+
+            // Load events from server
+            // function loadEvents() {
+            //     fetch('/api/events')
+            //         .then(response => {
+            //             if (!response.ok) {
+            //                 throw new Error('Failed to fetch events');
+            //             }
+            //             return response.json();
+            //         })
+            //         .then(events => {
+            //             console.log('Events loaded:', events);
+
+            //             // Clear existing options
+            //             eventSelect.innerHTML = '<option value="">Select an event...</option>';
+
+            //             // Add event options
+            //             events.forEach(event => {
+            //                 const option = document.createElement('option');
+            //                 option.value = event.id;
+            //                 option.textContent = event.name;
+            //                 eventSelect.appendChild(option);
+            //             });
+
+            //             if (events.length === 0) {
+            //                 eventError.textContent = 'No events found in the system';
+            //             }
+            //         })
+            //         .catch(error => {
+            //             console.error('Error loading events:', error);
+            //             eventError.textContent = 'Failed to load events: ' + error.message;
+            //         });
+            // }
+
+            // Load events from server
+            function loadEvents() {
+                fetch('/api/events')
+                    .then(response => {
+                        if (!response.ok) {
+                            throw new Error('Failed to fetch events');
+                        }
+                        return response.json();
+                    })
+                    .then(events => {
+                        console.log('Raw events data:', events);
+                        console.log('Events array length:', events.length);
+
+                        if (events && events.length > 0) {
+                            console.log('First event object:', events[0]);
+                            console.log('Available keys in first event:', Object.keys(events[0]));
+                        }
+
+                        // Clear existing options
+                        eventSelect.innerHTML = '<option value="">Select an event...</option>';
+
+                        if (events && events.length > 0) {
+                            // Add event options based on the actual data structure
+                            events.forEach(event => {
+                                const option = document.createElement('option');
+
+                                // Try different possible property names
+                                const eventId = event.id || event.event_id || event.ID;
+                                const eventName = event.name ||
+                                    (event.year && event.location ? `${event.year} - ${event.location}` :
+                                        event.event_name || event.location || 'Unknown Event');
+
+                                console.log('Processing event:', event, 'ID:', eventId, 'Name:', eventName);
+
+                                if (eventId && eventName) {
+                                    option.value = eventId;
+                                    option.textContent = eventName;
+                                    eventSelect.appendChild(option);
+                                }
+                            });
+
+                            console.log(`Loaded ${eventSelect.options.length - 1} events`);
+                        } else {
+                            eventError.textContent = 'No events found in the system';
+                        }
+                    })
+                    .catch(error => {
+                        console.error('Error loading events:', error);
+                        eventError.textContent = 'Failed to load events: ' + error.message;
+                    });
+            }
+
+            // Update form state based on event selection
+            function updateFormState() {
+                if (selectedEventId) {
+                    studentSearchInput.disabled = false;
+                    studentSearchInput.placeholder = "Enter student IDs separated by commas (e.g., 12, 13, 14) and press Enter";
+                    submitAadaraBtn.disabled = selectedStudents.length === 0;
+                    eventError.textContent = '';
+                } else {
+                    studentSearchInput.disabled = true;
+                    studentSearchInput.placeholder = "Please select an event first";
+                    submitAadaraBtn.disabled = true;
+                    selectedStudents = [];
+                    renderSelectedStudents();
+                }
+            }
+
+            // Process student search - handle single or multiple IDs
+            function processStudentSearch() {
+                if (!selectedEventId) {
+                    studentError.textContent = 'Please select an event first';
+                    return;
+                }
+
+                const input = studentSearchInput.value.trim();
+
+                if (!input) {
+                    clearMessages();
+                    return;
+                }
+
+                console.log('Processing search input:', input);
+
+                // Check if input contains commas (multiple IDs)
+                if (input.includes(',') || input.includes(' ')) {
+                    processMultipleStudents(input);
+                } else {
+                    // Single student ID
+                    searchSingleStudent(input);
+                }
+            }
+
+            // Search for single student by vidhyarthi_sankhya
+            function searchSingleStudent(vidhyarthiSankhya) {
+                console.log('Searching for single student by vidhyarthi_sankhya:', vidhyarthiSankhya);
+
+                // Show loading
+                studentInfo.textContent = 'Searching...';
+                studentError.textContent = '';
+
+                fetch(`/api/student/${vidhyarthiSankhya}`)
+                    .then(response => {
+                        if (!response.ok) {
+                            if (response.status === 404) {
+                                throw new Error(`Student ${vidhyarthiSankhya} not found`);
+                            } else {
+                                throw new Error('Server error');
+                            }
+                        }
+                        return response.json();
+                    })
+                    .then(student => {
+                        console.log('Student found:', student);
+                        studentInfo.textContent = '';
+
+                        // Check if student is assigned to selected event
+                        checkStudentEventAssignment(student.vidhyarthi_sankhya, student);
+                    })
+                    .catch(error => {
+                        console.error('Error fetching student:', error);
+                        studentInfo.textContent = '';
+                        studentError.textContent = error.message;
+                    });
+            }
+
+            // Process multiple student IDs by vidhyarthi_sankhya
+            function processMultipleStudents(input) {
+                // Split by commas or spaces and clean up
+                const studentIds = input.split(/[, ]+/)
+                    .map(id => id.trim())
+                    .filter(id => id.length > 0);
+
+                console.log('Processing multiple student IDs by vidhyarthi_sankhya:', studentIds);
+
+                if (studentIds.length === 0) {
+                    studentError.textContent = 'No valid student IDs found';
+                    return;
+                }
+
+                // Show loading
+                studentInfo.textContent = `Searching for ${studentIds.length} students...`;
+                studentError.textContent = '';
+
+                // Use batch endpoint to fetch all students at once
+                fetch('/api/students/batch', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ studentIds: studentIds })
+                })
+                    .then(response => {
+                        if (!response.ok) {
+                            throw new Error('Failed to fetch students');
+                        }
+                        return response.json();
+                    })
+                    .then(students => {
+                        console.log('Batch students found:', students);
+
+                        if (students.length === 0) {
+                            studentInfo.textContent = '';
+                            studentError.textContent = 'No students found';
+                            return;
+                        }
+
+                        // Check event assignment for each student
+                        students.forEach(student => {
+                            checkStudentEventAssignment(student.vidhyarthi_sankhya, student);
+                        });
+
+                        studentInfo.textContent = `Found ${students.length} student(s)`;
+                        studentSearchInput.value = '';
+
+                        // Clear info message after 3 seconds
+                        setTimeout(() => {
+                            studentInfo.textContent = '';
+                        }, 3000);
+
+                    })
+                    .catch(error => {
+                        console.error('Error batch fetching students:', error);
+                        studentInfo.textContent = '';
+                        studentError.textContent = error.message;
+                    });
+            }
+
+            // Check if student is assigned to the selected event
+            function checkStudentEventAssignment(studentId, student) {
+                fetch(`/api/students/event/${selectedEventId}`)
+                    .then(response => {
+                        if (!response.ok) {
+                            throw new Error('Failed to fetch event students');
+                        }
+                        return response.json();
+                    })
+                    .then(eventStudents => {
+                        const isAssigned = eventStudents.some(s => s.vidhyarthi_sankhya == studentId);
+
+                        if (isAssigned) {
+                            addStudent(student);
+                        } else {
+                            studentError.textContent = `Student ${studentId} is not assigned to the selected event`;
+
+                            // Clear error after 3 seconds
+                            setTimeout(() => {
+                                if (studentError.textContent === `Student ${studentId} is not assigned to the selected event`) {
+                                    studentError.textContent = '';
+                                }
+                            }, 3000);
+                        }
+                    })
+                    .catch(error => {
+                        console.error('Error checking event assignment:', error);
+                        studentError.textContent = 'Error checking student event assignment';
+                    });
+            }
+
+            // Add student to selected list
+            function addStudent(student) {
+                // Check if student object has the expected structure
+                if (!student || !student.vidhyarthi_sankhya) {
+                    console.error('Invalid student object:', student);
+                    studentError.textContent = 'Invalid student data received';
+                    return;
+                }
+
+                // Check if student is already selected
+                if (selectedStudents.some(s => s.vidhyarthi_sankhya === student.vidhyarthi_sankhya)) {
+                    studentError.textContent = `Student ${student.vidhyarthi_sankhya} already selected`;
+
+                    // Clear error after 3 seconds
+                    setTimeout(() => {
+                        if (studentError.textContent === `Student ${student.vidhyarthi_sankhya} already selected`) {
+                            studentError.textContent = '';
+                        }
+                    }, 3000);
+                    return;
+                }
+
+                // Ensure name is properly set
+                const studentWithName = {
+                    vidhyarthi_sankhya: student.vidhyarthi_sankhya,
+                    name: student.name || student.name_english || student.name_telugu || student.name_sanskrit || `Student ${student.vidhyarthi_sankhya}`,
+                    selected: true
+                };
+
+                console.log('Student with processed name:', studentWithName);
+
+                // Add to selected students array
+                selectedStudents.push(studentWithName);
+
+                // Update UI
+                renderSelectedStudents();
+                updateFormState();
+
+                // Clear error
+                studentError.textContent = '';
+            }
+
+            // Handle checkbox change
+            function handleCheckboxChange(vidhyarthiSankhya, isChecked) {
+                const studentIndex = selectedStudents.findIndex(s => s.vidhyarthi_sankhya === vidhyarthiSankhya);
+                if (studentIndex !== -1) {
+                    selectedStudents[studentIndex].selected = isChecked;
+
+                    // If unchecked, remove from list after a delay for smooth UX
+                    if (!isChecked) {
+                        setTimeout(() => {
+                            selectedStudents = selectedStudents.filter(s => s.selected);
+                            renderSelectedStudents();
+                            updateFormState();
+                        }, 300);
+                    }
+                }
+            }
+
+            // Render selected students in UI
+            function renderSelectedStudents() {
+                selectedStudentsContainer.innerHTML = '';
+
+                const selectedCount = selectedStudents.filter(s => s.selected).length;
+
+                if (selectedCount === 0) {
+                    selectedStudentsContainer.innerHTML = '<p>No students selected. Uncheck students to remove them from the list.</p>';
+                    submitAadaraBtn.textContent = 'Submit Aadara (₹200 each)';
+                    return;
+                }
+
+                selectedStudents.forEach(student => {
+                    const studentItem = document.createElement('div');
+                    studentItem.className = `student-item ${!student.selected ? 'removed' : ''}`;
+                    studentItem.innerHTML = `
+                    <input type="checkbox" class="student-checkbox" 
+                           ${student.selected ? 'checked' : ''} 
+                           data-vidhyarthi-sankhya="${student.vidhyarthi_sankhya}">
+                    <div class="student-info">
+                        <div class="student-id">${student.vidhyarthi_sankhya}</div>
+                        <div class="student-name">${student.name}</div>
+                    </div>
+                `;
+
+                    // Add event listener to checkbox
+                    const checkbox = studentItem.querySelector('.student-checkbox');
+                    checkbox.addEventListener('change', function () {
+                        handleCheckboxChange(student.vidhyarthi_sankhya, this.checked);
+                    });
+
+                    selectedStudentsContainer.appendChild(studentItem);
+                });
+
+                // Update submit button text with count
+                submitAadaraBtn.textContent = `Submit Aadara (₹${200 * selectedCount} for ${selectedCount} student${selectedCount !== 1 ? 's' : ''})`;
+            }
+
+            // Handle form submission
+            async function handleSubmit() {
+                if (!selectedEventId) {
+                    alert('Please select an event first');
+                    return;
+                }
+
+                // Get only selected students
+                const finalSelectedStudents = selectedStudents.filter(student => student.selected);
+
+                if (finalSelectedStudents.length === 0) {
+                    alert('Please select at least one student to receive Aadara amount');
+                    return;
+                }
+
+                // Prepare data for submission
+                const formData = {
+                    event_id: selectedEventId,
+                    students: finalSelectedStudents.map(student => student.vidhyarthi_sankhya)
+                };
+
+                console.log('Aadara form data to submit:', formData);
+
+                // Show loading state
+                const originalText = submitAadaraBtn.textContent;
+                submitAadaraBtn.innerHTML = '<span class="loading"></span> Submitting...';
+                submitAadaraBtn.disabled = true;
+
+                try {
+                    // Submit to server
+                    const response = await fetch('/api/aadara-amount', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json'
+                        },
+                        body: JSON.stringify(formData)
+                    });
+
+                    const result = await response.json();
+
+                    if (!response.ok) {
+                        throw new Error(result.error || 'Failed to submit Aadara amount');
+                    }
+
+                    console.log('Success response:', result);
+
+                    // Show success message
+                    successMessage.textContent = result.message;
+                    successMessage.style.display = 'block';
+
+                    // Reset form after successful submission
+                    setTimeout(() => {
+                        resetForm();
+                    }, 5000);
+
+                } catch (error) {
+                    console.error('Error submitting Aadara amount:', error);
+                    alert(`Error: ${error.message}`);
+                } finally {
+                    // Restore button state
+                    submitAadaraBtn.textContent = originalText;
+                    submitAadaraBtn.disabled = false;
+                }
+            }
+
+            // Clear messages
+            function clearMessages() {
+                studentInfo.textContent = '';
+                studentError.textContent = '';
+                eventError.textContent = '';
+            }
+
+            // Reset form
+            function resetForm() {
+                selectedStudents = [];
+                selectedEventId = null;
+                eventSelect.value = '';
+                renderSelectedStudents();
+                studentSearchInput.value = '';
+                successMessage.style.display = 'none';
+                clearMessages();
+                updateFormState();
+            }
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="te">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Logs - శ్రీ వేద సభాలు పరీక్షలు</title>
+    <link rel="icon" type="image/png" href="notebook-pen.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Tabs -->
+    <div class="tab-container">
+        <button class="tab-button" onclick="window.location.href='index.html'">Home</button>
+        <button class="tab-button" onclick="window.location.href='submit-marks.html'">Submit Marks</button>
+        <button class="tab-button" onclick="window.location.href='patta.html'">Patta Marks</button>
+        <button class="tab-button" onclick="window.location.href='fetch-Student.html'">Fetch Student Data</button>
+        <button class="tab-button" onclick="window.location.href='patta-list.html'">Patta List Students</button>
+        <button class="tab-button" onclick="window.location.href='register-student.html'">Register Student</button>
+        <button class="tab-button" onclick="window.location.href='assign-students.html'">Assign Students</button>
+        <button class="tab-button" onclick="window.location.href='admin-actions.html'">Admin Actions</button>
+        <button class="tab-button active" onclick="window.location.href='view-logs.html'">View Logs</button>
+    </div>
+
+    <div class="logs-container">
+        <h2>System Logs</h2>
+
+        <div class="log-controls">
+            <input type="date" id="logDate" value="">
+            
+            <select id="logLevel">
+                <option value="all">All Levels</option>
+                <option value="ERROR">Errors Only</option>
+                <option value="WARN">Warnings Only</option>
+                <option value="INFO">Info Only</option>
+                <option value="DEBUG">Debug Only</option>
+            </select>
+            <input type="text" id="searchText" placeholder="Search logs...">
+
+            <button onclick="loadLogs()">Load Logs</button>
+            <button onclick="clearLogs()">Clear View</button>
+            <button onclick="refreshLogs()">Refresh</button>
+        </div>
+
+        <div class="log-content" id="logContent">
+            Logs will appear here. Select a date and click "Load Logs".
+        </div>
+    </div>
+    
+     <script>
+        // Set today's date as default
+        function setDefaultDate() {
+            const today = new Date();
+            const formattedDate = today.toISOString().split('T')[0];
+            document.getElementById('logDate').value = formattedDate;
+            return formattedDate;
+        }
+
+        // Load logs based on selected filters
+        async function loadLogs() {
+            const dateInput = document.getElementById('logDate');
+            const date = dateInput.value;
+            const level = document.getElementById('logLevel').value;
+            const searchText = document.getElementById('searchText').value;
+
+            if (!date) {
+                alert('Please select a date');
+                return;
+            }
+
+            try {
+                const params = new URLSearchParams();
+                params.append('level', level);
+                if (searchText) params.append('search', searchText);
+
+                const response = await fetch(`/api/logs/${date}?${params.toString()}`);
+                const logs = await response.json();
+
+                const logContent = document.getElementById('logContent');
+                logContent.innerHTML = '';
+
+                if (logs.length === 0) {
+                    logContent.innerHTML = 'No logs found for the selected criteria.';
+                    return;
+                }
+
+                logs.forEach(log => {
+                    const logEntry = document.createElement('div');
+                    logEntry.className = `log-entry log-${log.level.toLowerCase()}`;
+                    
+                    // Create a more detailed log entry display
+                    const timestampSpan = document.createElement('span');
+                    timestampSpan.className = 'log-timestamp';
+                    timestampSpan.textContent = `[${log.timestamp}]`;
+                    
+                    const levelSpan = document.createElement('span');
+                    levelSpan.className = `log-level log-${log.level.toLowerCase()}`;
+                    levelSpan.textContent = `[${log.level}]`;
+                    
+                    const messageSpan = document.createElement('span');
+                    messageSpan.className = 'log-message';
+                    messageSpan.textContent = log.message;
+                    
+                    logEntry.appendChild(timestampSpan);
+                    logEntry.appendChild(levelSpan);
+                    logEntry.appendChild(messageSpan);
+                    
+                    // Add data if available
+                    if (log.data) {
+                        const dataDiv = document.createElement('div');
+                        dataDiv.className = 'log-data';
+                        dataDiv.textContent = JSON.stringify(log.data, null, 2);
+                        dataDiv.style.display = 'none'; // Hidden by default
+                        logEntry.appendChild(dataDiv);
+                        
+                        // Add toggle button for data
+                        const toggleBtn = document.createElement('button');
+                        toggleBtn.textContent = 'Show Data';
+                        toggleBtn.className = 'toggle-data-btn';
+                        toggleBtn.onclick = function() {
+                            if (dataDiv.style.display === 'none') {
+                                dataDiv.style.display = 'block';
+                                toggleBtn.textContent = 'Hide Data';
+                            } else {
+                                dataDiv.style.display = 'none';
+                                toggleBtn.textContent = 'Show Data';
+                            }
+                        };
+                        logEntry.appendChild(toggleBtn);
+                    }
+                    
+                    logContent.appendChild(logEntry);
+                });
+            } catch (error) {
+                console.error('Error loading logs:', error);
+                document.getElementById('logContent').innerHTML = 'Error loading logs. Please try again.';
+            }
+        }
+
+        // Clear the log view
+        function clearLogs() {
+            document.getElementById('logContent').innerHTML = '';
+        }
+
+        // Refresh logs with current filters
+        function refreshLogs() {
+            loadLogs();
+        }
+
+        // Initialize when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            // Set default date to today
+            setDefaultDate();
+            
+            // Load today's logs automatically
+            loadLogs();
+
+            // Add event listeners for real-time filtering
+            document.getElementById('logLevel').addEventListener('change', loadLogs);
+            document.getElementById('logDate').addEventListener('change', loadLogs);
+            document.getElementById('searchText').addEventListener('keyup', function(event) {
+                if (event.key === 'Enter') {
+                    loadLogs();
+                }
+            });
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,1413 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>శ్రీ వేద సభాలు పరీక్షలు 2025 - Fetch Student Data</title>
+    <link rel="icon" type="image/png" href="notebook-pen.png">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Add this style for notification */
+        .notification {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            padding: 15px 20px;
+            background-color: #4CAF50;
+            color: white;
+            border-radius: 4px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+            opacity: 0;
+            transition: opacity 0.5s ease-in-out;
+            display: flex;
+            align-items: center;
+        }
+
+        .notification.show {
+            opacity: 1;
+        }
+
+        .notification-icon {
+            margin-right: 10px;
+            font-size: 20px;
+        }
+
+        /* Add style for student name display */
+        .student-name-display {
+            margin: 10px 0;
+            padding: 8px 12px;
+            background-color: #f0f8ff;
+            border-radius: 4px;
+            border-left: 4px solid #4CAF50;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        /* Style for event filter */
+        .event-filter-container {
+            margin: 15px 0;
+            padding: 10px;
+            background-color: #f9f9f9;
+            border-radius: 4px;
+            border: 1px solid #ddd;
+        }
+
+        .event-filter-container select {
+            padding: 8px;
+            margin-right: 10px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+
+        .event-filter-container button {
+            padding: 8px 15px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .event-filter-container button:hover {
+            background-color: #45a049;
+        }
+
+        /* Style for student list */
+        .student-list-container {
+            margin: 15px 0;
+            max-height: 300px;
+            overflow-y: auto;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            display: none;
+        }
+
+        .student-list {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .student-list li {
+            padding: 10px;
+            border-bottom: 1px solid #eee;
+            cursor: pointer;
+        }
+
+        .student-list li:hover {
+            background-color: #f0f8ff;
+        }
+
+        .student-list li.selected {
+            background-color: #e0f0e0;
+            font-weight: bold;
+        }
+
+        /* Style for patta marks section */
+        .patta-marks-container {
+            margin: 15px 0;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            padding: 10px;
+        }
+
+        .patta-input {
+            width: 100%;
+            padding: 4px;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+        }
+
+        .patta-readonly {
+            background-color: #f5f5f5;
+            border: 1px solid #ddd;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="loading" id="loading-overlay">
+        <div class="loading-spinner"></div>
+    </div>
+
+    <!-- Notification element -->
+    <div id="notification" class="notification">
+        <span class="notification-icon">✓</span>
+        <span id="notification-message">Marks updated successfully</span>
+    </div>
+
+    <div class="container">
+        <div class="tab-container">
+            <button class="tab-button" onclick="window.location.href='index.html'">Home</button>
+            <button class="tab-button" onclick="window.location.href='submit-marks.html'">Submit Marks</button>
+            <button class="tab-button" onclick="window.location.href='patta.html'">Patta Marks</button>
+            <button class="tab-button active">Fetch Student Data</button>
+            <button class="tab-button" onclick="window.location.href='patta-list.html'">Patta List Students</button>
+            <button class="tab-button" onclick="window.location.href='register-student.html'">Register Student</button>
+            <button class="tab-button" onclick="window.location.href='assign-students.html'">Assign Students</button>
+            <button class="tab-button" onclick="window.location.href='admin-actions.html'">Admin Actions</button>
+            <button class="tab-button" onclick="window.location.href='view-logs.html'">View Logs</button>
+        </div>
+
+        <div class="tab-content" style="display: block;">
+            <h2>Filter Students by Event</h2>
+            <div class="event-filter-container">
+                <label for="event-filter">Select Event:</label>
+                <select id="event-filter">
+                    <option value="">-- Select Event --</option>
+                </select>
+                <button onclick="fetchStudentsByEvent()">Load Students</button>
+            </div>
+
+            <div id="student-list-container" class="student-list-container">
+                <h3>Students in Selected Event:</h3>
+                <ul id="student-list" class="student-list"></ul>
+            </div>
+
+            <h2>విద్యార్థి సంఖ్య (Vidhyarthi Sankhya):</h2>
+            <div class="search-container">
+                <input type="text" id="vidhyarthi-sankhya" placeholder="Enter Vidhyarthi Sankhya">
+                <button class="fetch-data" onclick="fetchStudentData()">Fetch Data</button>
+            </div>
+
+            <!-- Student name display -->
+            <div id="student-name-display" class="student-name-display" style="display: none;">
+                Student: <span id="student-name"></span>
+            </div>
+
+            <div id="error-message" class="error-message" style="display: none;"></div>
+
+            <div class="results-summary">
+                <h3>మార్కుల సారాంశం (Marks Summary by Exam Type)</h3>
+                <table class="full-width-table">
+                    <thead>
+                        <tr>
+                            <th>Exam Type</th>
+                            <th>Vedam</th>
+                            <th>Sakha</th>
+                            <th>Type</th>
+                            <th>Total Questions</th>
+                            <th>Total Old Marks</th>
+                            <th>Total New Marks</th>
+                            <th>Old Pass Count</th>
+                            <th>New Pass Count</th>
+                            <th>Vishesham Count</th>
+                        </tr>
+                    </thead>
+                    <tbody id="marks-summary">
+                        <tr>
+                            <td colspan="10" class="no-data">Marks summary will appear here</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Patta Marks Display Section -->
+            <div class="results-summary">
+                <h3>పట్ట మార్కులు (Patta Marks)</h3>
+                <div class="edit-controls">
+                    <button class="edit-patta-btn" onclick="enablePattaEditing()">Edit Patta Marks</button>
+                    <button class="save-patta-btn" onclick="savePattaChanges()" style="display: none;">Save Patta
+                        Changes</button>
+                    <button class="cancel-patta-btn" onclick="cancelPattaEditing()"
+                        style="display: none;">Cancel</button>
+                </div>
+                <div id="patta-marks-container">
+                    <table class="full-width-table">
+                        <thead>
+                            <tr>
+                                <th>Student Name</th>
+                                <th>Vedam</th>
+                                <th>Sakha</th>
+                                <th>Exam Type</th>
+                                <th>Patta Percentage</th>
+                                <th>Sreni</th>
+                                <th>Patta Date</th>
+                                <th>Patta Number</th>
+                                <th>Remarks</th>
+                                <th>Pass Status</th>
+                                <th>Vishesham</th>
+                            </tr>
+                        </thead>
+                        <tbody id="patta-marks-details">
+                            <tr>
+                                <td colspan="11" class="no-data">No patta marks data available</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="results-summary">
+                <h3>మార్కుల వివరాలు (Marks Details)</h3>
+                <div class="edit-controls">
+                    <button class="edit-all-btn" onclick="enableAllEditing()">Edit All Marks</button>
+                    <button class="save-all-btn" onclick="saveAllChanges()">Save All Changes</button>
+                    <button class="cancel-edit-btn" onclick="cancelAllEditing()">Cancel</button>
+                </div>
+                <div id="exam-type-tabs" class="tab-container" style="margin-bottom: 10px;"></div>
+                <div id="exam-type-content">
+                    <table class="full-width-table">
+                        <thead>
+                            <tr>
+                                <th>Exam Type</th>
+                                <th>Vedam</th>
+                                <th>Sakha</th>
+                                <th>Type</th>
+                                <th>Event ID</th>
+                                <th>Day</th>
+                                <th>Khanda No</th>
+                                <th>Question No</th>
+                                <th>Old Mark</th>
+                                <th>New Mark</th>
+                                <th>Old Pass</th>
+                                <th>New Pass</th>
+                                <th>Vishesham</th>
+                            </tr>
+                        </thead>
+                        <tbody id="marks-details">
+                            <tr>
+                                <td colspan="13" class="no-data">No marks data available</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Global variable to store current marks data
+        let currentMarksData = [];
+        let originalMarksData = [];
+        let currentStudents = [];
+        let currentPattaData = [];
+        let originalPattaData = [];
+
+        // Show loading overlay
+        function showLoading() {
+            const overlay = document.getElementById('loading-overlay');
+            if (overlay) overlay.style.display = 'flex';
+        }
+
+        // Hide loading overlay
+        function hideLoading() {
+            const overlay = document.getElementById('loading-overlay');
+            if (overlay) overlay.style.display = 'none';
+        }
+
+        // Show error message
+        function showError(message) {
+            const errorDiv = document.getElementById('error-message');
+            if (errorDiv) {
+                errorDiv.textContent = message;
+                errorDiv.style.display = 'block';
+            }
+        }
+
+        // Hide error message
+        function hideError() {
+            const errorDiv = document.getElementById('error-message');
+            if (errorDiv) errorDiv.style.display = 'none';
+        }
+
+        // Show success notification
+        function showNotification(message) {
+            const notification = document.getElementById('notification');
+            const messageElement = document.getElementById('notification-message');
+
+            if (notification && messageElement) {
+                messageElement.textContent = message;
+                notification.classList.add('show');
+
+                // Hide after 3 seconds
+                setTimeout(() => {
+                    notification.classList.remove('show');
+                }, 3000);
+            }
+        }
+
+        // Display student name
+        function displayStudentName(student) {
+            const studentNameDisplay = document.getElementById('student-name-display');
+            const studentNameSpan = document.getElementById('student-name');
+
+            if (!student || !student.name_english) {
+                studentNameDisplay.style.display = 'none';
+                return;
+            }
+
+            studentNameSpan.textContent = student.name_english;
+            studentNameDisplay.style.display = 'inline-block';
+        }
+
+        // Create tabs for exam types
+        function createExamTypeTabs(examTypes) {
+            const tabsContainer = document.getElementById('exam-type-tabs');
+            if (!tabsContainer) return;
+
+            tabsContainer.innerHTML = '';
+
+            examTypes.forEach((type, index) => {
+                const button = document.createElement('button');
+                button.className = `tab-button ${index === 0 ? 'active' : ''}`;
+                button.textContent = type.exam_type || `Exam Type ${type.exam_type_id}`;
+                button.setAttribute('data-exam-type-id', type.exam_type_id);
+                button.onclick = () => showExamTypeMarks(type.exam_type_id);
+                tabsContainer.appendChild(button);
+            });
+        }
+
+        // Show marks for specific exam type
+        function showExamTypeMarks(examTypeId) {
+            const filteredMarks = currentMarksData.filter(mark => mark.exam_type_id === examTypeId);
+
+            const marksTable = document.getElementById('marks-details');
+            if (!marksTable) return;
+
+            if (filteredMarks.length === 0) {
+                marksTable.innerHTML = `
+            <tr>
+                <td colspan="13" class="no-data">No marks found for this exam type</td>
+            </tr>
+        `;
+            } else {
+                marksTable.innerHTML = filteredMarks.map(mark => `
+            <tr data-mark-id="${mark.mark_id}" data-mark-type="${mark.mark_type}">
+                <td>${mark.exam_type || `Type ${mark.exam_type_id}`}</td>
+                <td>${mark.vedam || '-'}</td>
+                <td>${mark.sakha || '-'}</td>
+                <td>${mark.mark_type || '-'}</td>
+                <td>${mark.event_id}</td>
+                <td>${mark.day || '-'}</td>
+                <td>${mark.khanda_no}</td>
+                <td>${mark.question_no}</td>
+                <td><input type="number" class="old-mark" value="${mark.old_mark !== null ? mark.old_mark : ''}" min="0" max="10" disabled></td>
+                <td><input type="number" class="new-mark" value="${mark.new_mark !== null ? mark.new_mark : ''}" min="0" max="10" disabled></td>
+                <td class="old-pass">${mark.old_pass ? 'Yes' : 'No'}</td>
+                <td class="new-pass">${mark.new_pass ? 'Yes' : 'No'}</td>
+                <td class="vishesham">${mark.vishesham ? 'Yes' : 'No'}</td>
+            </tr>
+        `).join('');
+            }
+
+            // Update active tab
+            const tabs = document.querySelectorAll('#exam-type-tabs .tab-button');
+            tabs.forEach(tab => {
+                tab.classList.remove('active');
+                if (tab.getAttribute('data-exam-type-id') === examTypeId.toString()) {
+                    tab.classList.add('active');
+                }
+            });
+        }
+
+        // Enable editing for all rows
+        function enableAllEditing() {
+            // Store original data for cancel operation
+            originalMarksData = JSON.parse(JSON.stringify(currentMarksData));
+
+            // Enable all input fields
+            const inputs = document.querySelectorAll('#marks-details input[type="number"]');
+            inputs.forEach(input => {
+                input.disabled = false;
+            });
+
+            // Toggle button visibility
+            document.querySelector('.edit-all-btn').style.display = 'none';
+            document.querySelector('.save-all-btn').style.display = 'inline-block';
+            document.querySelector('.cancel-edit-btn').style.display = 'inline-block';
+        }
+
+        // Cancel all editing
+        function cancelAllEditing() {
+            // Restore original data
+            currentMarksData = JSON.parse(JSON.stringify(originalMarksData));
+
+            // Disable all input fields and reset values
+            const rows = document.querySelectorAll('#marks-details tr');
+            rows.forEach(row => {
+                const markId = row.getAttribute('data-mark-id');
+                const originalMark = originalMarksData.find(mark => mark.mark_id == markId);
+
+                if (originalMark) {
+                    const oldMarkInput = row.querySelector('.old-mark');
+                    const newMarkInput = row.querySelector('.new-mark');
+
+                    oldMarkInput.value = originalMark.old_mark !== null ? originalMark.old_mark : '';
+                    newMarkInput.value = originalMark.new_mark !== null ? originalMark.new_mark : '';
+                    oldMarkInput.disabled = true;
+                    newMarkInput.disabled = true;
+
+                    row.querySelector('.old-pass').textContent = originalMark.old_pass ? 'Yes' : 'No';
+                    row.querySelector('.new-pass').textContent = originalMark.new_pass ? 'Yes' : 'No';
+                    row.querySelector('.vishesham').textContent = originalMark.vishesham ? 'Yes' : 'No';
+                }
+            });
+
+            // Toggle button visibility
+            document.querySelector('.edit-all-btn').style.display = 'inline-block';
+            document.querySelector('.save-all-btn').style.display = 'none';
+            document.querySelector('.cancel-edit-btn').style.display = 'none';
+        }
+
+        // Save all changes
+        async function saveAllChanges() {
+            const rows = document.querySelectorAll('#marks-details tr');
+            const updates = [];
+            let hasErrors = false;
+
+            // Validate all rows first
+            rows.forEach(row => {
+                const markId = row.getAttribute('data-mark-id');
+                const markType = row.getAttribute('data-mark-type');
+                const oldMarkInput = row.querySelector('.old-mark');
+                const newMarkInput = row.querySelector('.new-mark');
+
+                const oldMark = oldMarkInput.value ? parseInt(oldMarkInput.value) : null;
+                const newMark = newMarkInput.value ? parseInt(newMarkInput.value) : null;
+
+                // Validate marks
+                if (oldMark !== null && (oldMark < 0 || oldMark > 10)) {
+                    alert(`Old mark must be between 0 and 10 (Khanda ${row.querySelector('td:nth-child(7)').textContent}, Question ${row.querySelector('td:nth-child(8)').textContent})`);
+                    hasErrors = true;
+                    return;
+                }
+                if (newMark !== null && (newMark < 0 || newMark > 10)) {
+                    alert(`New mark must be between 0 and 10 (Khanda ${row.querySelector('td:nth-child(7)').textContent}, Question ${row.querySelector('td:nth-child(8)').textContent})`);
+                    hasErrors = true;
+                    return;
+                }
+                if (oldMark !== null && newMark !== null) {
+                    alert(`Cannot have both old and new marks (Khanda ${row.querySelector('td:nth-child(7)').textContent}, Question ${row.querySelector('td:nth-child(8)').textContent})`);
+                    hasErrors = true;
+                    return;
+                }
+
+                // Calculate pass status
+                const oldPass = oldMark !== null && oldMark > 5 ? 1 : 0;
+                const newPass = newMark !== null && newMark >= 5 ? 1 : 0;
+                const vishesham = newMark === 9 || newMark === 10 ? 1 : 0;
+
+                updates.push({
+                    markId,
+                    markType,
+                    oldMark,
+                    newMark,
+                    oldPass,
+                    newPass,
+                    vishesham,
+                    row
+                });
+            });
+
+            if (hasErrors) {
+                return;
+            }
+
+            try {
+                showLoading();
+
+                // Process all updates
+                for (const update of updates) {
+                    const endpoint = update.markType === 'patta' ?
+                        `http://localhost:3000/api/patta-marks/${update.markId}` :
+                        `http://localhost:3000/api/marks/${update.markId}`;
+
+                    const response = await fetch(endpoint, {
+                        method: 'PUT',
+                        headers: {
+                            'Content-Type': 'application/json'
+                        },
+                        body: JSON.stringify({
+                            old_mark: update.oldMark,
+                            new_mark: update.newMark,
+                            old_pass: update.oldPass,
+                            new_pass: update.newPass,
+                            vishesham: update.vishesham,
+                            mark_type: update.markType
+                        })
+                    });
+
+                    const data = await response.json();
+
+                    if (!response.ok) {
+                        throw new Error(data.error || `Failed to update mark ID ${update.markId}`);
+                    }
+
+                    // Update the display
+                    update.row.querySelector('.old-pass').textContent = update.oldPass ? 'Yes' : 'No';
+                    update.row.querySelector('.new-pass').textContent = update.newPass ? 'Yes' : 'No';
+                    update.row.querySelector('.vishesham').textContent = update.vishesham ? 'Yes' : 'No';
+
+                    // Disable inputs
+                    update.row.querySelector('.old-mark').disabled = true;
+                    update.row.querySelector('.new-mark').disabled = true;
+
+                    // Update the local data
+                    const updatedMark = currentMarksData.find(mark => mark.mark_id == update.markId);
+                    if (updatedMark) {
+                        updatedMark.old_mark = update.oldMark;
+                        updatedMark.new_mark = update.newMark;
+                        updatedMark.old_pass = update.oldPass;
+                        updatedMark.new_pass = update.newPass;
+                        updatedMark.vishesham = update.vishesham;
+                    }
+                }
+
+                // Toggle button visibility
+                document.querySelector('.edit-all-btn').style.display = 'inline-block';
+                document.querySelector('.save-all-btn').style.display = 'none';
+                document.querySelector('.cancel-edit-btn').style.display = 'none';
+
+                // Refresh the marks summary
+                const vidhyarthiSankhya = document.getElementById('vidhyarthi-sankhya').value.trim();
+                if (vidhyarthiSankhya) {
+                    await fetchMarksSummary(vidhyarthiSankhya);
+                }
+
+                // Show success notification
+                showNotification('Marks updated successfully!');
+
+            } catch (error) {
+                console.error('Error updating marks:', error);
+                alert('Failed to update marks: ' + error.message);
+                cancelAllEditing();
+            } finally {
+                hideLoading();
+            }
+        }
+
+        // Display marks summary
+        function displayMarksSummary(data) {
+            const summaryTable = document.getElementById('marks-summary');
+            if (!summaryTable) return;
+
+            if (!data || data.length === 0) {
+                summaryTable.innerHTML = `
+            <tr>
+                <td colspan="10" class="no-data">No marks summary available</td>
+            </tr>
+        `;
+                return;
+            }
+
+            summaryTable.innerHTML = data.map(summary => `
+        <tr>
+            <td>${summary.exam_type || `Type ${summary.exam_type_id}`}</td>
+            <td>${summary.vedam || '-'}</td>
+            <td>${summary.sakha || '-'}</td>
+            <td>${summary.mark_type || '-'}</td>
+            <td>${summary.total_questions_attempted}</td>
+            <td>${summary.total_old_marks || '0'}</td>
+            <td>${summary.total_new_marks || '0'}</td>
+            <td>${summary.old_pass_count}</td>
+            <td>${summary.new_pass_count}</td>
+            <td>${summary.vishesham_count}</td>
+        </tr>
+    `).join('');
+        }
+
+        // Enhanced error handling in fetchMarksSummary
+        async function fetchMarksSummary(vidhyarthiSankhya) {
+            try {
+                const response = await fetch(`http://localhost:3000/api/student/marks-summary/${vidhyarthiSankhya}`);
+                if (!response.ok) {
+                    if (response.status === 404) {
+                        // Handle case where no marks are found for the student
+                        const summaryTable = document.getElementById('marks-summary');
+                        if (summaryTable) {
+                            summaryTable.innerHTML = `
+                                <tr>
+                                    <td colspan="10" class="no-data">No marks found for this student</td>
+                                </tr>
+                            `;
+                        }
+                        return;
+                    }
+
+                    const errorData = await response.json().catch(() => ({}));
+                    throw new Error(errorData.error || `Server error: ${response.status}`);
+                }
+
+                const data = await response.json();
+                displayMarksSummary(data.marksSummary);
+            } catch (error) {
+                console.error('Error fetching marks summary:', error);
+                const summaryTable = document.getElementById('marks-summary');
+                if (summaryTable) {
+                    summaryTable.innerHTML = `
+                <tr>
+                    <td colspan="10" class="no-data">Error: ${error.message}</td>
+                </tr>
+            `;
+                }
+            }
+        }
+
+        // Fetch patta marks for student
+        async function fetchPattaMarks(vidhyarthiSankhya) {
+            try {
+                const response = await fetch(`http://localhost:3000/api/student/patta-marks/${vidhyarthiSankhya}`);
+                if (!response.ok) {
+                    if (response.status === 404) {
+                        // No patta marks found is not an error
+                        displayPattaMarks([]);
+                        return;
+                    }
+                    throw new Error('Failed to fetch patta marks');
+                }
+
+                const data = await response.json();
+                displayPattaMarks(data);
+            } catch (error) {
+                console.error('Error fetching patta marks:', error);
+                displayPattaMarks([]);
+            }
+        }
+
+        // Display patta marks
+        // function displayPattaMarks(pattaData) {
+        //     currentPattaData = pattaData;
+        //     originalPattaData = JSON.parse(JSON.stringify(pattaData));
+
+        //     const pattaTable = document.getElementById('patta-marks-details');
+        //     if (!pattaTable) return;
+
+        //     if (!pattaData || pattaData.length === 0) {
+        //         pattaTable.innerHTML = `
+        //     <tr>
+        //         <td colspan="11" class="no-data">No patta marks found</td>
+        //     </tr>
+        // `;
+        //         return;
+        //     }
+
+        //     // Get student name
+        //     const studentName = document.getElementById('student-name').textContent || 'Unknown';
+
+        //     pattaTable.innerHTML = pattaData.map(patta => {
+        //         const passStatus = patta.patta_percentage >= 50 ? 'Pass' : 'Fail';
+        //         const vishesham = patta.patta_percentage >= 90 ? 'Yes' : 'No';
+
+        //         return `
+        //         <tr data-patta-id="${patta.patta_id}">
+        //             <td>${studentName}</td>
+        //             <td>${patta.vedam || '-'}</td>
+        //             <td>${patta.sakha || '-'}</td>
+        //             <td>${patta.exam_type || '-'}</td>
+        //             <td>
+        //                 <input type="number" class="patta-percentage" value="${patta.patta_percentage || ''}" 
+        //                        min="0" max="100" step="0.1" disabled style="width: 80px;">
+        //                 %
+        //             </td>
+        //             <td>
+        //                 <input type="text" class="patta-sreni" value="${patta.SreniName || ''}" 
+        //                        maxlength="50" disabled style="width: 100px;">
+        //             </td>
+        //             <td>
+        //                 <input type="date" class="patta-date" value="${patta.patta_date || ''}" 
+        //                        disabled style="width: 120px;">
+        //             </td>
+        //             <td>
+        //                 <input type="text" class="patta-number" value="${patta.patta_number || ''}" 
+        //                        placeholder="Enter patta number" disabled style="width: 120px;">
+        //             </td>
+        //             <td>
+        //                 <input type="text" class="patta-remarks" value="${patta.remarks || ''}" 
+        //                        placeholder="Enter remarks" disabled style="width: 150px;">
+        //             </td>
+        //             <td class="pass-status">${passStatus}</td>
+        //             <td class="vishesham">${vishesham}</td>
+        //         </tr>
+        //     `;
+        //     }).join('');
+        // }
+
+        // Display patta marks
+        function displayPattaMarks(pattaData) {
+            currentPattaData = pattaData;
+            originalPattaData = JSON.parse(JSON.stringify(pattaData));
+
+            const pattaTable = document.getElementById('patta-marks-details');
+            if (!pattaTable) return;
+
+            if (!pattaData || pattaData.length === 0) {
+                pattaTable.innerHTML = `
+            <tr>
+                <td colspan="11" class="no-data">No patta marks found</td>
+            </tr>
+        `;
+                return;
+            }
+
+            // Get student name
+            const studentName = document.getElementById('student-name').textContent || 'Unknown';
+
+            pattaTable.innerHTML = pattaData.map(patta => {
+                // Format date for input field (YYYY-MM-DD)
+                let formattedDate = '';
+                if (patta.patta_date) {
+                    try {
+                        const date = new Date(patta.patta_date);
+                        if (!isNaN(date.getTime())) {
+                            formattedDate = date.toISOString().split('T')[0];
+                        }
+                    } catch (err) {
+                        console.error('Error formatting date:', err);
+                    }
+                }
+
+                const passStatus = patta.patta_percentage >= 50 ? 'Pass' : 'Fail';
+                const vishesham = patta.patta_percentage >= 90 ? 'Yes' : 'No';
+
+                return `
+            <tr data-patta-id="${patta.patta_id}">
+                <td>${studentName}</td>
+                <td>${patta.vedam || '-'}</td>
+                <td>${patta.sakha || '-'}</td>
+                <td>${patta.exam_type || '-'}</td>
+                <td>
+                    <input type="number" class="patta-percentage" value="${patta.patta_percentage || ''}" 
+                           min="0" max="100" step="0.1" disabled style="width: 80px;">
+                    %
+                </td>
+                <td>
+                    <input type="text" class="patta-sreni" value="${patta.SreniName || ''}" 
+                           maxlength="50" disabled style="width: 100px;">
+                </td>
+                <td>
+                    <input type="date" class="patta-date" value="${formattedDate}" 
+                           disabled style="width: 120px;">
+                </td>
+                <td>
+                    <input type="text" class="patta-number" value="${patta.patta_number || ''}" 
+                           placeholder="Enter patta number" disabled style="width: 120px;">
+                </td>
+                <td>
+                    <input type="text" class="patta-remarks" value="${patta.remarks || ''}" 
+                           placeholder="Enter remarks" disabled style="width: 150px;">
+                </td>
+                <td class="pass-status">${passStatus}</td>
+                <td class="vishesham">${vishesham}</td>
+            </tr>
+        `;
+            }).join('');
+        }
+
+        // Enable patta marks editing
+        function enablePattaEditing() {
+            originalPattaData = JSON.parse(JSON.stringify(currentPattaData));
+
+            const inputs = document.querySelectorAll('#patta-marks-details input');
+            inputs.forEach(input => {
+                input.disabled = false;
+                input.classList.remove('patta-readonly');
+            });
+
+            document.querySelector('.edit-patta-btn').style.display = 'none';
+            document.querySelector('.save-patta-btn').style.display = 'inline-block';
+            document.querySelector('.cancel-patta-btn').style.display = 'inline-block';
+        }
+
+        // Cancel patta editing
+        function cancelPattaEditing() {
+            currentPattaData = JSON.parse(JSON.stringify(originalPattaData));
+
+            const rows = document.querySelectorAll('#patta-marks-details tr');
+            rows.forEach((row, index) => {
+                const originalPatta = originalPattaData[index];
+                if (originalPatta) {
+                    row.querySelector('.patta-percentage').value = originalPatta.patta_percentage || '';
+                    row.querySelector('.patta-sreni').value = originalPatta.SreniName || '';
+                    row.querySelector('.patta-date').value = originalPatta.patta_date || '';
+                    row.querySelector('.patta-number').value = originalPatta.patta_number || '';
+                    row.querySelector('.patta-remarks').value = originalPatta.remarks || '';
+
+                    // Disable inputs
+                    const inputs = row.querySelectorAll('input');
+                    inputs.forEach(input => {
+                        input.disabled = true;
+                        input.classList.add('patta-readonly');
+                    });
+
+                    // Update display fields
+                    const passStatus = originalPatta.patta_percentage >= 50 ? 'Pass' : 'Fail';
+                    const vishesham = originalPatta.patta_percentage >= 90 ? 'Yes' : 'No';
+                    row.querySelector('.pass-status').textContent = passStatus;
+                    row.querySelector('.vishesham').textContent = vishesham;
+                }
+            });
+
+            document.querySelector('.edit-patta-btn').style.display = 'inline-block';
+            document.querySelector('.save-patta-btn').style.display = 'none';
+            document.querySelector('.cancel-patta-btn').style.display = 'none';
+        }
+
+        // Save patta changes
+        // async function savePattaChanges() {
+        //     const rows = document.querySelectorAll('#patta-marks-details tr');
+        //     const updates = [];
+        //     let hasErrors = false;
+
+        //     // Validate all rows first
+        //     rows.forEach(row => {
+        //         const pattaId = row.getAttribute('data-patta-id');
+        //         const percentageInput = row.querySelector('.patta-percentage');
+        //         const sreniInput = row.querySelector('.patta-sreni');
+        //         const dateInput = row.querySelector('.patta-date');
+        //         const numberInput = row.querySelector('.patta-number');
+        //         const remarksInput = row.querySelector('.patta-remarks');
+
+        //         const percentage = percentageInput.value ? parseFloat(percentageInput.value) : null;
+        //         const sreni = sreniInput.value.trim() || null;
+        //         const pattaDate = dateInput.value || null;
+        //         const pattaNumber = numberInput.value.trim() || null;
+        //         const remarks = remarksInput.value.trim() || null;
+
+        //         // Validate percentage
+        //         if (percentage !== null && (percentage < 0 || percentage > 100)) {
+        //             alert(`Patta percentage must be between 0 and 100`);
+        //             hasErrors = true;
+        //             return;
+        //         }
+
+        //         updates.push({
+        //             pattaId,
+        //             percentage,
+        //             sreni,
+        //             pattaDate,
+        //             pattaNumber,
+        //             remarks,
+        //             row
+        //         });
+        //     });
+
+        //     if (hasErrors) {
+        //         return;
+        //     }
+
+        //     try {
+        //         showLoading();
+
+        //         // Process all updates
+        //         for (const update of updates) {
+        //             // const response = await fetch(`http://localhost:3000/api/patta/${update.pattaId}`, {
+        //             const response = await fetch(`http://localhost:3000/api/patta-marks/${update.pattaId}`, {
+        //                 method: 'PUT',
+        //                 headers: {
+        //                     'Content-Type': 'application/json'
+        //                 },
+        //                 body: JSON.stringify({
+        //                     patta_percentage: update.percentage,
+        //                     SreniName: update.sreni,
+        //                     patta_date: update.pattaDate,
+        //                     patta_number: update.pattaNumber,
+        //                     remarks: update.remarks
+        //                 })
+        //             });
+
+        //             const data = await response.json();
+
+        //             if (!response.ok) {
+        //                 throw new Error(data.error || `Failed to update patta ID ${update.pattaId}`);
+        //             }
+
+        //             // Disable inputs
+        //             const inputs = update.row.querySelectorAll('input');
+        //             inputs.forEach(input => {
+        //                 input.disabled = true;
+        //                 input.classList.add('patta-readonly');
+        //             });
+
+        //             // Update display fields
+        //             const passStatus = update.percentage >= 50 ? 'Pass' : 'Fail';
+        //             const vishesham = update.percentage >= 90 ? 'Yes' : 'No';
+        //             update.row.querySelector('.pass-status').textContent = passStatus;
+        //             update.row.querySelector('.vishesham').textContent = vishesham;
+
+        //             // Update the local data
+        //             const updatedPatta = currentPattaData.find(patta => patta.patta_id == update.pattaId);
+        //             if (updatedPatta) {
+        //                 updatedPatta.patta_percentage = update.percentage;
+        //                 updatedPatta.SreniName = update.sreni;
+        //                 updatedPatta.patta_date = update.pattaDate;
+        //                 updatedPatta.patta_number = update.pattaNumber;
+        //                 updatedPatta.remarks = update.remarks;
+        //             }
+        //         }
+
+        //         // Toggle button visibility
+        //         document.querySelector('.edit-patta-btn').style.display = 'inline-block';
+        //         document.querySelector('.save-patta-btn').style.display = 'none';
+        //         document.querySelector('.cancel-patta-btn').style.display = 'none';
+
+        //         // Show success notification
+        //         showNotification('Patta marks updated successfully!');
+
+        //     } catch (error) {
+        //         console.error('Error updating patta marks:', error);
+        //         alert('Failed to update patta marks: ' + error.message);
+        //         cancelPattaEditing();
+        //     } finally {
+        //         hideLoading();
+        //     }
+        // }
+
+        // Save patta changes
+        async function savePattaChanges() {
+            const rows = document.querySelectorAll('#patta-marks-details tr');
+            const updates = [];
+            let hasErrors = false;
+
+            // Validate all rows first
+            rows.forEach(row => {
+                const pattaId = row.getAttribute('data-patta-id');
+                const percentageInput = row.querySelector('.patta-percentage');
+                const sreniInput = row.querySelector('.patta-sreni');
+                const dateInput = row.querySelector('.patta-date');
+                const numberInput = row.querySelector('.patta-number');
+                const remarksInput = row.querySelector('.patta-remarks');
+
+                const percentage = percentageInput.value ? parseFloat(percentageInput.value) : null;
+                const sreni = sreniInput.value.trim() || null;
+                const pattaDate = dateInput.value || null;
+                const pattaNumber = numberInput.value.trim() || null;
+                const remarks = remarksInput.value.trim() || null;
+
+                // Validate percentage
+                if (percentage !== null && (percentage < 0 || percentage > 100)) {
+                    alert(`Patta percentage must be between 0 and 100`);
+                    hasErrors = true;
+                    return;
+                }
+
+                updates.push({
+                    pattaId,
+                    percentage,
+                    sreni,
+                    pattaDate,
+                    pattaNumber,
+                    remarks,
+                    row
+                });
+            });
+
+            if (hasErrors) {
+                return;
+            }
+
+            try {
+                showLoading();
+
+                // Process all updates
+                for (const update of updates) {
+                    const response = await fetch(`http://localhost:3000/api/patta/${update.pattaId}`, {
+                        method: 'PUT',
+                        headers: {
+                            'Content-Type': 'application/json'
+                        },
+                        body: JSON.stringify({
+                            patta_percentage: update.percentage,
+                            SreniName: update.sreni,
+                            patta_date: update.pattaDate,
+                            patta_number: update.pattaNumber,
+                            remarks: update.remarks
+                        })
+                    });
+
+                    const data = await response.json();
+
+                    if (!response.ok) {
+                        throw new Error(data.error || `Failed to update patta ID ${update.pattaId}`);
+                    }
+
+                    // Disable inputs
+                    const inputs = update.row.querySelectorAll('input');
+                    inputs.forEach(input => {
+                        input.disabled = true;
+                        input.classList.add('patta-readonly');
+                    });
+
+                    // Update display fields
+                    const passStatus = update.percentage >= 50 ? 'Pass' : 'Fail';
+                    const vishesham = update.percentage >= 90 ? 'Yes' : 'No';
+                    update.row.querySelector('.pass-status').textContent = passStatus;
+                    update.row.querySelector('.vishesham').textContent = vishesham;
+
+                    // Update the local data
+                    const updatedPatta = currentPattaData.find(patta => patta.patta_id == update.pattaId);
+                    if (updatedPatta) {
+                        updatedPatta.patta_percentage = update.percentage;
+                        updatedPatta.SreniName = update.sreni;
+                        updatedPatta.patta_date = update.pattaDate;
+                        updatedPatta.patta_number = update.pattaNumber;
+                        updatedPatta.remarks = update.remarks;
+                    }
+                }
+
+                // Toggle button visibility
+                document.querySelector('.edit-patta-btn').style.display = 'inline-block';
+                document.querySelector('.save-patta-btn').style.display = 'none';
+                document.querySelector('.cancel-patta-btn').style.display = 'none';
+
+                // Show success notification
+                showNotification('Patta marks updated successfully!');
+
+            } catch (error) {
+                console.error('Error updating patta marks:', error);
+                alert('Failed to update patta marks: ' + error.message);
+                cancelPattaEditing();
+            } finally {
+                hideLoading();
+            }
+        }
+
+        // Enhanced error handling in fetchStudentData
+        async function fetchStudentData() {
+            const vidhyarthiSankhya = document.getElementById('vidhyarthi-sankhya')?.value.trim();
+
+            if (!vidhyarthiSankhya) {
+                showError('Please enter Vidhyarthi Sankhya');
+                return;
+            }
+
+            showLoading();
+            hideError();
+
+            try {
+                // Fetch student details
+                const studentResponse = await fetch(`http://localhost:3000/api/student/${vidhyarthiSankhya}`);
+                if (!studentResponse.ok) {
+                    const errorData = await studentResponse.json().catch(() => ({}));
+                    throw new Error(errorData.error || 'Student not found');
+                }
+
+                const studentData = await studentResponse.json();
+
+                // Display student name
+                displayStudentName(studentData);
+
+                // Fetch marks summary
+                await fetchMarksSummary(vidhyarthiSankhya);
+
+                // Fetch patta marks
+                await fetchPattaMarks(vidhyarthiSankhya);
+
+                // Fetch detailed marks grouped by exam type
+                const marksResponse = await fetch(`http://localhost:3000/api/marks/grouped/${vidhyarthiSankhya}`);
+                if (!marksResponse.ok) {
+                    // If no marks are found, it's not an error - just display empty tables
+                    if (marksResponse.status === 404) {
+                        currentMarksData = [];
+                        originalMarksData = [];
+
+                        const marksTable = document.getElementById('marks-details');
+                        if (marksTable) {
+                            marksTable.innerHTML = `
+                                <tr>
+                                    <td colspan="13" class="no-data">No marks data available</td>
+                                </tr>
+                            `;
+                        }
+
+                        const tabsContainer = document.getElementById('exam-type-tabs');
+                        if (tabsContainer) {
+                            tabsContainer.innerHTML = '';
+                        }
+
+                        // Reset edit controls
+                        document.querySelector('.edit-all-btn').style.display = 'inline-block';
+                        document.querySelector('.save-all-btn').style.display = 'none';
+                        document.querySelector('.cancel-edit-btn').style.display = 'none';
+
+                        return;
+                    }
+
+                    const errorData = await marksResponse.json().catch(() => ({}));
+                    throw new Error(errorData.error || 'Failed to fetch marks data');
+                }
+
+                const marksData = await marksResponse.json();
+                currentMarksData = marksData.marks || [];
+                originalMarksData = JSON.parse(JSON.stringify(currentMarksData));
+                const examTypes = marksData.exam_types || [];
+
+                // Create exam type tabs
+                createExamTypeTabs(examTypes);
+
+                // Show first exam type by default if available
+                if (examTypes.length > 0) {
+                    showExamTypeMarks(examTypes[0].exam_type_id);
+                }
+
+                // Reset edit controls
+                document.querySelector('.edit-all-btn').style.display = 'inline-block';
+                document.querySelector('.save-all-btn').style.display = 'none';
+                document.querySelector('.cancel-edit-btn').style.display = 'none';
+
+            } catch (error) {
+                console.error('Error fetching data:', error);
+                showError(error.message);
+
+                // Hide student name display on error
+                displayStudentName(null);
+            } finally {
+                hideLoading();
+            }
+        }
+
+        // Load events for filter
+        async function loadEvents() {
+            try {
+                const response = await fetch('http://localhost:3000/api/events');
+                if (!response.ok) {
+                    throw new Error('Failed to load events');
+                }
+
+                const events = await response.json();
+                const eventFilter = document.getElementById('event-filter');
+                if (eventFilter) {
+                    eventFilter.innerHTML = '<option value="">-- Select Event --</option>' +
+                        events.map(event => `<option value="${event.event_id}">${event.event_name}</option>`).join('');
+                }
+            } catch (error) {
+                console.error('Error loading events:', error);
+            }
+        }
+
+        // Fetch students by event
+        // async function fetchStudentsByEvent() {
+        //     const eventId = document.getElementById('event-filter').value;
+        //     if (!eventId) {
+        //         alert('Please select an event');
+        //         return;
+        //     }
+
+        //     showLoading();
+        //     try {
+        //         const response = await fetch(`http://localhost:3000/api/students/event/${eventId}`);
+        //         if (!response.ok) {
+        //             throw new Error('Failed to fetch students');
+        //         }
+
+        //         const students = await response.json();
+        //         currentStudents = students;
+        //         displayStudentList(students);
+        //     } catch (error) {
+        //         console.error('Error fetching students:', error);
+        //         alert('Failed to fetch students: ' + error.message);
+        //     } finally {
+        //         hideLoading();
+        //     }
+        // }
+
+        // Fetch all events for the dropdown
+        async function fetchEvents() {
+            try {
+                const response = await fetch('http://localhost:3000/api/events');
+                if (!response.ok) {
+                    throw new Error('Failed to fetch events');
+                }
+
+                const events = await response.json();
+                const eventFilter = document.getElementById('event-filter');
+
+                // Clear existing options except the first one
+                eventFilter.innerHTML = '<option value="">-- Select Event --</option>';
+
+                // Add events to dropdown
+                events.forEach(event => {
+                    const option = document.createElement('option');
+                    option.value = event.event_id;
+                    // Use the correct event name format based on your database
+                    const eventName = `${event.year} - ${event.location} (${event.event_type_name || 'Event'})`;
+                    option.textContent = eventName;
+                    eventFilter.appendChild(option);
+                });
+            } catch (error) {
+                console.error('Error fetching events:', error);
+                showError('Failed to load events: ' + error.message);
+            }
+        }
+
+        // Fetch students assigned to a specific event
+        async function fetchStudentsByEvent() {
+            const eventId = document.getElementById('event-filter').value;
+
+            if (!eventId) {
+                showError('Please select an event');
+                return;
+            }
+
+            showLoading();
+            hideError();
+
+            try {
+                const response = await fetch(`http://localhost:3000/api/students/event/${eventId}`);
+                if (!response.ok) {
+                    throw new Error('Failed to fetch students for this event');
+                }
+
+                const students = await response.json();
+                currentStudents = students;
+
+                // Display student list
+                const studentListContainer = document.getElementById('student-list-container');
+                const studentList = document.getElementById('student-list');
+
+                studentList.innerHTML = '';
+
+                if (students.length === 0) {
+                    studentList.innerHTML = '<li style="padding: 15px; text-align: center; color: #666;">No students assigned to this event</li>';
+                } else {
+                    students.forEach(student => {
+                        const listItem = document.createElement('li');
+                        listItem.innerHTML = `
+                    <div><strong>${student.name_english}</strong></div>
+                    <div style="font-size: 0.9em; color: #666;">
+                        ID: ${student.vidhyarthi_sankhya} | 
+                        Vedam: ${student.veda_name || 'N/A'} | 
+                        Pathasala: ${student.pathasala_name || 'N/A'}
+                    </div>
+                `;
+                        listItem.setAttribute('data-vidhyarthi', student.vidhyarthi_sankhya);
+                        listItem.setAttribute('data-name', student.name_english);
+                        listItem.onclick = () => {
+                            // Remove selected class from all items
+                            document.querySelectorAll('#student-list li').forEach(li => {
+                                li.classList.remove('selected');
+                            });
+
+                            // Add selected class to clicked item
+                            listItem.classList.add('selected');
+
+                            // Set the vidhyarthi sankhya and fetch data
+                            document.getElementById('vidhyarthi-sankhya').value = student.vidhyarthi_sankhya;
+                            fetchStudentData();
+                        };
+                        studentList.appendChild(listItem);
+                    });
+                }
+
+                studentListContainer.style.display = 'block';
+
+            } catch (error) {
+                console.error('Error fetching students by event:', error);
+                showError('Failed to fetch students for this event: ' + error.message);
+            } finally {
+                hideLoading();
+            }
+        }
+
+        // Display student list
+        function displayStudentList(students) {
+            const container = document.getElementById('student-list-container');
+            const list = document.getElementById('student-list');
+
+            if (!students || students.length === 0) {
+                list.innerHTML = '<li>No students found for this event</li>';
+                container.style.display = 'block';
+                return;
+            }
+
+            list.innerHTML = students.map(student => `
+                <li onclick="selectStudent('${student.vidhyarthi_sankhya}', '${student.name_english}')">
+                    ${student.name_english} (${student.vidhyarthi_sankhya})
+                </li>
+            `).join('');
+
+            container.style.display = 'block';
+        }
+
+        // Select student from list
+        function selectStudent(vidhyarthiSankhya, studentName) {
+            document.getElementById('vidhyarthi-sankhya').value = vidhyarthiSankhya;
+            document.getElementById('student-name').textContent = studentName;
+            document.getElementById('student-name-display').style.display = 'inline-block';
+
+            // Hide student list
+            document.getElementById('student-list-container').style.display = 'none';
+
+            // Clear any previous selection
+            const listItems = document.querySelectorAll('#student-list li');
+            listItems.forEach(item => item.classList.remove('selected'));
+
+            // Mark selected item
+            const selectedItem = Array.from(listItems).find(item =>
+                item.textContent.includes(vidhyarthiSankhya)
+            );
+            if (selectedItem) {
+                selectedItem.classList.add('selected');
+            }
+
+            // Fetch data for selected student
+            fetchStudentData();
+        }
+
+        // Show loading state for event filter
+        function showEventFilterLoading() {
+            const container = document.querySelector('.event-filter-container');
+            if (container) {
+                container.classList.add('loading');
+            }
+        }
+
+        // Hide loading state for event filter
+        function hideEventFilterLoading() {
+            const container = document.querySelector('.event-filter-container');
+            if (container) {
+                container.classList.remove('loading');
+            }
+        }
+
+        // Initialize on page load
+        // document.addEventListener('DOMContentLoaded', function () {
+        //     loadEvents();
+
+        //     // Add Enter key support for Vidhyarthi Sankhya input
+        //     const vidhyarthiInput = document.getElementById('vidhyarthi-sankhya');
+        //     if (vidhyarthiInput) {
+        //         vidhyarthiInput.addEventListener('keypress', function (event) {
+        //             if (event.key === 'Enter') {
+        //                 fetchStudentData();
+        //             }
+        //         });
+        //     }
+        // });
+
+        // Initialize when DOM is loaded
+        document.addEventListener('DOMContentLoaded', function () {
+            // Add event listener for Enter key on Vidhyarthi Sankhya input
+            const inputField = document.getElementById('vidhyarthi-sankhya');
+            if (inputField) {
+                inputField.addEventListener('keypress', function (e) {
+                    if (e.key === 'Enter') {
+                        fetchStudentData();
+                    }
+                });
+            }
+
+            // Add event listener for Enter key on event filter
+            const eventFilter = document.getElementById('event-filter');
+            if (eventFilter) {
+                eventFilter.addEventListener('change', function () {
+                    // Auto-load students when event is selected
+                    if (this.value) {
+                        fetchStudentsByEvent();
+                    } else {
+                        // Hide student list if no event selected
+                        document.getElementById('student-list-container').style.display = 'none';
+                    }
+                });
+            }
+
+            // Fetch events for the dropdown
+            fetchEvents();
+        });
+
+    </script>
+</body>
+
+</html>

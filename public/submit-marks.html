@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>శ్రీ వేద సభాలు పరీక్షలు 2025 - Submit Marks</title>
+    <link rel="icon" type="image/png" href="notebook-pen.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="tab-container">
+            <button class="tab-button" onclick="window.location.href='index.html'">Home</button>
+            <button class="tab-button active">Submit Marks</button>
+            <button class="tab-button" onclick="window.location.href='patta.html'">Patta Marks</button>
+            <button class="tab-button" onclick="window.location.href='fetch-student.html'">Fetch Student Data</button>
+            <button class="tab-button" onclick="window.location.href='patta-list.html'">Patta List Students</button>
+            <button class="tab-button" onclick="window.location.href='register-student.html'">Register Student</button>
+            <button class="tab-button" onclick="window.location.href='assign-students.html'">Assign Students</button>
+            <button class="tab-button" onclick="window.location.href='admin-actions.html'">Admin Actions</button>
+            <button class="tab-button" onclick="window.location.href='view-logs.html'">View Logs</button>
+        </div>
+
+        <div class="tab-content" style="display: block;">
+            <div class="two-column-layout">
+                <div class="form-column">
+                    <table class="form-table">
+                        <tr>
+                            <td>
+                                <h2 class="required">పరీక్ష రకం (Exam Type)</h2>
+                            </td>
+                            <td>
+                                <div class="radio-group">
+                                    <!-- <label>
+                                        <input disabled type="radio" name="examType" value="patta" required>
+                                        <span class="radio-label">పట్ట (Patta)</span>
+                                    </label> -->
+                                    <label>
+                                        <input type="radio" name="examType" value="khanda" required checked>
+                                        <span class="radio-label">ఖండ (Khanda)</span>
+                                    </label>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <h2 class="required">విద్యార్థి సంఖ్య (Vidhyarthi Sankhya)</h2>
+                            </td>
+                            <td>
+                                <input type="number" id="vidhyarthi-sankhya" placeholder="Enter Vidhyarthi Sankhya"
+                                    required onblur="fetchStudentName()">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <h2>విద్యార్థి పేరు (Student Name)</h2>
+                            </td>
+                            <td>
+                                <div id="student-name-display" style="padding: 8px 0;">Not found</div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <h2 class="required">పరీక్ష ఈవెంట్ (Exam Event)</h2>
+                            </td>
+                            <td><select id="event-select">
+                                    <option value="">ఈవెంట్ ఎంచుకోండి</option>
+                                </select></td>
+                        </tr>
+
+                        <!-- Add Day selection dropdown -->
+                        <tr>
+                            <td>
+                                <h2 class="required">దినం (Day)</h2>
+                            </td>
+                            <td>
+                                <select id="day-select">
+                                    <option value="1">Day 1</option>
+                                    <option value="2">Day 2</option>
+                                    <option value="3">Day 3</option>
+                                    <option value="4">Day 4</option>
+                                </select>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <h2 class="required">వేదం ఎంచుకోండి (Select Vedam)</h2>
+                            </td>
+                            <td><select id="vedam-select" onchange="updateSakhaTypes()">
+                                    <option value="">వేదం ఎంచుకోండి</option>
+                                </select></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <h2 class="required">శాఖ (Sakha)</h2>
+                            </td>
+                            <td><select id="sakha-select" onchange="fetchAnswerSheets()">
+                                    <option value="">శాఖ ఎంచుకోండి</option>
+                                </select></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <h2 class="required">జవాబు పత్రాలు ఎంచుకోండి (Select Answer Sheets)</h2>
+                            </td>
+                            <td>
+                                <div id="answer-sheet-checkboxes"></div>
+                            </td>
+                        </tr>
+                    </table>
+
+                    <button class="fetch-data" onclick="displayAnswerSheets()">Display Selected Answer Sheets</button>
+
+                    <div class="button-group">
+                        <button class="clear-marks" onclick="clearMarksOnly();">Clear Marks Only</button>
+                        <button class="submit-marks" onclick="validateAndSubmitMarks();">Submit Marks</button>
+                    </div>
+
+                    <!-- Add this after the existing form table but before the Display Selected Answer Sheets button -->
+                    <div
+                        style="margin: 20px 0; padding: 15px; border: 1px solid #ddd; border-radius: 5px; background-color: #f9f9f9;">
+                        <h3 style="margin-top: 0; color: #333;">Remuneration Calculation</h3>
+                        <!-- Add this right after the remuneration buttons section -->
+                        <div id="remuneration-message"
+                            style="margin-top: 10px; display: none; padding: 10px; border-radius: 4px;"></div>
+
+                        <table class="form-table">
+                            <tr>
+                                <td>
+                                    <h2>వేతనం ఈవెంట్ (Remuneration Event)</h2>
+                                </td>
+                                <td>
+                                    <select id="remunerationEvent">
+                                        <option value="">ఈవెంట్ ఎంచుకోండి (All Events)</option>
+                                    </select>
+                                </td>
+                            </tr>
+                            <!-- <tr>
+                                <td>
+                                    <h2>వేతనం ధృవీకరణ ఈవెంట్ (Verification Event)</h2>
+                                </td>
+                                <td>
+                                    <select id="verificationEvent">
+                                        <option value="">ఈవెంట్ ఎంచుకోండి (All Events)</option>
+                                    </select>
+                                </td>
+                            </tr> -->
+                        </table>
+
+                        <div class="button-group" style="margin-top: 15px;">
+                            <button class="calculate-remuneration" onclick="calculateRemuneration()">Calculate
+                                Remuneration</button>
+                            <!-- <button class="verify-remuneration" onclick="verifyRemuneration()">Verify
+                                Remuneration</button>
+                            <button class="verify-khanda" onclick="verifyKhandaMarks()">Verify Khanda Marks</button> -->
+                            <button class="calculate-others" onclick="calculateOthers()">Calculate Others</button>
+                        </div>
+                    </div>
+
+
+                    <div class="results-summary" id="results-summary" style="display: none;">
+                        <h3>ఫలితాలు (Results Summary)</h3>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>ప్రశ్నల రకం (Type)</th>
+                                    <th>పాసైనవి (Passed)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>పాత ప్రశ్నలు (Pata Prashna)</td>
+                                    <td><span id="old-pass-count">0</span></td>
+                                </tr>
+                                <tr>
+                                    <td>కొత్త ప్రశ్నలు (Kotha Prashna)</td>
+                                    <td><span id="new-pass-count">0</span></td>
+                                </tr>
+                                <tr>
+                                    <td>విశేషం (Vishesham)</td>
+                                    <td><span id="vishesham-count">0</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div style="display: flex; gap: 10px; justify-content: center;">
+                            <button class="clear-marks" onclick="clearMarksOnly();">Clear Marks Only</button>
+                            <button class="submit-marks" onclick="validateAndSubmitMarks();">Submit Marks</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sheets-column" id="answer-sheet-container" style="display: none">
+                    <h2 id="current-sheet-title"></h2>
+                    <div class="table-container" id="answer-sheet-tables"></div>
+                    <div class="button-container">
+                        <button id="prev-page" onclick="showPreviousSheet()" disabled>Previous Page</button>
+                        <span id="sheet-counter">Sheet 1 of 1</span>
+                        <button id="next-page" onclick="showNextSheet()">Next Page</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Base structure for answerSheetData
+        let answerSheetData = {
+            vedams: ['Krishna Yajurvedam', 'Rig Vedam', 'Shukla Yajurvedam', 'Atharvana Vedam', 'Sama Vedam'],
+            sakhaTypes: {
+                'Krishna Yajurvedam': ['Taittiriya', 'Maitrayani'],
+                'Rig Vedam': ['Sakala'],
+                'Shukla Yajurvedam': ['Kanva'],
+                'Atharvana Vedam': ['Shaunaka'],
+                'Sama Vedam': ['Kyoutham', 'Ranayaniya']
+            },
+            answerSheets: [
+                { id: 1, vedam: 'Krishna Yajurvedam', sakha: 'Taittiriya', name: 'Samhita', filename: 'kyt_Samhita.html', exam_type_id: 1, exam_type: 'Samhita' },
+                { id: 2, vedam: 'Krishna Yajurvedam', sakha: 'Taittiriya', name: 'Brahmanam', filename: 'kyt_Brahmanam.html', exam_type_id: 2, exam_type: 'Brahmanam' },
+                { id: 3, vedam: 'Krishna Yajurvedam', sakha: 'Taittiriya', name: 'Padam', filename: 'kyt_Padam.html', exam_type_id: 3, exam_type: 'Padam' },
+                { id: 4, vedam: 'Krishna Yajurvedam', sakha: 'Taittiriya', name: 'Mulantham', filename: 'kyt_Mulantham.html', exam_type_id: 4, exam_type: 'Mulantham' },
+                { id: 5, vedam: 'Krishna Yajurvedam', sakha: 'Taittiriya', name: 'Kramantham', filename: 'kyt_Kramantham.html', exam_type_id: 5, exam_type: 'Kramantham' },
+                { id: 6, vedam: 'Krishna Yajurvedam', sakha: 'Taittiriya', name: 'Votti_Kramam', filename: 'kyt_Votti_Kramam.html', exam_type_id: 6, exam_type: 'Votti_Kramam' },
+                { id: 7, vedam: 'Krishna Yajurvedam', sakha: 'Taittiriya', name: 'Jata', filename: 'kyt_Jata.html', exam_type_id: 7, exam_type: 'Jata' },
+                { id: 8, vedam: 'Krishna Yajurvedam', sakha: 'Taittiriya', name: 'Ghana', filename: 'kyt_Ghana.html', exam_type_id: 8, exam_type: 'Ghana' },
+                { id: 9, vedam: 'Krishna Yajurvedam', sakha: 'Taittiriya', name: 'Jata+Ghana', filename: 'kyt_Jata+Ghana.html', exam_type_id: 9, exam_type: 'Jata+Ghana' },
+                { id: 10, vedam: 'Krishna Yajurvedam', sakha: 'Maitrayani', name: 'Samhita_1', filename: 'kytm_Samhita_1.html', exam_type_id: 10, exam_type: 'Samhita_1' },
+                { id: 11, vedam: 'Krishna Yajurvedam', sakha: 'Maitrayani', name: 'Samhita_2', filename: 'kytm_Samhita_2.html', exam_type_id: 11, exam_type: 'Samhita_2' },
+                { id: 12, vedam: 'Krishna Yajurvedam', sakha: 'Maitrayani', name: 'Padam_1', filename: 'kytm_Padam_1.html', exam_type_id: 12, exam_type: 'Padam_1' },
+                { id: 13, vedam: 'Krishna Yajurvedam', sakha: 'Maitrayani', name: 'Padam_2', filename: 'kytm_Padam_2.html', exam_type_id: 13, exam_type: 'Padam_2' },
+                { id: 14, vedam: 'Krishna Yajurvedam', sakha: 'Maitrayani', name: 'Kramantham_1', filename: 'kytm_Kramantham_1.html', exam_type_id: 14, exam_type: 'Kramantham_1' },
+                { id: 15, vedam: 'Krishna Yajurvedam', sakha: 'Maitrayani', name: 'Kramantham_2', filename: 'kytm_Kramantham_2.html', exam_type_id: 15, exam_type: 'Kramantham_2' },
+                { id: 16, vedam: 'Krishna Yajurvedam', sakha: 'Maitrayani', name: 'Brihadaranyakam_1', filename: 'kytm_Brihadaranyakam_1.html', exam_type_id: 16, exam_type: 'Brihadaranyakam_1' },
+                { id: 17, vedam: 'Krishna Yajurvedam', sakha: 'Maitrayani', name: 'Brihadaranyakam_2', filename: 'kytm_Brihadaranyakam_2.html', exam_type_id: 17, exam_type: 'Brihadaranyakam_2' },
+                { id: 18, vedam: 'Shukla Yajurvedam', sakha: 'Kanva', name: 'Samhita', filename: 'syks_Samhita.html', exam_type_id: 18, exam_type: 'Samhita' },
+                { id: 19, vedam: 'Shukla Yajurvedam', sakha: 'Kanva', name: 'Padam', filename: 'syks_Padam.html', exam_type_id: 19, exam_type: 'Padam' },
+                { id: 20, vedam: 'Shukla Yajurvedam', sakha: 'Kanva', name: 'Kramantham', filename: 'syks_Kramantham.html', exam_type_id: 20, exam_type: 'Kramantham' },
+                { id: 21, vedam: 'Shukla Yajurvedam', sakha: 'Kanva', name: 'Brihadaranyakam', filename: 'syks_Brihadaranyakam.html', exam_type_id: 21, exam_type: 'Brihadaranyakam' },
+                { id: 22, vedam: 'Rig Vedam', sakha: 'Sakala', name: 'Samhita', filename: 'rvs_Samhita.html', exam_type_id: 22, exam_type: 'Samhita' },
+                { id: 23, vedam: 'Rig Vedam', sakha: 'Sakala', name: 'Padam', filename: 'rvs_Padam.html', exam_type_id: 23, exam_type: 'Padam' },
+                { id: 24, vedam: 'Rig Vedam', sakha: 'Sakala', name: 'Mulantham', filename: 'rvs_Mulantham.html', exam_type_id: 24, exam_type: 'Mulantham' },
+                { id: 25, vedam: 'Rig Vedam', sakha: 'Sakala', name: 'Kramantham', filename: 'rvs_Kramantham.html', exam_type_id: 25, exam_type: 'Kramantham' },
+                { id: 26, vedam: 'Rig Vedam', sakha: 'Sakala', name: 'Jata', filename: 'rvs_Jata.html', exam_type_id: 26, exam_type: 'Jata' },
+                { id: 27, vedam: 'Rig Vedam', sakha: 'Sakala', name: 'Ghana', filename: 'rvs_Ghana.html', exam_type_id: 27, exam_type: 'Ghana' },
+                { id: 28, vedam: 'Rig Vedam', sakha: 'Sakala', name: 'Jata+Ghana', filename: 'rvs_Jata+Ghana.html', exam_type_id: 28, exam_type: 'Jata+Ghana' },
+                { id: 29, vedam: 'Atharvana Vedam', sakha: 'Shaunaka', name: 'Samhita', filename: 'avss_Samhita.html', exam_type_id: 29, exam_type: 'Samhita' },
+                { id: 30, vedam: 'Atharvana Vedam', sakha: 'Shaunaka', name: 'Brahmanam', filename: 'avss_Brahmanam.html', exam_type_id: 30, exam_type: 'Brahmanam' },
+                { id: 31, vedam: 'Atharvana Vedam', sakha: 'Shaunaka', name: 'Upanishad', filename: 'avss_Upanishad.html', exam_type_id: 31, exam_type: 'Upanishad' },
+                { id: 32, vedam: 'Sama Vedam', sakha: 'Kyoutham', name: 'Kyoutham Rashashaiyantham Sheet 1', filename: 'svkr_1.html', exam_type_id: 32 },
+                { id: 33, vedam: 'Sama Vedam', sakha: 'Kyoutham', name: 'Kyoutham Rashashaiyantham Sheet 2', filename: 'svkr_2.html', exam_type_id: 33 },
+                { id: 34, vedam: 'Sama Vedam', sakha: 'Kyoutham', name: 'Kyoutham Rashashaiyantham Sheet 3', filename: 'svkr_3.html', exam_type_id: 34 },
+                { id: 35, vedam: 'Sama Vedam', sakha: 'Ranayaniya', name: 'Ranayaniya Rashashaiyantham Sheet 1', filename: 'svrr_1.html', exam_type_id: 35 },
+                { id: 36, vedam: 'Sama Vedam', sakha: 'Ranayaniya', name: 'Ranayaniya Rashashaiyantham Sheet 2', filename: 'svrr_2.html', exam_type_id: 36 },
+                { id: 37, vedam: 'Sama Vedam', sakha: 'Ranayaniya', name: 'Ranayaniya Rashashaiyantham Sheet 3', filename: 'svrr_3.html', exam_type_id: 37 },
+                { id: 38, vedam: 'Sama Vedam', sakha: 'Kyoutham', name: 'Kyoutham moolantham Sheet 1', filename: 'svkm_1.html', exam_type_id: 38 },
+                { id: 39, vedam: 'Sama Vedam', sakha: 'Kyoutham', name: 'Kyoutham moolantham Sheet 2', filename: 'svkm_2.html', exam_type_id: 39 },
+                { id: 40, vedam: 'Sama Vedam', sakha: 'Ranayaniya', name: 'Ranayaniya moolantham Sheet 1', filename: 'svrm_1.html', exam_type_id: 40 },
+                { id: 41, vedam: 'Sama Vedam', sakha: 'Ranayaniya', name: 'Ranayaniya moolantham Sheet 2', filename: 'svrm_2.html', exam_type_id: 41 },
+            ]
+        };
+
+        let selectedSheets = [];
+        let currentSheetIndex = 0;
+        let marksStorage = {}; // To store marks for all sheets
+        let loadedSheets = {}; // To store loaded HTML content for sheets
+
+        // Populate Vedam dropdown and fetch events on page load
+        window.onload = function () {
+            const vedamSelect = document.getElementById('vedam-select');
+            answerSheetData.vedams.forEach(vedam => {
+                const option = document.createElement('option');
+                option.value = vedam;
+                option.textContent = vedam;
+                vedamSelect.appendChild(option);
+                populateRemunerationEvents();
+            });
+
+            // Add listener for exam type change
+            document.querySelectorAll('input[name="examType"]').forEach(radio => {
+                radio.addEventListener('change', handleExamTypeChange);
+            });
+
+            // Fetch event list
+            fetch('http://localhost:3000/api/events')
+                .then(response => response.json())
+                .then(data => {
+                    const eventSelect = document.getElementById('event-select');
+                    data.forEach(event => {
+                        const option = document.createElement('option');
+                        option.value = event.event_id;
+                        option.textContent = `${event.event_type_name} ${event.year} - ${event.location}`;
+                        eventSelect.appendChild(option);
+                    });
+                })
+                .catch(error => {
+                    console.error('Error fetching events:', error);
+                    const eventSelect = document.getElementById('event-select');
+                    eventSelect.innerHTML += '<option value="">Error loading events</option>';
+                });
+        };
+
+        // Add this function to fetch student name
+        async function fetchStudentName() {
+            const vidhyarthiSankhya = document.getElementById('vidhyarthi-sankhya').value.trim();
+            const nameDisplay = document.getElementById('student-name-display');
+
+            if (!vidhyarthiSankhya) {
+                nameDisplay.textContent = 'Not found';
+                return;
+            }
+
+            try {
+                const response = await fetch(`http://localhost:3000/api/student/${vidhyarthiSankhya}`);
+                if (!response.ok) {
+                    throw new Error('Student not found');
+                }
+                const studentData = await response.json();
+                nameDisplay.textContent = studentData.name_english || 'Name not available';
+            } catch (error) {
+                console.error('Error fetching student:', error);
+                nameDisplay.textContent = 'Not found';
+            }
+        }
+
+        function handleExamTypeChange() {
+            const selectedExamType = document.querySelector('input[name="examType"]:checked')?.value;
+
+            const checkboxes = document.querySelectorAll('input[name="answer-sheet"]');
+            const disabledNamesForPatta = ['Padam', 'Votti_Kramam', 'Jata'];
+
+            checkboxes.forEach(checkbox => {
+                const name = checkbox.getAttribute('data-name');
+
+                if (selectedExamType === 'patta' && disabledNamesForPatta.includes(name)) {
+                    checkbox.disabled = true;
+                    checkbox.checked = false;
+                    checkbox.parentElement.style.opacity = '0.5'; // optional visual
+                } else {
+                    checkbox.disabled = false;
+                    checkbox.parentElement.style.opacity = '1';
+                }
+            });
+        }
+
+        // Update sakha dropdown based on selected Vedam
+        function updateSakhaTypes() {
+            const vedam = document.getElementById('vedam-select').value;
+            const sakhaSelect = document.getElementById('sakha-select');
+            const answerSheetCheckboxes = document.getElementById('answer-sheet-checkboxes');
+            sakhaSelect.innerHTML = '<option value="">శాఖ ఎంచుకోండి</option>';
+            answerSheetCheckboxes.innerHTML = '';
+
+            if (vedam && answerSheetData.sakhaTypes[vedam]) {
+                answerSheetData.sakhaTypes[vedam].forEach(sakha => {
+                    const option = document.createElement('option');
+                    option.value = sakha;
+                    option.textContent = sakha;
+                    sakhaSelect.appendChild(option);
+                });
+            }
+        }
+
+        function fetchAnswerSheets() {
+            const vedam = document.getElementById('vedam-select').value;
+            const sakha = document.getElementById('sakha-select').value;
+            const answerSheetCheckboxes = document.getElementById('answer-sheet-checkboxes');
+            answerSheetCheckboxes.innerHTML = '';
+
+            if (vedam && sakha) {
+                const filteredSheets = answerSheetData.answerSheets.filter(
+                    sheet => sheet.vedam === vedam && sheet.sakha === sakha
+                );
+                filteredSheets.forEach(sheet => {
+                    const div = document.createElement('div');
+                    div.className = 'checkbox-item';
+
+                    const radio = document.createElement('input');
+                    radio.type = 'radio';
+                    radio.id = `sheet-${sheet.id}`;
+                    radio.name = 'answer-sheet';
+                    radio.value = sheet.id;
+                    radio.setAttribute('data-exam-type-id', sheet.exam_type_id);
+                    radio.setAttribute('data-name', sheet.name);
+
+                    const label = document.createElement('label');
+                    label.setAttribute('for', `sheet-${sheet.id}`);
+                    label.textContent = sheet.name;
+
+                    div.appendChild(radio);
+                    div.appendChild(label);
+                    answerSheetCheckboxes.appendChild(div);
+                });
+
+                if (filteredSheets.length === 0) {
+                    alert('No answer sheets available for the selected Vedam and Sakha.');
+                }
+
+                // Call this AFTER checkboxes are created
+                handleExamTypeChange();
+            }
+        }
+
+        function displayAnswerSheets() {
+            const vidhyarthiSankhya = document.getElementById('vidhyarthi-sankhya').value;
+            const eventId = document.getElementById('event-select').value;
+            const checkboxes = document.querySelectorAll('input[name="answer-sheet"]:checked');
+
+            selectedSheets = Array.from(checkboxes).map(checkbox => {
+                const sheetId = checkbox.value;
+                const sheetData = answerSheetData.answerSheets.find(sheet => sheet.id === parseInt(sheetId));
+                return {
+                    id: sheetId,
+                    name: sheetData.name,
+                    filename: sheetData.filename,
+                    examTypeId: parseInt(checkbox.getAttribute('data-exam-type-id'))
+                };
+            });
+
+            if (!vidhyarthiSankhya) {
+                alert('Please enter Vidhyarthi Sankhya.');
+                return;
+            }
+            if (!eventId) {
+                alert('Please select an Exam Event.');
+                return;
+            }
+            if (selectedSheets.length === 0) {
+                alert('Please select at least one answer sheet.');
+                return;
+            }
+
+            currentSheetIndex = 0;
+            marksStorage = {};
+            loadedSheets = {};
+            document.getElementById('answer-sheet-container').style.display = 'block';
+            document.getElementById('results-summary').style.display = 'block';
+
+            // Initialize navigation buttons
+            document.getElementById('prev-page').disabled = true; // Disable Prev on first sheet
+            document.getElementById('next-page').disabled = (selectedSheets.length <= 1); // Disable Next if only 1 sheet
+
+            showAnswerSheet();
+        }
+
+        function storeCurrentSheetMarks() {
+            if (currentSheetIndex < 0 || selectedSheets.length === 0) return;
+
+            const currentSheet = selectedSheets[currentSheetIndex];
+            const sheetKey = currentSheet.name.toLowerCase();
+            if (!marksStorage[sheetKey]) marksStorage[sheetKey] = {};
+
+            // Get all input rows from the current sheet
+            const rows = document.querySelectorAll('#answer-sheet-tables tr[data-row-label]');
+
+            rows.forEach(row => {
+                const rowLabel = row.getAttribute('data-row-label');
+                const compositeKey = `${sheetKey}::${rowLabel}`;
+                const oldInput = row.querySelector('.old-question');
+                const newInput = row.querySelector('.new-question');
+
+                // Only store if a value is entered
+                if (oldInput && oldInput.value.trim() !== '') {
+                    marksStorage[sheetKey][compositeKey] = {
+                        type: 'old',
+                        value: parseInt(oldInput.value)
+                    };
+                } else if (newInput && newInput.value.trim() !== '') {
+                    marksStorage[sheetKey][compositeKey] = {
+                        type: 'new',
+                        value: parseInt(newInput.value)
+                    };
+                } else {
+                    // Remove any existing entry if both inputs are empty
+                    if (marksStorage[sheetKey][compositeKey]) {
+                        delete marksStorage[sheetKey][compositeKey];
+                    }
+                }
+            });
+
+            console.log("Stored marks for", sheetKey, ":", marksStorage[sheetKey]);
+        }
+
+        function debugMarksStorage() {
+            console.log("=== MARKS STORAGE DEBUG ===");
+            for (const sheetName in marksStorage) {
+                console.log(`Sheet: ${sheetName}`);
+                for (const rowKey in marksStorage[sheetName]) {
+                    console.log(`  ${rowKey}:`, marksStorage[sheetName][rowKey]);
+                }
+            }
+            console.log("=== END DEBUG ===");
+        }
+
+        async function showAnswerSheet() {
+            if (selectedSheets.length === 0) return;
+
+            const currentSheet = selectedSheets[currentSheetIndex];
+            const sheetKey = currentSheet.name.toLowerCase();
+            document.getElementById('current-sheet-title').textContent = `Answer Sheet: ${currentSheet.name}`;
+
+            // Update sheet counter
+            document.getElementById('sheet-counter').textContent = `Sheet ${currentSheetIndex + 1} of ${selectedSheets.length}`;
+
+            const tableContainer = document.getElementById('answer-sheet-tables');
+            tableContainer.innerHTML = '';
+
+            try {
+                // Check if we've already loaded this sheet
+                if (!loadedSheets[currentSheet.id]) {
+                    const response = await fetch(`/answer sheets/${currentSheet.filename}`);
+                    if (!response.ok) throw new Error(`File not found: /answer sheets/${currentSheet.filename}`);
+
+                    const html = await response.text();
+                    loadedSheets[currentSheet.id] = html;
+                }
+
+                const parser = new DOMParser();
+                const doc = parser.parseFromString(loadedSheets[currentSheet.id], 'text/html');
+                const tables = doc.querySelectorAll('table');
+
+                if (tables.length === 0) throw new Error('No tables found in the file');
+
+                tables.forEach(table => {
+                    const clonedTable = table.cloneNode(true);
+
+                    clonedTable.querySelectorAll('tbody tr[data-row-label]').forEach(row => {
+                        const rowLabel = row.getAttribute('data-row-label');
+                        const compositeKey = `${sheetKey}::${rowLabel}`;
+                        const oldInput = row.querySelector('.old-question');
+                        const newInput = row.querySelector('.new-question');
+
+                        let mark = marksStorage[sheetKey] ? marksStorage[sheetKey][compositeKey] : null;
+                        if (mark) {
+                            if (mark.type === 'old' && oldInput) {
+                                oldInput.value = mark.value;
+                                if (newInput) newInput.disabled = true;
+                            } else if (mark.type === 'new' && newInput) {
+                                newInput.value = mark.value;
+                                if (oldInput) oldInput.disabled = true;
+                            }
+                        } else {
+                            if (oldInput) { oldInput.value = ''; oldInput.disabled = false; }
+                            if (newInput) { newInput.value = ''; newInput.disabled = false; }
+                        }
+                    });
+
+                    tableContainer.appendChild(clonedTable);
+                });
+
+                addDynamicValidation();
+
+            } catch (error) {
+                console.error('Error loading answer sheet:', error);
+                tableContainer.innerHTML = `<p>Error loading answer sheet: ${error.message}</p>`;
+            }
+
+            // Update navigation buttons
+            document.getElementById('prev-page').disabled = currentSheetIndex === 0;
+            document.getElementById('next-page').disabled = currentSheetIndex === selectedSheets.length - 1;
+        }
+
+        // Update navigation functions to properly handle marks
+        function showPreviousSheet() {
+            if (currentSheetIndex > 0) {
+                storeCurrentSheetMarks(); // Store marks before navigating
+                currentSheetIndex--;
+                showAnswerSheet();
+            }
+        }
+
+        function showNextSheet() {
+            if (currentSheetIndex < selectedSheets.length - 1) {
+                storeCurrentSheetMarks(); // Store marks before navigating
+                currentSheetIndex++;
+                showAnswerSheet();
+            }
+        }
+
+        function updateResultsSummary() {
+            let oldPassCount = 0;
+            let newPassCount = 0;
+            let visheshamCount = 0;
+
+            // Calculate counts from all stored marks
+            for (const sheetName in marksStorage) {
+                if (marksStorage.hasOwnProperty(sheetName)) {
+                    const sheetMarks = marksStorage[sheetName];
+                    for (const rowKey in sheetMarks) {
+                        if (sheetMarks.hasOwnProperty(rowKey)) {
+                            const mark = sheetMarks[rowKey];
+                            const markValue = parseInt(mark.value);
+
+                            if (mark.type === 'old' && markValue > 5) oldPassCount++;
+                            if (mark.type === 'new') {
+                                if (markValue >= 5) newPassCount++;
+                                if (markValue === 9 || markValue === 10) visheshamCount++;
+                            }
+                        }
+                    }
+                }
+            }
+
+            // Update the display
+            document.getElementById('old-pass-count').textContent = oldPassCount;
+            document.getElementById('new-pass-count').textContent = newPassCount;
+            document.getElementById('vishesham-count').textContent = visheshamCount;
+        }
+
+        function addDynamicValidation() {
+            const allInputs = document.querySelectorAll('#answer-sheet-tables input[type="number"]');
+
+            allInputs.forEach(input => {
+                // Clear any existing event listeners to avoid duplicates
+                const newInput = input.cloneNode(true);
+                input.parentNode.replaceChild(newInput, input);
+
+                // Add fresh event listeners
+                newInput.addEventListener('input', function () {
+                    const row = this.closest('tr');
+                    if (!row) return;
+
+                    // Find all number inputs in this row (should be exactly 2)
+                    const rowInputs = row.querySelectorAll('input[type="number"]');
+                    if (rowInputs.length !== 2) return;
+
+                    const [input1, input2] = rowInputs;
+                    const currentInput = this;
+                    const otherInput = currentInput === input1 ? input2 : input1;
+
+                    const value = currentInput.value.trim();
+
+                    if (value === '') {
+                        // Enable other input when current is cleared
+                        otherInput.disabled = false;
+                        return;
+                    }
+
+                    // Validate mark is a number between 0-10
+                    const mark = parseInt(value);
+                    if (isNaN(mark)) {
+                        currentInput.value = '';
+                        return;
+                    }
+
+                    if (mark < 0 || mark > 10) {
+                        alert("Marks must be between 0 and 10");
+                        currentInput.value = '';
+                        otherInput.disabled = false;
+                        return;
+                    }
+
+                    // Valid mark entered - clear and disable the other input
+                    otherInput.value = '';
+                    otherInput.disabled = true;
+                });
+
+                // Also add change event for better reliability
+                newInput.addEventListener('change', function () {
+                    const value = this.value.trim();
+                    if (value === '') return;
+
+                    const mark = parseInt(value);
+                    if (isNaN(mark)) {
+                        this.value = '';
+                        return;
+                    }
+
+                    if (mark < 0 || mark > 10) {
+                        alert("Marks must be between 0 and 10");
+                        this.value = '';
+                    }
+                });
+            });
+        }
+
+        // New validation function
+        function validateAndSubmitMarks() {
+            const examTypeSelected = document.querySelector('input[name="examType"]:checked');
+            if (!examTypeSelected) {
+                alert("దయచేసి పरీక్ష రకాన్ని ఎంచుకోండి (Please select exam type)");
+                return;
+            }
+            submitMarks();
+        }
+
+        async function submitMarks() {
+            const vidhyarthiSankhya = document.getElementById("vidhyarthi-sankhya").value.trim();
+            const eventId = document.getElementById("event-select").value;
+            const examTypeInput = document.querySelector('input[name="examType"]:checked');
+            const daySelect = document.getElementById("day-select");
+            const day = daySelect ? daySelect.value : null;
+
+            // Add debug here - RIGHT AFTER GETTING THE DAY VALUE
+            console.log("Selected day:", day);
+            console.log("Day select element value:", document.getElementById("day-select").value);
+
+            // Validation
+            if (!examTypeInput) {
+                alert('Please select exam type');
+                return;
+            }
+
+            const examType = examTypeInput.value.toLowerCase();
+
+            if (!vidhyarthiSankhya) {
+                alert("Please enter Vidhyarthi Sankhya");
+                return;
+            }
+
+            if (!eventId) {
+                alert("Please select an Exam Event");
+                return;
+            }
+
+            if (!day) {
+                alert("Please select a Day");
+                return;
+            }
+
+            // First store marks from the current sheet
+            storeCurrentSheetMarks();
+
+            // Debug: show what's in storage
+            debugMarksStorage();
+
+            // Prepare payload
+            const payload = {
+                vidhyarthiSankhya: vidhyarthiSankhya,
+                eventId: parseInt(eventId),
+                examType: examType,
+                day: parseInt(day),
+                marks: [],
+                checkDuplicates: true // Add flag to check for duplicates
+            };
+
+            // Collect marks from all sheets in storage
+            for (const sheetName in marksStorage) {
+                if (marksStorage.hasOwnProperty(sheetName)) {
+                    const sheetMarks = marksStorage[sheetName];
+
+                    // Find the sheet data
+                    const foundSheet = selectedSheets.find(s => s.name.toLowerCase() === sheetName);
+                    if (!foundSheet) {
+                        console.warn("Could not find sheet data for:", sheetName);
+                        continue;
+                    }
+
+                    for (const rowKey in sheetMarks) {
+                        if (sheetMarks.hasOwnProperty(rowKey)) {
+                            const mark = sheetMarks[rowKey];
+                            const markValue = parseInt(mark.value);
+
+                            // Extract khanda and question numbers from rowKey
+                            // Format: "sheetname::kytB1-1"
+                            const parts = rowKey.split('::');
+                            const rowParts = parts[1].split('-');
+                            const khandaPart = rowParts[0];
+                            const questionNo = parseInt(rowParts[1]);
+
+                            // Extract numbers from khanda part (e.g., "kytB1" -> 1)
+                            const khandaNo = parseInt(khandaPart.replace(/\D/g, '')) || 1;
+
+                            // Calculate pass status and vishesham
+                            let oldPass = false;
+                            let newPass = false;
+                            let vishesham = false;
+
+                            if (mark.type === 'old') {
+                                oldPass = markValue > 5;
+                            } else if (mark.type === 'new') {
+                                newPass = markValue >= 5;
+                                vishesham = (markValue === 9 || markValue === 10);
+                            }
+
+                            payload.marks.push({
+                                khandaNo: khandaNo,
+                                questionNo: questionNo,
+                                oldMark: mark.type === 'old' ? markValue : null,
+                                newMark: mark.type === 'new' ? markValue : null,
+                                examTypeId: foundSheet.examTypeId,
+                                oldPass: oldPass,
+                                newPass: newPass,
+                                vishesham: vishesham
+                            });
+                        }
+                    }
+                }
+            }
+
+            console.log("Payload being sent:", JSON.stringify(payload, null, 2));
+
+            if (payload.marks.length === 0) {
+                alert("No marks entered to submit. Please enter marks in the answer sheets.");
+                return;
+            }
+
+            try {
+                const response = await fetch("http://localhost:3000/api/marks", {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+                    body: JSON.stringify(payload)
+                });
+
+                if (!response.ok) {
+                    const errorText = await response.text();
+                    console.error("Server error response:", errorText);
+
+                    // Check if it's a duplicate error
+                    if (response.status === 409) {
+                        alert("Marks already exist for this student. Cannot submit duplicate marks.");
+                    } else {
+                        throw new Error(`Server error: ${response.status} ${response.statusText}`);
+                    }
+                    return;
+                }
+
+                const data = await response.json();
+                alert("Marks submitted successfully!");
+
+                // Update results summary with ACTUAL data from database
+                await fetchActualResultsSummary(vidhyarthiSankhya, eventId);
+
+                // Update results summary
+                updateResultsSummary();
+
+                // Download CSV if available
+                if (data.csvData) {
+                    const csvContent = data.csvData.map(row => row.join(',')).join('\n');
+                    const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+                    const url = URL.createObjectURL(blob);
+                    const link = document.createElement('a');
+                    link.href = url;
+                    link.download = `marks_${vidhyarthiSankhya}_day${day}_${new Date().getTime()}.csv`;
+                    document.body.appendChild(link);
+                    link.click();
+                    document.body.removeChild(link);
+                }
+            } catch (err) {
+                console.error("Error submitting marks:", err);
+                alert("Failed to submit marks: " + err.message);
+            }
+        }
+
+        function clearAllFields() {
+            // Clear all mark inputs and enable them
+            document.querySelectorAll('#answer-sheet-tables input[type="number"]').forEach(input => {
+                input.value = '';
+                input.disabled = false;
+            });
+
+            // Reset form fields
+            document.getElementById('vidhyarthi-sankhya').value = '';
+            document.getElementById('event-select').selectedIndex = 0;
+            document.getElementById('vedam-select').selectedIndex = 0;
+            document.getElementById('sakha-select').innerHTML = '<option value="">శాఖ ఎంచుకోండి</option>';
+            document.getElementById('answer-sheet-checkboxes').innerHTML = '';
+
+            // Hide answer sheets and results
+            document.getElementById('answer-sheet-container').style.display = 'none';
+            document.getElementById('results-summary').style.display = 'none';
+
+            // Reset counters
+            document.getElementById('old-pass-count').textContent = '0';
+            document.getElementById('new-pass-count').textContent = '0';
+            document.getElementById('vishesham-count').textContent = '0';
+
+            // Reset selections
+            selectedSheets = [];
+            currentSheetIndex = 0;
+            marksStorage = {};
+            loadedSheets = {};
+        }
+
+        function clearMarksOnly() {
+            const inputs = document.querySelectorAll('#answer-sheet-tables input[type="number"]');
+            inputs.forEach(input => {
+                input.value = '';
+                input.disabled = false;
+            });
+
+            // Also clear from storage if exists
+            if (selectedSheets[currentSheetIndex]) {
+                const currentSheetName = selectedSheets[currentSheetIndex].name.toLowerCase();
+                if (marksStorage[currentSheetName]) {
+                    delete marksStorage[currentSheetName];
+                }
+            }
+
+            // Update counters
+            document.getElementById('old-pass-count').textContent = '0';
+            document.getElementById('new-pass-count').textContent = '0';
+            document.getElementById('vishesham-count').textContent = '0';
+        }
+
+        function fetchUpdatedResults(vidhyarthiSankhya, eventId) {
+            fetch(`http://localhost:3000/api/marks/${vidhyarthiSankhya}`)
+                .then(res => {
+                    if (!res.ok) {
+                        throw new Error(`HTTP error! Status: ${res.status}`);
+                    }
+                    return res.json();
+                })
+                .then(data => {
+                    let oldPassCount = 0, newPassCount = 0, visheshamCount = 0;
+                    data.forEach(mark => {
+                        if (mark.event_id == eventId) {
+                            if (mark.old_pass) oldPassCount++;
+                            if (mark.new_pass) newPassCount++;
+                            if (mark.vishesham) visheshamCount++;
+                        }
+                    });
+                    document.getElementById("old-pass-count").textContent = oldPassCount;
+                    document.getElementById("new-pass-count").textContent = newPassCount;
+                    document.getElementById("vishesham-count").textContent = visheshamCount;
+                })
+                .catch(err => {
+                    console.error("Error fetching updated results:", err);
+                    alert("Failed to update results summary: " + err.message);
+                });
+        }
+
+        // Add these functions to your existing JavaScript
+
+        // Populate remuneration events dropdown
+        function populateRemunerationEvents() {
+            fetch('http://localhost:3000/api/events')
+                .then(response => response.json())
+                .then(data => {
+                    const remunerationSelect = document.getElementById('remunerationEvent');
+                    const verificationSelect = document.getElementById('verificationEvent');
+
+                    // Clear existing options except the first one
+                    while (remunerationSelect.options.length > 1) {
+                        remunerationSelect.remove(1);
+                    }
+                    while (verificationSelect.options.length > 1) {
+                        verificationSelect.remove(1);
+                    }
+
+                    data.forEach(event => {
+                        const option = document.createElement('option');
+                        option.value = event.event_id;
+                        option.textContent = `${event.event_type_name} ${event.year} - ${event.location}`;
+
+                        remunerationSelect.appendChild(option.cloneNode(true));
+                        verificationSelect.appendChild(option.cloneNode(true));
+                    });
+                })
+                .catch(error => {
+                    console.error('Error fetching events for remuneration:', error);
+                });
+        }
+
+        // Calculate Remuneration function
+        async function calculateRemuneration() {
+            const eventId = document.getElementById('remunerationEvent').value;
+            const messageDiv = document.getElementById('message');
+
+            try {
+                const response = await fetch('http://localhost:3000/api/calculate_remuneration', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ event_id: eventId || null })
+                });
+
+                const result = await response.json();
+
+                if (response.ok) {
+                    alert(result.message || 'Remuneration calculation completed successfully');
+                } else {
+                    throw new Error(result.error || 'Failed to calculate remuneration');
+                }
+            } catch (error) {
+                console.error('Error calculating remuneration:', error);
+                alert('Failed to calculate remuneration: ' + error.message);
+            }
+        }
+
+        // Calculate Others function
+        async function calculateOthers() {
+            const eventId = document.getElementById('remunerationEvent').value;
+
+            try {
+                const response = await fetch('http://localhost:3000/api/calculate_others', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ event_id: eventId || null })
+                });
+
+                const result = await response.json();
+
+                if (response.ok) {
+                    alert(result.message || 'Others calculation completed successfully');
+                } else {
+                    throw new Error(result.error || 'Failed to calculate others amounts');
+                }
+            } catch (error) {
+                console.error('Error calculating others:', error);
+                alert('Failed to calculate others: ' + error.message);
+            }
+        }
+
+        // Verify Remuneration function
+        async function verifyRemuneration() {
+            const eventId = document.getElementById('verificationEvent').value;
+
+            try {
+                const response = await fetch('http://localhost:3000/api/verify_remuneration', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ event_id: eventId || null })
+                });
+
+                const result = await response.json();
+
+                if (response.ok) {
+                    alert(result.message || 'Remuneration verification completed successfully');
+                } else {
+                    throw new Error(result.error || 'Failed to verify remuneration');
+                }
+            } catch (error) {
+                console.error('Error verifying remuneration:', error);
+                alert('Failed to verify remuneration: ' + error.message);
+            }
+        }
+
+        // Verify Khanda Marks function
+        async function verifyKhandaMarks() {
+            const eventId = document.getElementById('verificationEvent').value;
+
+            try {
+                const response = await fetch('http://localhost:3000/api/verify_khanda_marks', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ event_id: eventId || null })
+                });
+
+                const result = await response.json();
+
+                if (response.ok) {
+                    alert(result.message || 'Khanda marks verification completed successfully');
+                } else {
+                    throw new Error(result.error || 'Failed to verify khanda marks');
+                }
+            } catch (error) {
+                console.error('Error verifying khanda marks:', error);
+                alert('Failed to verify khanda marks: ' + error.message);
+            }
+        }
+
+        async function fetchActualResultsSummary(vidhyarthiSankhya, eventId) {
+            try {
+                // Use the grouped marks endpoint which returns individual marks
+                const response = await fetch(`http://localhost:3000/api/marks/grouped/${vidhyarthiSankhya}`);
+                if (response.ok) {
+                    const data = await response.json();
+                    const marksData = data.marks;
+
+                    let oldPassCount = 0;
+                    let newPassCount = 0;
+                    let visheshamCount = 0;
+
+                    marksData.forEach(mark => {
+                        if (mark.event_id == eventId) {
+                            if (mark.old_pass) oldPassCount++;
+                            if (mark.new_pass) newPassCount++;
+                            if (mark.vishesham) visheshamCount++;
+                        }
+                    });
+
+                    document.getElementById('old-pass-count').textContent = oldPassCount;
+                    document.getElementById('new-pass-count').textContent = newPassCount;
+                    document.getElementById('vishesham-count').textContent = visheshamCount;
+                }
+            } catch (err) {
+                console.error("Error fetching actual results:", err);
+            }
+        }
+    </script>
+</body>
+
+</html>

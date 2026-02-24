@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>శ్రీ వేద సభాలు పరీక్షలు 2025 - Patta Students List</title>
+    <link rel="icon" type="image/png" href="notebook-pen.png">
+    <style>
+        /* ================================
+           Patta List Page Styles
+           ================================ */
+        
+        /* Base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        /* Main container */
+        .patta-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* Header */
+        .patta-header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 25px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .patta-header h1 {
+            font-size: 28px;
+            color: white;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+        
+        .patta-header p {
+            font-size: 18px;
+            color: rgba(255, 255, 255, 0.9);
+            font-weight: 500;
+        }
+        
+        /* Tabs */
+        .tab-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            background: #f8f9fa;
+            padding: 10px 0;
+            margin-bottom: 8px;
+            gap: 5px;
+        }
+
+        .tab-button {
+            padding: 10px 20px;
+            background-color: #f2f2f2;
+            border: none;
+            border-radius: 6px 6px 0 0;
+            cursor: pointer;
+            font-size: 14px;
+            color: #333;
+            transition: background-color 0.3s;
+        }
+
+        .tab-button.active {
+            background-color: #4a90e2;
+            color: white;
+        }
+
+        .tab-button:hover {
+            background-color: #c62884;
+            color: white;
+        }
+
+        /* Filters section */
+        .filters-section {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            margin-bottom: 20px;
+        }
+
+        .filters-title {
+            font-size: 18px;
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .filters-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            align-items: end;
+        }
+
+        .filter-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .filter-label {
+            font-weight: 600;
+            margin-bottom: 8px;
+            font-size: 14px;
+            color: #2c3e50;
+        }
+
+        .filter-input, .filter-select {
+            padding: 10px 12px;
+            border: 1px solid #dcdfe6;
+            border-radius: 4px;
+            font-size: 14px;
+            width: 100%;
+            box-sizing: border-box;
+            transition: all 0.3s ease;
+        }
+
+        .filter-input:focus, .filter-select:focus {
+            border-color: #3498db;
+            outline: none;
+            box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.1);
+        }
+
+        /* Buttons */
+        .patta-btn {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            font-size: 14px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 600;
+        }
+
+        .patta-btn:hover {
+            background: #2980b9;
+        }
+
+        .patta-btn-secondary {
+            background: #95a5a6;
+        }
+
+        .patta-btn-secondary:hover {
+            background: #7f8c8d;
+        }
+
+        /* Table container */
+        .table-container {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            overflow-x: auto;
+        }
+
+        .table-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .table-title {
+            font-size: 20px;
+            color: #2c3e50;
+            font-weight: 600;
+        }
+
+        .stats-info {
+            color: #7f8c8d;
+            font-size: 14px;
+        }
+
+        /* Table styles */
+        .patta-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        .patta-table th {
+            background: #34495e;
+            color: white;
+            padding: 12px 15px;
+            text-align: left;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .patta-table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #ecf0f1;
+            font-size: 14px;
+        }
+
+        .patta-table tr:hover {
+            background-color: #f8f9fa;
+        }
+
+        .patta-table tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+
+        .patta-table tr:nth-child(even):hover {
+            background-color: #e9ecef;
+        }
+
+        /* Status badges */
+        .sreni-badge {
+            padding: 4px 8px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 600;
+            text-align: center;
+        }
+
+        .sreni-uttama {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .sreni-pradhama {
+            background: #d1ecf1;
+            color: #0c5460;
+        }
+
+        .sreni-dwitiya {
+            background: #fff3cd;
+            color: #856404;
+        }
+
+        .sreni-fail {
+            background: #f8d7da;
+            color: #721c24;
+        }
+
+        /* Loading and messages */
+        .loading {
+            text-align: center;
+            padding: 20px;
+            color: #7f8c8d;
+        }
+
+        .no-data {
+            text-align: center;
+            padding: 40px;
+            color: #7f8c8d;
+            font-size: 16px;
+        }
+
+        .error-message {
+            background: #f8d7da;
+            color: #721c24;
+            padding: 12px 15px;
+            border-radius: 4px;
+            margin-bottom: 15px;
+            border: 1px solid #f5c6cb;
+        }
+
+        .success-message {
+            background: #d4edda;
+            color: #155724;
+            padding: 12px 15px;
+            border-radius: 4px;
+            margin-bottom: 15px;
+            border: 1px solid #c3e6cb;
+        }
+
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .patta-container {
+                margin: 10px;
+                padding: 10px;
+            }
+            
+            .filters-row {
+                grid-template-columns: 1fr;
+            }
+            
+            .table-header {
+                flex-direction: column;
+                gap: 10px;
+                align-items: flex-start;
+            }
+            
+            .patta-table {
+                font-size: 12px;
+            }
+            
+            .patta-table th,
+            .patta-table td {
+                padding: 8px 10px;
+            }
+            
+            .tab-button {
+                padding: 8px 15px;
+                font-size: 12px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .patta-header h1 {
+                font-size: 22px;
+            }
+            
+            .patta-header p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="tab-container">
+        <button class="tab-button" onclick="window.location.href='index.html'">Home</button>
+        <button class="tab-button" onclick="window.location.href='submit-marks.html'">Submit Marks</button>
+        <button class="tab-button" onclick="window.location.href='patta.html'">Patta Marks</button>
+        <button class="tab-button" onclick="window.location.href='fetch-student.html'">Fetch Student Data</button>
+        <button class="tab-button active">Patta List Students</button>
+        <button class="tab-button" onclick="window.location.href='register-student.html'">Register Student</button>
+        <button class="tab-button" onclick="window.location.href='assign-students.html'">Assign Students</button>
+        <button class="tab-button" onclick="window.location.href='admin-actions.html'">Admin Actions</button>
+        <button class="tab-button" onclick="window.location.href='view-logs.html'">View Logs</button>
+    </div>
+
+    <div class="patta-container">
+        <!-- Header -->
+        <!-- <header class="patta-header">
+            <h1>శ్రీ వేద సభాలు పరీక్షలు 2025</h1>
+            <p>Patta Students List</p>
+        </header> -->
+
+        <!-- Filters Section -->
+        <div class="filters-section">
+            <h3 class="filters-title">Filters</h3>
+            <div class="filters-row">
+                <div class="filter-group">
+                    <label class="filter-label" for="eventFilter">Exam Event</label>
+                    <select class="filter-select" id="eventFilter">
+                        <option value="">All Events</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label class="filter-label" for="vedamFilter">Vedam</label>
+                    <select class="filter-select" id="vedamFilter">
+                        <option value="">All Vedams</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label class="filter-label" for="sakhaFilter">Sakha</label>
+                    <select class="filter-select" id="sakhaFilter">
+                        <option value="">All Sakhas</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label class="filter-label" for="sreniFilter">Sreni</label>
+                    <select class="filter-select" id="sreniFilter">
+                        <option value="">All Sreni</option>
+                        <option value="Uttama">Uttama</option>
+                        <option value="Pradhama">Pradhama</option>
+                        <option value="Dwitiya">Dwitiya</option>
+                        <option value="Fail">Fail</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label class="filter-label" for="searchInput">Search Student</label>
+                    <input type="text" class="filter-input" id="searchInput" placeholder="Enter student name or ID...">
+                </div>
+                
+                <div class="filter-group">
+                    <button class="patta-btn" id="applyFilters">Apply Filters</button>
+                </div>
+                
+                <div class="filter-group">
+                    <button class="patta-btn patta-btn-secondary" id="resetFilters">Reset</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Messages -->
+        <div id="messageContainer"></div>
+
+        <!-- Table Container -->
+        <div class="table-container">
+            <div class="table-header">
+                <h2 class="table-title">Patta Students List</h2>
+                <div class="stats-info" id="statsInfo">Loading...</div>
+            </div>
+
+            <div id="tableContent">
+                <div class="loading">Loading patta data...</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // DOM elements
+            const eventFilter = document.getElementById('eventFilter');
+            const vedamFilter = document.getElementById('vedamFilter');
+            const sakhaFilter = document.getElementById('sakhaFilter');
+            const sreniFilter = document.getElementById('sreniFilter');
+            const searchInput = document.getElementById('searchInput');
+            const applyFiltersBtn = document.getElementById('applyFilters');
+            const resetFiltersBtn = document.getElementById('resetFilters');
+            const tableContent = document.getElementById('tableContent');
+            const statsInfo = document.getElementById('statsInfo');
+            const messageContainer = document.getElementById('messageContainer');
+
+            // Global variables
+            let pattaData = [];
+            let filteredData = [];
+            let events = [];
+            let vedams = [];
+            let sakhas = [];
+
+            // Initialize the page
+            initializePage();
+
+            // Event listeners
+            applyFiltersBtn.addEventListener('click', applyFilters);
+            resetFiltersBtn.addEventListener('click', resetFilters);
+
+            // Initialize page
+            async function initializePage() {
+                showMessage('Loading data...', 'info');
+                await loadEvents();
+                await loadVedams();
+                await loadPattaData();
+            }
+
+            // Load events
+            async function loadEvents() {
+                try {
+                    const response = await fetch('/api/events');
+                    if (!response.ok) throw new Error('Failed to fetch events');
+                    events = await response.json();
+                    
+                    eventFilter.innerHTML = '<option value="">All Events</option>';
+                    events.forEach(event => {
+                        const option = document.createElement('option');
+                        option.value = event.event_id;
+                        option.textContent = `${event.year} - ${event.location} (${event.event_type_name || 'Event'})`;
+                        eventFilter.appendChild(option);
+                    });
+                } catch (error) {
+                    console.error('Error loading events:', error);
+                    showMessage('Error loading events', 'error');
+                }
+            }
+
+            // Load vedams
+            async function loadVedams() {
+                try {
+                    const response = await fetch('/api/vedams');
+                    if (!response.ok) throw new Error('Failed to fetch vedams');
+                    vedams = await response.json();
+                    
+                    vedamFilter.innerHTML = '<option value="">All Vedams</option>';
+                    vedams.forEach(vedam => {
+                        const option = document.createElement('option');
+                        option.value = vedam.vedam_id;
+                        option.textContent = vedam.vedam;
+                        vedamFilter.appendChild(option);
+                    });
+                } catch (error) {
+                    console.error('Error loading vedams:', error);
+                    showMessage('Error loading vedams', 'error');
+                }
+            }
+
+            // Load patta data
+            async function loadPattaData() {
+                try {
+                    tableContent.innerHTML = '<div class="loading">Loading patta data...</div>';
+                    
+                    const response = await fetch('/api/patta/all');
+                    if (!response.ok) throw new Error('Failed to fetch patta data');
+                    
+                    const data = await response.json();
+                    pattaData = data.pattaRecords || [];
+                    filteredData = [...pattaData];
+                    
+                    renderTable();
+                    updateStats();
+                    showMessage('Data loaded successfully', 'success');
+                } catch (error) {
+                    console.error('Error loading patta data:', error);
+                    tableContent.innerHTML = '<div class="error-message">Error loading patta data: ' + error.message + '</div>';
+                    showMessage('Error loading patta data', 'error');
+                }
+            }
+
+            // Apply filters
+            function applyFilters() {
+                filteredData = pattaData.filter(record => {
+                    // Event filter
+                    if (eventFilter.value && record.event_id != eventFilter.value) {
+                        return false;
+                    }
+                    
+                    // Vedam filter
+                    if (vedamFilter.value && record.vedam_id != vedamFilter.value) {
+                        return false;
+                    }
+                    
+                    // Sakha filter
+                    if (sakhaFilter.value && record.sakha_id != sakhaFilter.value) {
+                        return false;
+                    }
+                    
+                    // Sreni filter
+                    if (sreniFilter.value && record.SreniName !== sreniFilter.value) {
+                        return false;
+                    }
+                    
+                    // Search filter
+                    if (searchInput.value) {
+                        const searchTerm = searchInput.value.toLowerCase();
+                        const studentName = (record.student_name || '').toLowerCase();
+                        const studentId = (record.student_id || '').toLowerCase();
+                        
+                        if (!studentName.includes(searchTerm) && !studentId.includes(searchTerm)) {
+                            return false;
+                        }
+                    }
+                    
+                    return true;
+                });
+                
+                renderTable();
+                updateStats();
+            }
+
+            // Reset filters
+            function resetFilters() {
+                eventFilter.value = '';
+                vedamFilter.value = '';
+                sakhaFilter.value = '';
+                sreniFilter.value = '';
+                searchInput.value = '';
+                
+                filteredData = [...pattaData];
+                renderTable();
+                updateStats();
+            }
+
+            // Render table
+            // function renderTable() {
+            //     if (filteredData.length === 0) {
+            //         tableContent.innerHTML = '<div class="no-data">No patta records found matching the filters</div>';
+            //         return;
+            //     }
+
+            //     const table = document.createElement('table');
+            //     table.className = 'patta-table';
+                
+            //     // Table header
+            //     const thead = document.createElement('thead');
+            //     thead.innerHTML = `
+            //         <tr>
+            //             <th>Student ID</th>
+            //             <th>Student Name</th>
+            //             <th>Event</th>
+            //             <th>Vedam</th>
+            //             <th>Sakha</th>
+            //             <th>Exam Type</th>
+            //             <th>Patta Date</th>
+            //             <th>Percentage</th>
+            //             <th>Sreni</th>
+            //             <th>Remarks</th>
+            //         </tr>
+            //     `;
+            //     table.appendChild(thead);
+                
+            //     // Table body
+            //     const tbody = document.createElement('tbody');
+                
+            //     filteredData.forEach(record => {
+            //         const row = document.createElement('tr');
+                    
+            //         // Get Sreni badge class
+            //         let sreniClass = '';
+            //         switch (record.SreniName) {
+            //             case 'Uttama':
+            //                 sreniClass = 'sreni-uttama';
+            //                 break;
+            //             case 'Pradhama':
+            //                 sreniClass = 'sreni-pradhama';
+            //                 break;
+            //             case 'Dwitiya':
+            //                 sreniClass = 'sreni-dwitiya';
+            //                 break;
+            //             case 'Fail':
+            //                 sreniClass = 'sreni-fail';
+            //                 break;
+            //             default:
+            //                 sreniClass = '';
+            //         }
+                    
+            //         row.innerHTML = `
+            //             <td>${escapeHtml(record.student_id || 'N/A')}</td>
+            //             <td>${escapeHtml(record.student_name || 'N/A')}</td>
+            //             <td>${escapeHtml(record.event_name || 'N/A')}</td>
+            //             <td>${escapeHtml(record.vedam || 'N/A')}</td>
+            //             <td>${escapeHtml(record.sakha || 'N/A')}</td>
+            //             <td>${escapeHtml(record.exam_type || 'N/A')}</td>
+            //             <td>${formatDate(record.patta_date)}</td>
+            //             <td>${record.patta_percentage ? record.patta_percentage.toFixed(2) + '%' : 'N/A'}</td>
+            //             <td>
+            //                 ${record.SreniName ? 
+            //                     `<span class="sreni-badge ${sreniClass}">${escapeHtml(record.SreniName)}</span>` : 
+            //                     'N/A'
+            //                 }
+            //             </td>
+            //             <td>${escapeHtml(record.remarks || '')}</td>
+            //         `;
+                    
+            //         tbody.appendChild(row);
+            //     });
+                
+            //     table.appendChild(tbody);
+            //     tableContent.innerHTML = '';
+            //     tableContent.appendChild(table);
+            // }
+
+            // Render table
+function renderTable() {
+    if (filteredData.length === 0) {
+        tableContent.innerHTML = '<div class="no-data">No patta records found matching the filters</div>';
+        return;
+    }
+
+    const table = document.createElement('table');
+    table.className = 'patta-table';
+    
+    // Table header
+    const thead = document.createElement('thead');
+    thead.innerHTML = `
+        <tr>
+            <th>Student ID</th>
+            <th>Student Name</th>
+            <th>Event</th>
+            <th>Vedam</th>
+            <th>Sakha</th>
+            <th>Exam Type</th>
+            <th>Patta Date</th>
+            <th>Percentage</th>
+            <th>Sreni</th>
+            <th>Remarks</th>
+        </tr>
+    `;
+    table.appendChild(thead);
+    
+    // Table body
+    const tbody = document.createElement('tbody');
+    
+    filteredData.forEach(record => {
+        const row = document.createElement('tr');
+        
+        // Get Sreni badge class
+        let sreniClass = '';
+        switch (record.SreniName) {
+            case 'Uttama':
+                sreniClass = 'sreni-uttama';
+                break;
+            case 'Pradhama':
+                sreniClass = 'sreni-pradhama';
+                break;
+            case 'Dwitiya':
+                sreniClass = 'sreni-dwitiya';
+                break;
+            case 'Fail':
+                sreniClass = 'sreni-fail';
+                break;
+            default:
+                sreniClass = '';
+        }
+        
+        // Safely handle patta_percentage - convert to number if it's a string
+        let percentageDisplay = 'N/A';
+        if (record.patta_percentage !== null && record.patta_percentage !== undefined) {
+            const percentage = typeof record.patta_percentage === 'string' 
+                ? parseFloat(record.patta_percentage) 
+                : record.patta_percentage;
+            
+            if (!isNaN(percentage)) {
+                percentageDisplay = percentage.toFixed(2) + '%';
+            }
+        }
+        
+        row.innerHTML = `
+            <td>${escapeHtml(record.student_id || 'N/A')}</td>
+            <td>${escapeHtml(record.student_name || 'N/A')}</td>
+            <td>${escapeHtml(record.event_name || 'N/A')}</td>
+            <td>${escapeHtml(record.vedam || 'N/A')}</td>
+            <td>${escapeHtml(record.sakha || 'N/A')}</td>
+            <td>${escapeHtml(record.exam_type || 'N/A')}</td>
+            <td>${formatDate(record.patta_date)}</td>
+            <td>${percentageDisplay}</td>
+            <td>
+                ${record.SreniName ? 
+                    `<span class="sreni-badge ${sreniClass}">${escapeHtml(record.SreniName)}</span>` : 
+                    'N/A'
+                }
+            </td>
+            <td>${escapeHtml(record.remarks || '')}</td>
+        `;
+        
+        tbody.appendChild(row);
+    });
+    
+    table.appendChild(tbody);
+    tableContent.innerHTML = '';
+    tableContent.appendChild(table);
+}
+
+            // Update stats
+            function updateStats() {
+                const total = pattaData.length;
+                const filtered = filteredData.length;
+                
+                let statsText = `Showing ${filtered} of ${total} records`;
+                
+                if (filtered < total) {
+                    statsText += ' (filtered)';
+                }
+                
+                statsInfo.textContent = statsText;
+            }
+
+            // Utility functions
+            function formatDate(dateString) {
+                if (!dateString) return 'N/A';
+                
+                try {
+                    const date = new Date(dateString);
+                    return date.toLocaleDateString('en-IN');
+                } catch (error) {
+                    return dateString;
+                }
+            }
+
+            function escapeHtml(text) {
+                if (!text) return '';
+                const div = document.createElement('div');
+                div.textContent = text;
+                return div.innerHTML;
+            }
+
+            function showMessage(message, type) {
+                messageContainer.innerHTML = '';
+                
+                const messageDiv = document.createElement('div');
+                messageDiv.className = type === 'error' ? 'error-message' : 
+                                      type === 'success' ? 'success-message' : 'loading';
+                messageDiv.textContent = message;
+                
+                messageContainer.appendChild(messageDiv);
+                
+                // Auto-hide success messages after 3 seconds
+                if (type === 'success') {
+                    setTimeout(() => {
+                        if (messageContainer.contains(messageDiv)) {
+                            messageContainer.removeChild(messageDiv);
+                        }
+                    }, 3000);
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>

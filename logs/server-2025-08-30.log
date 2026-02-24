@@ -1,0 +1,2753 @@
+[2025-08-30 13:55:27] [INFO] Server running on http://localhost:3000
+[2025-08-30 13:55:27] [INFO] API Endpoints:
+[2025-08-30 13:55:27] [INFO] - GET    http://localhost:3000/api/vedams
+[2025-08-30 13:55:27] [INFO] - GET    http://localhost:3000/api/answer_sheets/:vedam
+[2025-08-30 13:55:27] [INFO] - GET    http://localhost:3000/api/events
+[2025-08-30 13:55:27] [INFO] - GET    http://localhost:3000/api/student/:vidhyarthiSankhya
+[2025-08-30 13:55:27] [INFO] - GET    http://localhost:3000/api/marks/grouped/:vidhyarthiSankhya
+[2025-08-30 13:55:27] [INFO] - GET    http://localhost:3000/api/student/marks-summary/:vidhyarthiSankhya
+[2025-08-30 13:55:27] [INFO] - PUT    http://localhost:3000/api/marks/:markId
+[2025-08-30 13:55:27] [INFO] - POST   http://localhost:3000/api/marks
+[2025-08-30 13:55:27] [INFO] - POST   http://localhost:3000/api/students
+[2025-08-30 13:55:42] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-08-30T08:25:42.588Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 13:55:42] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 13:55:42] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 13:59:22] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-08-30T08:29:22.848Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"e-6pR5bvutE8gGOokc9OVdI7GQQ74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 13:59:22] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 13:59:22] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 13:59:25] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-08-30T08:29:25.186Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"e-6pR5bvutE8gGOokc9OVdI7GQQ74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 13:59:25] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 13:59:25] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 14:05:38] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-08-30T08:35:38.753Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"e-6pR5bvutE8gGOokc9OVdI7GQQ74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 14:05:38] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 14:05:38] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 14:05:51] [INFO] Fetching all events from database
+[2025-08-30 14:05:51] [ERROR] Error in fetching events: Access denied for user 'root'@'localhost' (using password: NO)
+{
+  stack: "Error: Access denied for user 'root'@'localhost' (using password: NO)\n" +
+    '    at PromisePool.query (C:\\softwares\\veda-form-project - v21\\node_modules\\mysql2\\lib\\promise\\pool.js:36:22)\n' +
+    '    at pool.query (C:\\softwares\\veda-form-project - v21\\db.js:91:26)\n' +
+    '    at C:\\softwares\\veda-form-project - v21\\server.js:1131:36\n' +
+    '    at Layer.handleRequest (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\layer.js:152:17)\n' +
+    '    at next (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\route.js:157:13)\n' +
+    '    at Route.dispatch (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\route.js:117:3)\n' +
+    '    at handle (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\index.js:435:11)\n' +
+    '    at Layer.handleRequest (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\layer.js:152:17)\n' +
+    '    at C:\\softwares\\veda-form-project - v21\\node_modules\\router\\index.js:295:15\n' +
+    '    at processParams (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\index.js:582:12)',
+  message: "Access denied for user 'root'@'localhost' (using password: NO)",
+  code: 'ER_ACCESS_DENIED_ERROR',
+  errno: 1045,
+  sql: undefined,
+  sqlState: '28000',
+  sqlMessage: "Access denied for user 'root'@'localhost' (using password: NO)"
+}
+[2025-08-30 14:05:51] [ERROR] Error in unhandled error: Access denied for user 'root'@'localhost' (using password: NO)
+{
+  stack: "Error: Access denied for user 'root'@'localhost' (using password: NO)\n" +
+    '    at PromisePool.query (C:\\softwares\\veda-form-project - v21\\node_modules\\mysql2\\lib\\promise\\pool.js:36:22)\n' +
+    '    at pool.query (C:\\softwares\\veda-form-project - v21\\db.js:91:26)\n' +
+    '    at C:\\softwares\\veda-form-project - v21\\server.js:1131:36\n' +
+    '    at Layer.handleRequest (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\layer.js:152:17)\n' +
+    '    at next (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\route.js:157:13)\n' +
+    '    at Route.dispatch (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\route.js:117:3)\n' +
+    '    at handle (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\index.js:435:11)\n' +
+    '    at Layer.handleRequest (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\layer.js:152:17)\n' +
+    '    at C:\\softwares\\veda-form-project - v21\\node_modules\\router\\index.js:295:15\n' +
+    '    at processParams (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\index.js:582:12)',
+  message: "Access denied for user 'root'@'localhost' (using password: NO)",
+  code: 'ER_ACCESS_DENIED_ERROR',
+  errno: 1045,
+  sql: undefined,
+  sqlState: '28000',
+  sqlMessage: "Access denied for user 'root'@'localhost' (using password: NO)"
+}
+[2025-08-30 14:05:51] [ERROR] Unhandled error details:
+{
+  timestamp: '2025-08-30T08:35:51.857Z',
+  error: "Access denied for user 'root'@'localhost' (using password: NO)",
+  stack: undefined,
+  request: {
+    method: 'GET',
+    url: '/api/events',
+    params: {},
+    query: [Object: null prototype] {},
+    body: undefined
+  }
+}
+[2025-08-30 14:05:51] [INFO] Response: GET /api/events - Status: 500
+[2025-08-30 14:05:51] [INFO] Response: GET /api/events - Status: 500
+[2025-08-30 14:05:55] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-08-30T08:35:55.588Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"e-6pR5bvutE8gGOokc9OVdI7GQQ74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 14:05:55] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 14:05:55] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 14:06:18] [INFO] Server running on http://localhost:3000
+[2025-08-30 14:06:18] [INFO] API Endpoints:
+[2025-08-30 14:06:18] [INFO] - GET    http://localhost:3000/api/vedams
+[2025-08-30 14:06:18] [INFO] - GET    http://localhost:3000/api/answer_sheets/:vedam
+[2025-08-30 14:06:18] [INFO] - GET    http://localhost:3000/api/events
+[2025-08-30 14:06:18] [INFO] - GET    http://localhost:3000/api/student/:vidhyarthiSankhya
+[2025-08-30 14:06:18] [INFO] - GET    http://localhost:3000/api/marks/grouped/:vidhyarthiSankhya
+[2025-08-30 14:06:18] [INFO] - GET    http://localhost:3000/api/student/marks-summary/:vidhyarthiSankhya
+[2025-08-30 14:06:18] [INFO] - PUT    http://localhost:3000/api/marks/:markId
+[2025-08-30 14:06:18] [INFO] - POST   http://localhost:3000/api/marks
+[2025-08-30 14:06:18] [INFO] - POST   http://localhost:3000/api/students
+[2025-08-30 14:06:22] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-08-30T08:36:22.417Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"e-6pR5bvutE8gGOokc9OVdI7GQQ74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 14:06:22] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 14:06:22] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 14:06:32] [INFO] Incoming request: GET /api/student/16
+{
+  timestamp: '2025-08-30T08:36:32.268Z',
+  method: 'GET',
+  url: '/api/student/16',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/fetch-Student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"9c-HJsqpFy/6PXgeQytu6ADZ1vp6nA"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 14:06:32] [INFO] Fetching student with Vidhyarthi Sankhya: 16
+[2025-08-30 14:06:32] [ERROR] Error in fetching student: Access denied for user 'root'@'localhost' (using password: NO)
+{
+  stack: "Error: Access denied for user 'root'@'localhost' (using password: NO)\n" +
+    '    at PromisePool.query (C:\\softwares\\veda-form-project - v21\\node_modules\\mysql2\\lib\\promise\\pool.js:36:22)\n' +
+    '    at pool.query (C:\\softwares\\veda-form-project - v21\\db.js:91:26)\n' +
+    '    at C:\\softwares\\veda-form-project - v21\\server.js:1149:36\n' +
+    '    at Layer.handleRequest (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\layer.js:152:17)\n' +
+    '    at next (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\route.js:157:13)\n' +
+    '    at Route.dispatch (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\route.js:117:3)\n' +
+    '    at handle (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\index.js:435:11)\n' +
+    '    at Layer.handleRequest (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\layer.js:152:17)\n' +
+    '    at C:\\softwares\\veda-form-project - v21\\node_modules\\router\\index.js:295:15\n' +
+    '    at param (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\index.js:600:14)',
+  message: "Access denied for user 'root'@'localhost' (using password: NO)",
+  code: 'ER_ACCESS_DENIED_ERROR',
+  errno: 1045,
+  sql: undefined,
+  sqlState: '28000',
+  sqlMessage: "Access denied for user 'root'@'localhost' (using password: NO)"
+}
+[2025-08-30 14:06:32] [ERROR] Error in unhandled error: Access denied for user 'root'@'localhost' (using password: NO)
+{
+  stack: "Error: Access denied for user 'root'@'localhost' (using password: NO)\n" +
+    '    at PromisePool.query (C:\\softwares\\veda-form-project - v21\\node_modules\\mysql2\\lib\\promise\\pool.js:36:22)\n' +
+    '    at pool.query (C:\\softwares\\veda-form-project - v21\\db.js:91:26)\n' +
+    '    at C:\\softwares\\veda-form-project - v21\\server.js:1149:36\n' +
+    '    at Layer.handleRequest (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\layer.js:152:17)\n' +
+    '    at next (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\route.js:157:13)\n' +
+    '    at Route.dispatch (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\route.js:117:3)\n' +
+    '    at handle (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\index.js:435:11)\n' +
+    '    at Layer.handleRequest (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\layer.js:152:17)\n' +
+    '    at C:\\softwares\\veda-form-project - v21\\node_modules\\router\\index.js:295:15\n' +
+    '    at param (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\index.js:600:14)',
+  message: "Access denied for user 'root'@'localhost' (using password: NO)",
+  code: 'ER_ACCESS_DENIED_ERROR',
+  errno: 1045,
+  sql: undefined,
+  sqlState: '28000',
+  sqlMessage: "Access denied for user 'root'@'localhost' (using password: NO)"
+}
+[2025-08-30 14:06:32] [ERROR] Unhandled error details:
+{
+  timestamp: '2025-08-30T08:36:32.320Z',
+  error: "Access denied for user 'root'@'localhost' (using password: NO)",
+  stack: undefined,
+  request: {
+    method: 'GET',
+    url: '/api/student/16',
+    params: {},
+    query: [Object: null prototype] {},
+    body: undefined
+  }
+}
+[2025-08-30 14:06:32] [INFO] Response: GET /api/student/16 - Status: 500
+[2025-08-30 14:06:32] [INFO] Response: GET /api/student/16 - Status: 500
+[2025-08-30 14:07:20] [INFO] Server running on http://localhost:3000
+[2025-08-30 14:07:20] [INFO] API Endpoints:
+[2025-08-30 14:07:20] [INFO] - GET    http://localhost:3000/api/vedams
+[2025-08-30 14:07:20] [INFO] - GET    http://localhost:3000/api/answer_sheets/:vedam
+[2025-08-30 14:07:20] [INFO] - GET    http://localhost:3000/api/events
+[2025-08-30 14:07:20] [INFO] - GET    http://localhost:3000/api/student/:vidhyarthiSankhya
+[2025-08-30 14:07:20] [INFO] - GET    http://localhost:3000/api/marks/grouped/:vidhyarthiSankhya
+[2025-08-30 14:07:20] [INFO] - GET    http://localhost:3000/api/student/marks-summary/:vidhyarthiSankhya
+[2025-08-30 14:07:20] [INFO] - PUT    http://localhost:3000/api/marks/:markId
+[2025-08-30 14:07:20] [INFO] - POST   http://localhost:3000/api/marks
+[2025-08-30 14:07:20] [INFO] - POST   http://localhost:3000/api/students
+[2025-08-30 14:07:24] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-08-30T08:37:24.205Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"e-6pR5bvutE8gGOokc9OVdI7GQQ74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 14:07:24] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 14:07:24] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 14:07:28] [INFO] Incoming request: GET /api/student/16
+{
+  timestamp: '2025-08-30T08:37:28.964Z',
+  method: 'GET',
+  url: '/api/student/16',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/fetch-Student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 14:07:28] [INFO] Fetching student with Vidhyarthi Sankhya: 16
+[2025-08-30 14:07:29] [ERROR] Error in fetching student: Access denied for user 'root'@'localhost' (using password: NO)
+{
+  stack: "Error: Access denied for user 'root'@'localhost' (using password: NO)\n" +
+    '    at PromisePool.query (C:\\softwares\\veda-form-project - v21\\node_modules\\mysql2\\lib\\promise\\pool.js:36:22)\n' +
+    '    at pool.query (C:\\softwares\\veda-form-project - v21\\db.js:91:26)\n' +
+    '    at C:\\softwares\\veda-form-project - v21\\server.js:1149:36\n' +
+    '    at Layer.handleRequest (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\layer.js:152:17)\n' +
+    '    at next (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\route.js:157:13)\n' +
+    '    at Route.dispatch (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\route.js:117:3)\n' +
+    '    at handle (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\index.js:435:11)\n' +
+    '    at Layer.handleRequest (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\layer.js:152:17)\n' +
+    '    at C:\\softwares\\veda-form-project - v21\\node_modules\\router\\index.js:295:15\n' +
+    '    at param (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\index.js:600:14)',
+  message: "Access denied for user 'root'@'localhost' (using password: NO)",
+  code: 'ER_ACCESS_DENIED_ERROR',
+  errno: 1045,
+  sql: undefined,
+  sqlState: '28000',
+  sqlMessage: "Access denied for user 'root'@'localhost' (using password: NO)"
+}
+[2025-08-30 14:07:29] [ERROR] Error in unhandled error: Access denied for user 'root'@'localhost' (using password: NO)
+{
+  stack: "Error: Access denied for user 'root'@'localhost' (using password: NO)\n" +
+    '    at PromisePool.query (C:\\softwares\\veda-form-project - v21\\node_modules\\mysql2\\lib\\promise\\pool.js:36:22)\n' +
+    '    at pool.query (C:\\softwares\\veda-form-project - v21\\db.js:91:26)\n' +
+    '    at C:\\softwares\\veda-form-project - v21\\server.js:1149:36\n' +
+    '    at Layer.handleRequest (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\layer.js:152:17)\n' +
+    '    at next (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\route.js:157:13)\n' +
+    '    at Route.dispatch (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\route.js:117:3)\n' +
+    '    at handle (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\index.js:435:11)\n' +
+    '    at Layer.handleRequest (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\layer.js:152:17)\n' +
+    '    at C:\\softwares\\veda-form-project - v21\\node_modules\\router\\index.js:295:15\n' +
+    '    at param (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\index.js:600:14)',
+  message: "Access denied for user 'root'@'localhost' (using password: NO)",
+  code: 'ER_ACCESS_DENIED_ERROR',
+  errno: 1045,
+  sql: undefined,
+  sqlState: '28000',
+  sqlMessage: "Access denied for user 'root'@'localhost' (using password: NO)"
+}
+[2025-08-30 14:07:29] [ERROR] Unhandled error details:
+{
+  timestamp: '2025-08-30T08:37:29.010Z',
+  error: "Access denied for user 'root'@'localhost' (using password: NO)",
+  stack: undefined,
+  request: {
+    method: 'GET',
+    url: '/api/student/16',
+    params: {},
+    query: [Object: null prototype] {},
+    body: undefined
+  }
+}
+[2025-08-30 14:07:29] [INFO] Response: GET /api/student/16 - Status: 500
+[2025-08-30 14:07:29] [INFO] Response: GET /api/student/16 - Status: 500
+[2025-08-30 14:40:42] [INFO] Incoming request: GET /.well-known/appspecific/com.chrome.devtools.json
+{
+  timestamp: '2025-08-30T09:10:42.848Z',
+  method: 'GET',
+  url: '/.well-known/appspecific/com.chrome.devtools.json',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'no-cors',
+    'sec-fetch-dest': 'empty',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 14:46:32] [INFO] Server running on http://localhost:3000
+[2025-08-30 14:46:32] [INFO] API Endpoints:
+[2025-08-30 14:46:32] [INFO] - GET    http://localhost:3000/api/vedams
+[2025-08-30 14:46:32] [INFO] - GET    http://localhost:3000/api/answer_sheets/:vedam
+[2025-08-30 14:46:32] [INFO] - GET    http://localhost:3000/api/events
+[2025-08-30 14:46:32] [INFO] - GET    http://localhost:3000/api/student/:vidhyarthiSankhya
+[2025-08-30 14:46:32] [INFO] - GET    http://localhost:3000/api/marks/grouped/:vidhyarthiSankhya
+[2025-08-30 14:46:32] [INFO] - GET    http://localhost:3000/api/student/marks-summary/:vidhyarthiSankhya
+[2025-08-30 14:46:32] [INFO] - PUT    http://localhost:3000/api/marks/:markId
+[2025-08-30 14:46:32] [INFO] - POST   http://localhost:3000/api/marks
+[2025-08-30 14:46:32] [INFO] - POST   http://localhost:3000/api/students
+[2025-08-30 14:46:44] [INFO] Incoming request: GET /.well-known/appspecific/com.chrome.devtools.json
+{
+  timestamp: '2025-08-30T09:16:44.766Z',
+  method: 'GET',
+  url: '/.well-known/appspecific/com.chrome.devtools.json',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'no-cors',
+    'sec-fetch-dest': 'empty',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 14:46:51] [INFO] Incoming request: GET /api/student/16
+{
+  timestamp: '2025-08-30T09:16:51.342Z',
+  method: 'GET',
+  url: '/api/student/16',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/fetch-Student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 14:46:51] [INFO] Fetching student with Vidhyarthi Sankhya: 16
+[2025-08-30 14:46:51] [ERROR] Error in fetching student: Cannot read properties of undefined (reading 'query')
+{
+  stack: "TypeError: Cannot read properties of undefined (reading 'query')\n" +
+    '    at C:\\softwares\\veda-form-project - v21\\server.js:1149:36\n' +
+    '    at Layer.handleRequest (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\layer.js:152:17)\n' +
+    '    at next (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\route.js:157:13)\n' +
+    '    at Route.dispatch (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\route.js:117:3)\n' +
+    '    at handle (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\index.js:435:11)\n' +
+    '    at Layer.handleRequest (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\layer.js:152:17)\n' +
+    '    at C:\\softwares\\veda-form-project - v21\\node_modules\\router\\index.js:295:15\n' +
+    '    at param (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\index.js:600:14)\n' +
+    '    at param (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\index.js:610:14)\n' +
+    '    at processParams (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\index.js:664:3)'
+}
+[2025-08-30 14:46:51] [ERROR] Error in unhandled error: Cannot read properties of undefined (reading 'query')
+{
+  stack: "TypeError: Cannot read properties of undefined (reading 'query')\n" +
+    '    at C:\\softwares\\veda-form-project - v21\\server.js:1149:36\n' +
+    '    at Layer.handleRequest (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\layer.js:152:17)\n' +
+    '    at next (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\route.js:157:13)\n' +
+    '    at Route.dispatch (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\route.js:117:3)\n' +
+    '    at handle (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\index.js:435:11)\n' +
+    '    at Layer.handleRequest (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\lib\\layer.js:152:17)\n' +
+    '    at C:\\softwares\\veda-form-project - v21\\node_modules\\router\\index.js:295:15\n' +
+    '    at param (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\index.js:600:14)\n' +
+    '    at param (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\index.js:610:14)\n' +
+    '    at processParams (C:\\softwares\\veda-form-project - v21\\node_modules\\router\\index.js:664:3)'
+}
+[2025-08-30 14:46:51] [ERROR] Unhandled error details:
+{
+  timestamp: '2025-08-30T09:16:51.346Z',
+  error: "Cannot read properties of undefined (reading 'query')",
+  stack: undefined,
+  request: {
+    method: 'GET',
+    url: '/api/student/16',
+    params: {},
+    query: [Object: null prototype] {},
+    body: undefined
+  }
+}
+[2025-08-30 14:46:51] [INFO] Response: GET /api/student/16 - Status: 500
+[2025-08-30 14:46:51] [INFO] Response: GET /api/student/16 - Status: 500
+[2025-08-30 14:51:02] [INFO] Server running on http://localhost:3000
+[2025-08-30 14:51:02] [INFO] API Endpoints:
+[2025-08-30 14:51:02] [INFO] - GET    http://localhost:3000/api/vedams
+[2025-08-30 14:51:02] [INFO] - GET    http://localhost:3000/api/answer_sheets/:vedam
+[2025-08-30 14:51:02] [INFO] - GET    http://localhost:3000/api/events
+[2025-08-30 14:51:02] [INFO] - GET    http://localhost:3000/api/student/:vidhyarthiSankhya
+[2025-08-30 14:51:02] [INFO] - GET    http://localhost:3000/api/marks/grouped/:vidhyarthiSankhya
+[2025-08-30 14:51:02] [INFO] - GET    http://localhost:3000/api/student/marks-summary/:vidhyarthiSankhya
+[2025-08-30 14:51:02] [INFO] - PUT    http://localhost:3000/api/marks/:markId
+[2025-08-30 14:51:02] [INFO] - POST   http://localhost:3000/api/marks
+[2025-08-30 14:51:02] [INFO] - POST   http://localhost:3000/api/students
+[2025-08-30 14:51:14] [INFO] Incoming request: GET /api/student/16
+{
+  timestamp: '2025-08-30T09:21:14.539Z',
+  method: 'GET',
+  url: '/api/student/16',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/fetch-Student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 14:51:14] [INFO] Fetching student with Vidhyarthi Sankhya: 16
+[2025-08-30 14:51:14] [INFO] Found student: {"id":16,"vidhyarthi_sankhya":"16","name_english":"sindhu","name_telugu":"సిందు","name_sanskrit":"सिंधु","aadhar_number":"978901234567"}
+[2025-08-30 14:51:14] [INFO] Response: GET /api/student/16 - Status: 200
+[2025-08-30 14:51:14] [INFO] Response: GET /api/student/16 - Status: 200
+[2025-08-30 14:51:14] [INFO] Incoming request: GET /api/student/marks-summary/16
+{
+  timestamp: '2025-08-30T09:21:14.598Z',
+  method: 'GET',
+  url: '/api/student/marks-summary/16',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/fetch-Student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"3c9-wRUbt133+COIWYKc2duHh7aCNf0"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 14:51:14] [INFO] Fetching marks summary for student: 16
+[2025-08-30 14:51:14] [INFO] Database connection established
+[2025-08-30 14:51:14] [INFO] Found 2 mark summaries for student 16
+[2025-08-30 14:51:14] [INFO] Database connection released
+[2025-08-30 14:51:14] [INFO] Response: GET /api/student/marks-summary/16 - Status: 200
+[2025-08-30 14:51:14] [INFO] Response: GET /api/student/marks-summary/16 - Status: 200
+[2025-08-30 14:51:14] [INFO] Incoming request: GET /api/marks/grouped/16
+{
+  timestamp: '2025-08-30T09:21:14.611Z',
+  method: 'GET',
+  url: '/api/marks/grouped/16',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/fetch-Student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1344-4QslYgHtcVjMi+gzfM675ATDC6M"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 14:51:14] [INFO] Fetching grouped marks for student: 16
+[2025-08-30 14:51:14] [INFO] Database connection established
+[2025-08-30 14:51:14] [INFO] Found 13 marks for student 16
+[2025-08-30 14:51:14] [INFO] Found 2 exam types for student 16
+[2025-08-30 14:51:14] [INFO] Database connection released
+[2025-08-30 14:51:14] [INFO] Response: GET /api/marks/grouped/16 - Status: 200
+[2025-08-30 14:51:14] [INFO] Response: GET /api/marks/grouped/16 - Status: 200
+[2025-08-30 14:51:17] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-08-30T09:21:17.495Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"e-6pR5bvutE8gGOokc9OVdI7GQQ74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 14:51:17] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 14:51:17] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 14:51:27] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=
+{
+  timestamp: '2025-08-30T09:21:27.401Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-08-30 14:51:27] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 14:51:27] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 14:51:37] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=
+{
+  timestamp: '2025-08-30T09:21:37.720Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"385f-o7KmEZPRmcAvEHz4+rtk7Pm3J4w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-08-30 14:51:37] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 14:51:37] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 14:52:10] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=get
+{
+  timestamp: '2025-08-30T09:22:10.660Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=get',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: 'get' },
+  params: {}
+}
+[2025-08-30 14:52:10] [INFO] Response: GET /api/logs/2025-08-30?level=all&search=get - Status: 200
+[2025-08-30 14:52:10] [INFO] Response: GET /api/logs/2025-08-30?level=all&search=get - Status: 200
+[2025-08-30 14:52:26] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=marks
+{
+  timestamp: '2025-08-30T09:22:26.069Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=marks',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: 'marks' },
+  params: {}
+}
+[2025-08-30 14:52:26] [INFO] Response: GET /api/logs/2025-08-30?level=all&search=marks - Status: 200
+[2025-08-30 14:52:26] [INFO] Response: GET /api/logs/2025-08-30?level=all&search=marks - Status: 200
+[2025-08-30 14:52:34] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=
+{
+  timestamp: '2025-08-30T09:22:34.959Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"39df-ea+nd+j5hSzB7EZSM/Aj4PiLH7g"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-08-30 14:52:34] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 14:52:34] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 14:52:38] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=
+{
+  timestamp: '2025-08-30T09:22:38.708Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"3e77-DIzrsZODvBWJBqmVFXB0sh+TLI8"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-08-30 14:52:38] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 14:52:38] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 14:53:43] [INFO] Incoming request: GET /api/logs/2025-08-30?level=ERROR&search=
+{
+  timestamp: '2025-08-30T09:23:43.180Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=ERROR&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'ERROR', search: '' },
+  params: {}
+}
+[2025-08-30 14:53:43] [INFO] Response: GET /api/logs/2025-08-30?level=ERROR&search= - Status: 200
+[2025-08-30 14:53:43] [INFO] Response: GET /api/logs/2025-08-30?level=ERROR&search= - Status: 200
+[2025-08-30 14:53:45] [INFO] Incoming request: GET /api/logs/2025-08-30?level=WARN&search=
+{
+  timestamp: '2025-08-30T09:23:45.120Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=WARN&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'WARN', search: '' },
+  params: {}
+}
+[2025-08-30 14:53:45] [INFO] Response: GET /api/logs/2025-08-30?level=WARN&search= - Status: 200
+[2025-08-30 14:53:45] [INFO] Response: GET /api/logs/2025-08-30?level=WARN&search= - Status: 200
+[2025-08-30 14:53:46] [INFO] Incoming request: GET /api/logs/2025-08-30?level=INFO&search=
+{
+  timestamp: '2025-08-30T09:23:46.968Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=INFO&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'INFO', search: '' },
+  params: {}
+}
+[2025-08-30 14:53:46] [INFO] Response: GET /api/logs/2025-08-30?level=INFO&search= - Status: 200
+[2025-08-30 14:53:46] [INFO] Response: GET /api/logs/2025-08-30?level=INFO&search= - Status: 200
+[2025-08-30 14:53:49] [INFO] Incoming request: GET /api/logs/2025-08-30?level=DEBUG&search=
+{
+  timestamp: '2025-08-30T09:23:49.063Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=DEBUG&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'DEBUG', search: '' },
+  params: {}
+}
+[2025-08-30 14:53:49] [INFO] Response: GET /api/logs/2025-08-30?level=DEBUG&search= - Status: 200
+[2025-08-30 14:53:49] [INFO] Response: GET /api/logs/2025-08-30?level=DEBUG&search= - Status: 200
+[2025-08-30 14:53:51] [INFO] Incoming request: GET /api/logs/2025-08-30?level=ERROR&search=
+{
+  timestamp: '2025-08-30T09:23:51.340Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=ERROR&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"61e-RS7+OOzrK/369PVI/6++MrcHXMs"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'ERROR', search: '' },
+  params: {}
+}
+[2025-08-30 14:53:51] [INFO] Response: GET /api/logs/2025-08-30?level=ERROR&search= - Status: 200
+[2025-08-30 14:53:51] [INFO] Response: GET /api/logs/2025-08-30?level=ERROR&search= - Status: 200
+[2025-08-30 14:53:57] [INFO] Incoming request: GET /api/logs/2025-08-30?level=WARN&search=
+{
+  timestamp: '2025-08-30T09:23:57.275Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=WARN&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"2-l9Fw4VUO7kr8CvBlt4zaMCqXZ0w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'WARN', search: '' },
+  params: {}
+}
+[2025-08-30 14:53:57] [INFO] Response: GET /api/logs/2025-08-30?level=WARN&search= - Status: 200
+[2025-08-30 14:53:57] [INFO] Response: GET /api/logs/2025-08-30?level=WARN&search= - Status: 200
+[2025-08-30 14:53:58] [INFO] Incoming request: GET /api/logs/2025-08-30?level=INFO&search=
+{
+  timestamp: '2025-08-30T09:23:58.690Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=INFO&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"3e64-ZcJEWdrWeXNZS7DdNjUS7aAD9Qk"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'INFO', search: '' },
+  params: {}
+}
+[2025-08-30 14:53:58] [INFO] Response: GET /api/logs/2025-08-30?level=INFO&search= - Status: 200
+[2025-08-30 14:53:58] [INFO] Response: GET /api/logs/2025-08-30?level=INFO&search= - Status: 200
+[2025-08-30 14:54:06] [INFO] Incoming request: GET /api/logs/2025-08-30?level=DEBUG&search=
+{
+  timestamp: '2025-08-30T09:24:06.089Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=DEBUG&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"2-l9Fw4VUO7kr8CvBlt4zaMCqXZ0w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'DEBUG', search: '' },
+  params: {}
+}
+[2025-08-30 14:54:06] [INFO] Response: GET /api/logs/2025-08-30?level=DEBUG&search= - Status: 200
+[2025-08-30 14:54:06] [INFO] Response: GET /api/logs/2025-08-30?level=DEBUG&search= - Status: 200
+[2025-08-30 14:54:07] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=
+{
+  timestamp: '2025-08-30T09:24:07.712Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"3ff7-v7Tt/5zplUFK89+j0+W1Lb6TBXs"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-08-30 14:54:07] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 14:54:07] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 14:54:35] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-08-30T09:24:35.001Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"e-6pR5bvutE8gGOokc9OVdI7GQQ74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 14:54:35] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 14:54:35] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 14:54:40] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=
+{
+  timestamp: '2025-08-30T09:24:40.654Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"4d9b-iMGFnCIbyWMLcKsqOEstJPu7P6U"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-08-30 14:54:40] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 14:54:40] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 14:55:17] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-08-30T09:25:17.733Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"e-6pR5bvutE8gGOokc9OVdI7GQQ74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 14:55:17] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 14:55:17] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 14:55:29] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-08-30T09:25:29.557Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"e-6pR5bvutE8gGOokc9OVdI7GQQ74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 14:55:29] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 14:55:29] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 14:55:31] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=
+{
+  timestamp: '2025-08-30T09:25:31.964Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"5056-xarI18MwyMdtem58lPDOvKxIY0s"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-08-30 14:55:31] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 14:55:31] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 14:55:49] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-08-30T09:25:49.389Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"e-6pR5bvutE8gGOokc9OVdI7GQQ74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 14:55:49] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 14:55:49] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 14:55:51] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=
+{
+  timestamp: '2025-08-30T09:25:51.387Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"544c-3tIcKwYVnbpAZS9aKm4vjIFKi3w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-08-30 14:55:51] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 14:55:51] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 14:57:40] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-08-30T09:27:40.639Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"e-6pR5bvutE8gGOokc9OVdI7GQQ74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 14:57:40] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 14:57:40] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 14:57:45] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=
+{
+  timestamp: '2025-08-30T09:27:45.448Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"5707-brryCaGYqcgpvGremfwlvjIA4C8"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-08-30 14:57:45] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 14:57:45] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 14:58:29] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-08-30T09:28:29.743Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"e-6pR5bvutE8gGOokc9OVdI7GQQ74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 14:58:29] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 14:58:29] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 14:58:31] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=
+{
+  timestamp: '2025-08-30T09:28:31.720Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"59c2-WL4JO5aulI2gGz4w9x+7FaqzQvE"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-08-30 14:58:31] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 14:58:31] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 14:59:37] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-08-30T09:29:37.932Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"e-6pR5bvutE8gGOokc9OVdI7GQQ74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 14:59:37] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 14:59:37] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 14:59:39] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=
+{
+  timestamp: '2025-08-30T09:29:39.694Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"5c7d-X/ZjEY616fguVqzHfMbb2HyIGjA"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-08-30 14:59:39] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 14:59:39] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 14:59:54] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=
+{
+  timestamp: '2025-08-30T09:29:54.920Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"5f38-oHkiDfXGbsBG8/X3rlp2N2H8Ur8"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-08-30 14:59:54] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 14:59:54] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 14:59:59] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=
+{
+  timestamp: '2025-08-30T09:29:59.661Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"60b8-6YHfJB4ojiK8ILbDCMF6BIjJHC4"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-08-30 14:59:59] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 14:59:59] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 15:00:08] [INFO] Fetching all events from database
+[2025-08-30 15:00:08] [INFO] Found 4 events
+[2025-08-30 15:00:08] [INFO] Response: GET /api/events - Status: 200
+[2025-08-30 15:00:08] [INFO] Response: GET /api/events - Status: 200
+[2025-08-30 15:00:17] [INFO] Incoming request: GET /api/student/17
+{
+  timestamp: '2025-08-30T09:30:17.418Z',
+  method: 'GET',
+  url: '/api/student/17',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/submit-marks.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"a5-E1uybZnL5vPIgFWcaOyczvuS70k"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 15:00:17] [INFO] Fetching student with Vidhyarthi Sankhya: 17
+[2025-08-30 15:00:17] [INFO] Found student: {"id":17,"vidhyarthi_sankhya":"17","name_english":"chaitanya","name_telugu":"చైతన్య","name_sanskrit":"चैतन्य","aadhar_number":"989012345678"}
+[2025-08-30 15:00:17] [INFO] Response: GET /api/student/17 - Status: 200
+[2025-08-30 15:00:17] [INFO] Response: GET /api/student/17 - Status: 200
+[2025-08-30 15:01:04] [INFO] Incoming request: POST /api/marks
+{
+  timestamp: '2025-08-30T09:31:04.561Z',
+  method: 'POST',
+  url: '/api/marks',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'content-length': '433',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'content-type': 'application/json',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    origin: 'http://localhost:3000',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/submit-marks.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: {
+    vidhyarthiSankhya: '17',
+    eventId: 1,
+    examType: 'khanda',
+    marks: [
+      {
+        khandaNo: 1,
+        questionNo: 1,
+        oldMark: 7,
+        newMark: null,
+        examTypeId: 29,
+        oldPass: true,
+        newPass: false,
+        vishesham: false
+      },
+      {
+        khandaNo: 1,
+        questionNo: 2,
+        oldMark: null,
+        newMark: 9,
+        examTypeId: 29,
+        oldPass: false,
+        newPass: true,
+        vishesham: true
+      },
+      {
+        khandaNo: 1,
+        questionNo: 3,
+        oldMark: null,
+        newMark: 10,
+        examTypeId: 29,
+        oldPass: false,
+        newPass: true,
+        vishesham: true
+      }
+    ]
+  },
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 15:01:04] [INFO] Received marks submission request:
+{
+  vidhyarthiSankhya: '17',
+  eventId: 1,
+  examType: 'khanda',
+  marksCount: 3
+}
+[2025-08-30 15:01:04] [INFO] Filtered non-empty marks: 3 of 3
+[2025-08-30 15:01:04] [INFO] Database connection established
+[2025-08-30 15:01:04] [INFO] Transaction started
+[2025-08-30 15:01:04] [INFO] Found student: ID=17, Name=chaitanya
+[2025-08-30 15:01:04] [INFO] Using table: marks_khanda
+[2025-08-30 15:01:04] [ERROR] Error in processing mark Khanda 1, Question 1: Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`marks_khanda`, CONSTRAINT `fk_marks_exam_type` FOREIGN KEY (`exam_type_id`) REFERENCES `exam_type` (`exam_type_id`))
+{
+  stack: 'Error: Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`marks_khanda`, CONSTRAINT `fk_marks_exam_type` FOREIGN KEY (`exam_type_id`) REFERENCES `exam_type` (`exam_type_id`))\n' +
+    '    at PromisePoolConnection.query (C:\\softwares\\veda-form-project - v21\\node_modules\\mysql2\\lib\\promise\\connection.js:29:22)\n' +
+    '    at C:\\softwares\\veda-form-project - v21\\server.js:1690:59\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)',
+  message: 'Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`marks_khanda`, CONSTRAINT `fk_marks_exam_type` FOREIGN KEY (`exam_type_id`) REFERENCES `exam_type` (`exam_type_id`))',
+  code: 'ER_NO_REFERENCED_ROW_2',
+  errno: 1452,
+  sql: '\n' +
+    '                        INSERT INTO marks_khanda \n' +
+    '                        (event_id, student_id, khanda_no, question_no, old_mark, new_mark, \n' +
+    '                        old_pass, new_pass, vishesham, exam_type_id) \n' +
+    '                        VALUES (1, 17, 1, 1, 7, NULL, 1, 0, 0, 29)\n' +
+    '                    ',
+  sqlState: '23000',
+  sqlMessage: 'Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`marks_khanda`, CONSTRAINT `fk_marks_exam_type` FOREIGN KEY (`exam_type_id`) REFERENCES `exam_type` (`exam_type_id`))'
+}
+[2025-08-30 15:01:04] [ERROR] Error in submitting marks: Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`marks_khanda`, CONSTRAINT `fk_marks_exam_type` FOREIGN KEY (`exam_type_id`) REFERENCES `exam_type` (`exam_type_id`))
+{
+  stack: 'Error: Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`marks_khanda`, CONSTRAINT `fk_marks_exam_type` FOREIGN KEY (`exam_type_id`) REFERENCES `exam_type` (`exam_type_id`))\n' +
+    '    at PromisePoolConnection.query (C:\\softwares\\veda-form-project - v21\\node_modules\\mysql2\\lib\\promise\\connection.js:29:22)\n' +
+    '    at C:\\softwares\\veda-form-project - v21\\server.js:1690:59\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)',
+  message: 'Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`marks_khanda`, CONSTRAINT `fk_marks_exam_type` FOREIGN KEY (`exam_type_id`) REFERENCES `exam_type` (`exam_type_id`))',
+  code: 'ER_NO_REFERENCED_ROW_2',
+  errno: 1452,
+  sql: '\n' +
+    '                        INSERT INTO marks_khanda \n' +
+    '                        (event_id, student_id, khanda_no, question_no, old_mark, new_mark, \n' +
+    '                        old_pass, new_pass, vishesham, exam_type_id) \n' +
+    '                        VALUES (1, 17, 1, 1, 7, NULL, 1, 0, 0, 29)\n' +
+    '                    ',
+  sqlState: '23000',
+  sqlMessage: 'Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`marks_khanda`, CONSTRAINT `fk_marks_exam_type` FOREIGN KEY (`exam_type_id`) REFERENCES `exam_type` (`exam_type_id`))'
+}
+[2025-08-30 15:01:04] [ERROR] Error details:
+{
+  message: 'Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`marks_khanda`, CONSTRAINT `fk_marks_exam_type` FOREIGN KEY (`exam_type_id`) REFERENCES `exam_type` (`exam_type_id`))',
+  stack: 'Error: Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`marks_khanda`, CONSTRAINT `fk_marks_exam_type` FOREIGN KEY (`exam_type_id`) REFERENCES `exam_type` (`exam_type_id`))\n' +
+    '    at PromisePoolConnection.query (C:\\softwares\\veda-form-project - v21\\node_modules\\mysql2\\lib\\promise\\connection.js:29:22)\n' +
+    '    at C:\\softwares\\veda-form-project - v21\\server.js:1690:59\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)',
+  code: 'ER_NO_REFERENCED_ROW_2',
+  sqlMessage: 'Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`marks_khanda`, CONSTRAINT `fk_marks_exam_type` FOREIGN KEY (`exam_type_id`) REFERENCES `exam_type` (`exam_type_id`))'
+}
+[2025-08-30 15:01:04] [INFO] Transaction rolled back due to error
+[2025-08-30 15:01:04] [INFO] Response: POST /api/marks - Status: 500
+[2025-08-30 15:01:04] [INFO] Response: POST /api/marks - Status: 500
+[2025-08-30 15:01:04] [INFO] Database connection released
+[2025-08-30 15:01:19] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-08-30T09:31:19.496Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"e-6pR5bvutE8gGOokc9OVdI7GQQ74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 15:01:19] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 15:01:19] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 15:01:21] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=
+{
+  timestamp: '2025-08-30T09:31:21.975Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"6238-eXKqS/yv8YVbLnyGiMQrLTA2L70"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-08-30 15:01:21] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 15:01:21] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 15:01:37] [INFO] Fetching all events from database
+[2025-08-30 15:01:37] [INFO] Found 4 events
+[2025-08-30 15:01:37] [INFO] Response: GET /api/events - Status: 200
+[2025-08-30 15:01:37] [INFO] Response: GET /api/events - Status: 200
+[2025-08-30 15:01:43] [INFO] Incoming request: GET /api/student/17
+{
+  timestamp: '2025-08-30T09:31:43.376Z',
+  method: 'GET',
+  url: '/api/student/17',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/submit-marks.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"a5-E1uybZnL5vPIgFWcaOyczvuS70k"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 15:01:43] [INFO] Fetching student with Vidhyarthi Sankhya: 17
+[2025-08-30 15:01:43] [INFO] Found student: {"id":17,"vidhyarthi_sankhya":"17","name_english":"chaitanya","name_telugu":"చైతన్య","name_sanskrit":"चैतन्य","aadhar_number":"989012345678"}
+[2025-08-30 15:01:43] [INFO] Response: GET /api/student/17 - Status: 200
+[2025-08-30 15:01:43] [INFO] Response: GET /api/student/17 - Status: 200
+[2025-08-30 15:02:26] [INFO] Incoming request: POST /api/marks
+{
+  timestamp: '2025-08-30T09:32:26.916Z',
+  method: 'POST',
+  url: '/api/marks',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'content-length': '310',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'content-type': 'application/json',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    origin: 'http://localhost:3000',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/submit-marks.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: {
+    vidhyarthiSankhya: '17',
+    eventId: 2,
+    examType: 'khanda',
+    marks: [
+      {
+        khandaNo: 1,
+        questionNo: 7,
+        oldMark: 9,
+        newMark: null,
+        examTypeId: 3,
+        oldPass: true,
+        newPass: false,
+        vishesham: false
+      },
+      {
+        khandaNo: 1,
+        questionNo: 8,
+        oldMark: null,
+        newMark: 10,
+        examTypeId: 3,
+        oldPass: false,
+        newPass: true,
+        vishesham: true
+      }
+    ]
+  },
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 15:02:26] [INFO] Received marks submission request:
+{
+  vidhyarthiSankhya: '17',
+  eventId: 2,
+  examType: 'khanda',
+  marksCount: 2
+}
+[2025-08-30 15:02:26] [INFO] Filtered non-empty marks: 2 of 2
+[2025-08-30 15:02:26] [INFO] Database connection established
+[2025-08-30 15:02:26] [INFO] Transaction started
+[2025-08-30 15:02:26] [INFO] Found student: ID=17, Name=chaitanya
+[2025-08-30 15:02:26] [INFO] Using table: marks_khanda
+[2025-08-30 15:02:26] [INFO] Inserted new mark for Khanda 1, Question 7
+[2025-08-30 15:02:26] [INFO] Inserted new mark for Khanda 1, Question 8
+[2025-08-30 15:02:26] [INFO] Cumulative khanda totals - Old Pass: 1, New Pass: 1, Vishesham: 1
+[2025-08-30 15:02:26] [INFO] Created new khanda record (ID: 21) with cumulative totals
+[2025-08-30 15:02:26] [INFO] Transaction committed
+[2025-08-30 15:02:26] [INFO] Marks submission completed for student 17
+[2025-08-30 15:02:26] [INFO] Response: POST /api/marks - Status: 200
+[2025-08-30 15:02:26] [INFO] Response: POST /api/marks - Status: 200
+[2025-08-30 15:02:26] [INFO] Database connection released
+[2025-08-30 15:02:41] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-08-30T09:32:41.302Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"e-6pR5bvutE8gGOokc9OVdI7GQQ74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 15:02:41] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 15:02:41] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 15:02:42] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=
+{
+  timestamp: '2025-08-30T09:32:42.340Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"6fe6-jQwcNzdKLbgnK8oImmSDit7xybc"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-08-30 15:02:42] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 15:02:42] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 15:03:54] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-08-30T09:33:54.317Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"e-6pR5bvutE8gGOokc9OVdI7GQQ74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 15:03:54] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 15:03:54] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 15:03:56] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=
+{
+  timestamp: '2025-08-30T09:33:56.759Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"7d17-n45/dM4OB2XjRIyjeqPVaiID0Ms"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-08-30 15:03:56] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 15:03:56] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 15:04:07] [INFO] Incoming request: GET /api/logs/2025-08-30?level=WARN&search=
+{
+  timestamp: '2025-08-30T09:34:07.253Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=WARN&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"2-l9Fw4VUO7kr8CvBlt4zaMCqXZ0w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'WARN', search: '' },
+  params: {}
+}
+[2025-08-30 15:04:07] [INFO] Response: GET /api/logs/2025-08-30?level=WARN&search= - Status: 200
+[2025-08-30 15:04:07] [INFO] Response: GET /api/logs/2025-08-30?level=WARN&search= - Status: 200
+[2025-08-30 15:04:11] [INFO] Incoming request: GET /api/logs/2025-08-30?level=INFO&search=
+{
+  timestamp: '2025-08-30T09:34:11.587Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=INFO&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"4476-gu5aXnqHIU3qu6BRY4flezfWPPc"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'INFO', search: '' },
+  params: {}
+}
+[2025-08-30 15:04:11] [INFO] Response: GET /api/logs/2025-08-30?level=INFO&search= - Status: 200
+[2025-08-30 15:04:11] [INFO] Response: GET /api/logs/2025-08-30?level=INFO&search= - Status: 200
+[2025-08-30 15:04:13] [INFO] Incoming request: GET /api/logs/2025-08-30?level=DEBUG&search=
+{
+  timestamp: '2025-08-30T09:34:13.281Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=DEBUG&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"2-l9Fw4VUO7kr8CvBlt4zaMCqXZ0w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'DEBUG', search: '' },
+  params: {}
+}
+[2025-08-30 15:04:13] [INFO] Response: GET /api/logs/2025-08-30?level=DEBUG&search= - Status: 200
+[2025-08-30 15:04:13] [INFO] Response: GET /api/logs/2025-08-30?level=DEBUG&search= - Status: 200
+[2025-08-30 15:04:14] [INFO] Incoming request: GET /api/logs/2025-08-30?level=ERROR&search=
+{
+  timestamp: '2025-08-30T09:34:14.937Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=ERROR&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"61e-RS7+OOzrK/369PVI/6++MrcHXMs"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'ERROR', search: '' },
+  params: {}
+}
+[2025-08-30 15:04:14] [INFO] Response: GET /api/logs/2025-08-30?level=ERROR&search= - Status: 200
+[2025-08-30 15:04:14] [INFO] Response: GET /api/logs/2025-08-30?level=ERROR&search= - Status: 200
+[2025-08-30 15:04:24] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=
+{
+  timestamp: '2025-08-30T09:34:24.398Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"7fd2-MWekY6Q8hV+EKrC4c8KEqtFvRfY"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-08-30 15:04:24] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 15:04:24] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 15:58:56] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-08-30T10:28:56.883Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"e-6pR5bvutE8gGOokc9OVdI7GQQ74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 15:58:56] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 15:58:56] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 15:58:58] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=
+{
+  timestamp: '2025-08-30T10:28:58.380Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"8764-xCxKv3q1ab0QNaxzZU4qUGd8kaQ"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-08-30 15:58:58] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 15:58:58] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 15:59:15] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-08-30T10:29:15.092Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"e-6pR5bvutE8gGOokc9OVdI7GQQ74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 15:59:15] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 15:59:15] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 15:59:17] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=
+{
+  timestamp: '2025-08-30T10:29:17.106Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"8a1f-6bv/ncUhzPQ6s5R/gEB5TM7YRAI"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-08-30 15:59:17] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 15:59:17] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 15:59:50] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-08-30T10:29:50.632Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"e-6pR5bvutE8gGOokc9OVdI7GQQ74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 15:59:50] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 15:59:50] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 15:59:52] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=
+{
+  timestamp: '2025-08-30T10:29:52.004Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"8cda-WhK33JaNg27mR5oyfWXFl+XxVTE"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-08-30 15:59:52] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 15:59:52] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 16:07:55] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=api
+{
+  timestamp: '2025-08-30T10:37:55.287Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=api',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: 'api' },
+  params: {}
+}
+[2025-08-30 16:07:55] [INFO] Response: GET /api/logs/2025-08-30?level=all&search=api - Status: 200
+[2025-08-30 16:07:55] [INFO] Response: GET /api/logs/2025-08-30?level=all&search=api - Status: 200
+[2025-08-30 16:08:09] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=student
+{
+  timestamp: '2025-08-30T10:38:09.213Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=student',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: 'student' },
+  params: {}
+}
+[2025-08-30 16:08:09] [INFO] Response: GET /api/logs/2025-08-30?level=all&search=student - Status: 200
+[2025-08-30 16:08:09] [INFO] Response: GET /api/logs/2025-08-30?level=all&search=student - Status: 200
+[2025-08-30 16:18:38] [INFO] Fetching all events from database
+[2025-08-30 16:18:38] [INFO] Found 4 events
+[2025-08-30 16:18:38] [INFO] Response: GET /api/events - Status: 200
+[2025-08-30 16:18:38] [INFO] Response: GET /api/events - Status: 200
+[2025-08-30 16:27:58] [INFO] Fetching all events from database
+[2025-08-30 16:27:58] [INFO] Found 4 events
+[2025-08-30 16:27:58] [INFO] Response: GET /api/events - Status: 200
+[2025-08-30 16:27:58] [INFO] Response: GET /api/events - Status: 200
+[2025-08-30 16:28:05] [INFO] Incoming request: GET /api/student/13
+{
+  timestamp: '2025-08-30T10:58:05.234Z',
+  method: 'GET',
+  url: '/api/student/13',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/submit-marks.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"bd-0gqgDk3kC8eofC58+F7i/wT1FsI"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 16:28:05] [INFO] Fetching student with Vidhyarthi Sankhya: 13
+[2025-08-30 16:28:05] [INFO] Found student: {"id":13,"vidhyarthi_sankhya":"13","name_english":"vamsi krishna","name_telugu":"వంశీ కృష్ణ","name_sanskrit":"वंशी कृष्ण","aadhar_number":"945678901234"}
+[2025-08-30 16:28:05] [INFO] Response: GET /api/student/13 - Status: 200
+[2025-08-30 16:28:05] [INFO] Response: GET /api/student/13 - Status: 200
+[2025-08-30 16:29:33] [INFO] Fetching all events from database
+[2025-08-30 16:29:33] [INFO] Found 4 events
+[2025-08-30 16:29:33] [INFO] Response: GET /api/events - Status: 200
+[2025-08-30 16:29:33] [INFO] Response: GET /api/events - Status: 200
+[2025-08-30 16:29:37] [INFO] Incoming request: GET /api/student/13
+{
+  timestamp: '2025-08-30T10:59:37.934Z',
+  method: 'GET',
+  url: '/api/student/13',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/submit-marks.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"bd-0gqgDk3kC8eofC58+F7i/wT1FsI"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 16:29:37] [INFO] Fetching student with Vidhyarthi Sankhya: 13
+[2025-08-30 16:29:37] [INFO] Found student: {"id":13,"vidhyarthi_sankhya":"13","name_english":"vamsi krishna","name_telugu":"వంశీ కృష్ణ","name_sanskrit":"वंशी कृष्ण","aadhar_number":"945678901234"}
+[2025-08-30 16:29:37] [INFO] Response: GET /api/student/13 - Status: 200
+[2025-08-30 16:29:37] [INFO] Response: GET /api/student/13 - Status: 200
+[2025-08-30 16:32:18] [INFO] Fetching all events from database
+[2025-08-30 16:32:18] [INFO] Found 4 events
+[2025-08-30 16:32:18] [INFO] Response: GET /api/events - Status: 200
+[2025-08-30 16:32:18] [INFO] Response: GET /api/events - Status: 200
+[2025-08-30 16:33:00] [INFO] Incoming request: GET /api/student/3
+{
+  timestamp: '2025-08-30T11:03:00.683Z',
+  method: 'GET',
+  url: '/api/student/3',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/submit-marks.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"ce-Z1Hkt/5/dUmoxmcFsj67H+odwPM"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 16:33:00] [INFO] Fetching student with Vidhyarthi Sankhya: 3
+[2025-08-30 16:33:00] [INFO] Found student: {"id":3,"vidhyarthi_sankhya":"3","name_english":"anantha ram sharma","name_telugu":"అనంత రం శర్మ","name_sanskrit":"अनन्थ राम शर्म","aadhar_number":"345678901234"}
+[2025-08-30 16:33:00] [INFO] Response: GET /api/student/3 - Status: 200
+[2025-08-30 16:33:00] [INFO] Response: GET /api/student/3 - Status: 200
+[2025-08-30 16:34:43] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-08-30T11:04:43.605Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"e-6pR5bvutE8gGOokc9OVdI7GQQ74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 16:34:43] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 16:34:43] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 16:35:03] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=
+{
+  timestamp: '2025-08-30T11:05:03.303Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"8f95-FK0L94RrE6nQyhB2YhJPthM52Uc"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-08-30 16:35:03] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 16:35:03] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 16:59:39] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-08-30T11:29:39.886Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"e-6pR5bvutE8gGOokc9OVdI7GQQ74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 16:59:39] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 16:59:39] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 16:59:47] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-08-30T11:29:47.970Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"e-6pR5bvutE8gGOokc9OVdI7GQQ74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 16:59:47] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 16:59:47] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 17:02:50] [INFO] Server running on http://localhost:3000
+[2025-08-30 17:02:50] [INFO] API Endpoints:
+[2025-08-30 17:02:50] [INFO] - GET    http://localhost:3000/api/vedams
+[2025-08-30 17:02:50] [INFO] - GET    http://localhost:3000/api/answer_sheets/:vedam
+[2025-08-30 17:02:50] [INFO] - GET    http://localhost:3000/api/events
+[2025-08-30 17:02:50] [INFO] - GET    http://localhost:3000/api/student/:vidhyarthiSankhya
+[2025-08-30 17:02:50] [INFO] - GET    http://localhost:3000/api/marks/grouped/:vidhyarthiSankhya
+[2025-08-30 17:02:50] [INFO] - GET    http://localhost:3000/api/student/marks-summary/:vidhyarthiSankhya
+[2025-08-30 17:02:50] [INFO] - PUT    http://localhost:3000/api/marks/:markId
+[2025-08-30 17:02:50] [INFO] - POST   http://localhost:3000/api/marks
+[2025-08-30 17:02:50] [INFO] - POST   http://localhost:3000/api/students
+[2025-08-30 17:03:05] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-08-30T11:33:05.641Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"e-6pR5bvutE8gGOokc9OVdI7GQQ74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 17:03:05] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 17:03:05] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 17:03:07] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=
+{
+  timestamp: '2025-08-30T11:33:07.159Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"a3ca-o+Le1UDNXXl0ymgCCvATswG9BqI"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-08-30 17:03:07] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 17:03:07] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 17:03:11] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-08-30T11:33:11.473Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"e-6pR5bvutE8gGOokc9OVdI7GQQ74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 17:03:11] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 17:03:11] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 17:03:12] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=
+{
+  timestamp: '2025-08-30T11:33:12.741Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"adc7-rCj8ZWu6VmXywZrfBSDXSqHoD/s"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-08-30 17:03:12] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 17:03:12] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 17:07:38] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=-%20GET
+{
+  timestamp: '2025-08-30T11:37:38.640Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=-%20GET',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '- GET' },
+  params: {}
+}
+[2025-08-30 17:07:38] [INFO] Response: GET /api/logs/2025-08-30?level=all&search=-%20GET - Status: 200
+[2025-08-30 17:07:38] [INFO] Response: GET /api/logs/2025-08-30?level=all&search=-%20GET - Status: 200
+[2025-08-30 17:08:01] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=
+{
+  timestamp: '2025-08-30T11:38:01.275Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"b082-FQKw0rUhK0mPUuFL5XP2ileXB/8"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-08-30 17:08:01] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 17:08:01] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 17:08:08] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=error
+{
+  timestamp: '2025-08-30T11:38:08.931Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=error',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: 'error' },
+  params: {}
+}
+[2025-08-30 17:08:08] [INFO] Response: GET /api/logs/2025-08-30?level=all&search=error - Status: 200
+[2025-08-30 17:08:08] [INFO] Response: GET /api/logs/2025-08-30?level=all&search=error - Status: 200
+[2025-08-30 17:08:27] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=
+{
+  timestamp: '2025-08-30T11:38:27.716Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"b397-3PyBgbKMtm0zq7MG0lEKfBNG8Cg"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-08-30 17:08:27] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 17:08:27] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 17:14:32] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-08-30T11:44:32.406Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"e-6pR5bvutE8gGOokc9OVdI7GQQ74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-08-30 17:14:32] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 17:14:32] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-08-30 17:14:36] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=
+{
+  timestamp: '2025-08-30T11:44:36.567Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"b6a6-Es/Nk280ZZYTS4FI6bUHLw33Q5E"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-08-30 17:14:36] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-08-30 17:14:36] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200

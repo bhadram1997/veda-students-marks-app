@@ -1,0 +1,197 @@
+[2025-09-02 10:01:12] [INFO] Server running on http://localhost:3000
+[2025-09-02 10:01:12] [INFO] API Endpoints:
+[2025-09-02 10:01:12] [INFO] - GET    http://localhost:3000/api/vedams
+[2025-09-02 10:01:12] [INFO] - GET    http://localhost:3000/api/answer_sheets/:vedam
+[2025-09-02 10:01:12] [INFO] - GET    http://localhost:3000/api/events
+[2025-09-02 10:01:12] [INFO] - GET    http://localhost:3000/api/student/:vidhyarthiSankhya
+[2025-09-02 10:01:12] [INFO] - GET    http://localhost:3000/api/marks/grouped/:vidhyarthiSankhya
+[2025-09-02 10:01:12] [INFO] - GET    http://localhost:3000/api/student/marks-summary/:vidhyarthiSankhya
+[2025-09-02 10:01:12] [INFO] - PUT    http://localhost:3000/api/marks/:markId
+[2025-09-02 10:01:12] [INFO] - POST   http://localhost:3000/api/marks
+[2025-09-02 10:01:12] [INFO] - POST   http://localhost:3000/api/students
+[2025-09-02 10:28:03] [INFO] Server running on http://localhost:3000
+[2025-09-02 10:28:03] [INFO] - GET    http://localhost:3000/api/student/:vidhyarthiSankhya
+[2025-09-02 10:28:03] [INFO] - GET    http://localhost:3000/api/events
+[2025-09-02 10:28:03] [INFO] API Endpoints:
+[2025-09-02 10:28:03] [INFO] - GET    http://localhost:3000/api/vedams
+[2025-09-02 10:28:03] [INFO] - GET    http://localhost:3000/api/answer_sheets/:vedam
+[2025-09-02 10:28:03] [INFO] - GET    http://localhost:3000/api/marks/grouped/:vidhyarthiSankhya
+[2025-09-02 10:28:03] [INFO] - GET    http://localhost:3000/api/student/marks-summary/:vidhyarthiSankhya
+[2025-09-02 10:28:03] [INFO] - PUT    http://localhost:3000/api/marks/:markId
+[2025-09-02 10:28:03] [INFO] - POST   http://localhost:3000/api/marks
+[2025-09-02 10:28:03] [INFO] - POST   http://localhost:3000/api/students
+[2025-09-02 11:11:41] [INFO] Server running on http://localhost:3000
+[2025-09-02 11:11:41] [INFO] API Endpoints:
+[2025-09-02 11:11:41] [INFO] - GET    http://localhost:3000/api/vedams
+[2025-09-02 11:11:41] [INFO] - GET    http://localhost:3000/api/answer_sheets/:vedam
+[2025-09-02 11:11:41] [INFO] - GET    http://localhost:3000/api/events
+[2025-09-02 11:11:41] [INFO] - GET    http://localhost:3000/api/student/:vidhyarthiSankhya
+[2025-09-02 11:11:41] [INFO] - GET    http://localhost:3000/api/marks/grouped/:vidhyarthiSankhya
+[2025-09-02 11:11:41] [INFO] - GET    http://localhost:3000/api/student/marks-summary/:vidhyarthiSankhya
+[2025-09-02 11:11:41] [INFO] - PUT    http://localhost:3000/api/marks/:markId
+[2025-09-02 11:11:41] [INFO] - POST   http://localhost:3000/api/marks
+[2025-09-02 11:11:41] [INFO] - POST   http://localhost:3000/api/students
+[2025-09-02 11:12:15] [INFO] Fetching student with Vidhyarthi Sankhya: 3
+[2025-09-02 11:12:15] [INFO] Found student: {"id":3,"vidhyarthi_sankhya":"3","name_english":"anantha ram sharma","name_telugu":"అనంత రం శర్మ","name_sanskrit":"अनन्थ राम शर्म","aadhar_number":"345678901234"}
+[2025-09-02 11:12:15] [INFO] Fetching marks summary for student: 3
+[2025-09-02 11:12:15] [INFO] Database connection established
+[2025-09-02 11:12:15] [INFO] Found 2 mark summaries for student 3
+[2025-09-02 11:12:15] [INFO] Database connection released
+[2025-09-02 11:12:15] [INFO] Fetching grouped marks for student: 3
+[2025-09-02 11:12:15] [INFO] Database connection established
+[2025-09-02 11:12:15] [INFO] Found 14 marks for student 3
+[2025-09-02 11:12:15] [INFO] Found 1 exam types for student 3
+[2025-09-02 11:12:15] [INFO] Database connection released
+[2025-09-02 11:12:28] [INFO] Fetching all events from database
+[2025-09-02 11:12:28] [INFO] Found 4 events
+[2025-09-02 11:41:55] [INFO] Fetching all Vedams from database
+[2025-09-02 11:41:55] [INFO] Found 4 Vedams
+[2025-09-02 11:41:55] [INFO] Fetching all Sakhas from database
+[2025-09-02 11:41:55] [INFO] Fetching all Pathasalas from database
+[2025-09-02 11:41:55] [INFO] Found 11 Sakhas
+[2025-09-02 11:41:55] [INFO] Found 104 Pathasalas
+[2025-09-02 12:56:02] [INFO] Fetching all Vedams from database
+[2025-09-02 12:56:02] [INFO] Fetching all Sakhas from database
+[2025-09-02 12:56:02] [INFO] Fetching all Pathasalas from database
+[2025-09-02 12:56:02] [INFO] Found 11 Sakhas
+[2025-09-02 12:56:02] [INFO] Found 4 Vedams
+[2025-09-02 12:56:02] [INFO] Found 104 Pathasalas
+[2025-09-02 15:20:54] [INFO] Fetching all Vedams from database
+[2025-09-02 15:20:54] [INFO] Fetching all Sakhas from database
+[2025-09-02 15:20:54] [INFO] Fetching all Pathasalas from database
+[2025-09-02 15:20:54] [INFO] Found 4 Vedams
+[2025-09-02 15:20:54] [INFO] Found 11 Sakhas
+[2025-09-02 15:20:54] [INFO] Found 104 Pathasalas
+[2025-09-02 15:21:06] [INFO] Fetching all events from database
+[2025-09-02 15:21:06] [INFO] Found 4 events
+[2025-09-02 15:30:36] [INFO] Server running on http://localhost:3000
+[2025-09-02 15:30:36] [INFO] API Endpoints:
+[2025-09-02 15:30:36] [INFO] - GET    http://localhost:3000/api/vedams
+[2025-09-02 15:30:36] [INFO] - GET    http://localhost:3000/api/answer_sheets/:vedam
+[2025-09-02 15:30:36] [INFO] - GET    http://localhost:3000/api/events
+[2025-09-02 15:30:36] [INFO] - GET    http://localhost:3000/api/student/:vidhyarthiSankhya
+[2025-09-02 15:30:36] [INFO] - GET    http://localhost:3000/api/marks/grouped/:vidhyarthiSankhya
+[2025-09-02 15:30:36] [INFO] - GET    http://localhost:3000/api/student/marks-summary/:vidhyarthiSankhya
+[2025-09-02 15:30:36] [INFO] - PUT    http://localhost:3000/api/marks/:markId
+[2025-09-02 15:30:36] [INFO] - POST   http://localhost:3000/api/marks
+[2025-09-02 15:30:36] [INFO] - POST   http://localhost:3000/api/students
+[2025-09-02 15:30:43] [INFO] Fetching unassigned students
+[2025-09-02 15:30:43] [INFO] Fetching all events from database
+[2025-09-02 15:30:43] [INFO] Found 4 events
+[2025-09-02 15:30:43] [INFO] Found 2 unassigned students
+[2025-09-02 15:33:20] [INFO] Assigning students to event: 1
+{ student_ids: [ 165 ] }
+[2025-09-02 15:33:20] [INFO] Database connection established
+[2025-09-02 15:33:20] [INFO] Transaction started
+[2025-09-02 15:33:20] [INFO] Transaction committed
+[2025-09-02 15:33:20] [INFO] Assigned 1 students to event 1
+[2025-09-02 15:33:20] [INFO] Database connection released
+[2025-09-02 15:33:22] [INFO] Fetching unassigned students
+[2025-09-02 15:33:22] [INFO] Found 1 unassigned students
+[2025-09-02 16:33:51] [INFO] Server running on http://localhost:3000
+[2025-09-02 16:33:51] [INFO] API Endpoints:
+[2025-09-02 16:33:51] [INFO] - GET    http://localhost:3000/api/vedams
+[2025-09-02 16:33:51] [INFO] - GET    http://localhost:3000/api/answer_sheets/:vedam
+[2025-09-02 16:33:51] [INFO] - GET    http://localhost:3000/api/events
+[2025-09-02 16:33:51] [INFO] - GET    http://localhost:3000/api/student/:vidhyarthiSankhya
+[2025-09-02 16:33:51] [INFO] - GET    http://localhost:3000/api/marks/grouped/:vidhyarthiSankhya
+[2025-09-02 16:33:51] [INFO] - GET    http://localhost:3000/api/student/marks-summary/:vidhyarthiSankhya
+[2025-09-02 16:33:51] [INFO] - PUT    http://localhost:3000/api/marks/:markId
+[2025-09-02 16:33:51] [INFO] - POST   http://localhost:3000/api/marks
+[2025-09-02 16:33:51] [INFO] - POST   http://localhost:3000/api/students
+[2025-09-02 16:33:54] [INFO] Fetching all events from database
+[2025-09-02 16:33:54] [INFO] Fetching unassigned students
+[2025-09-02 16:33:54] [INFO] Found 4 events
+[2025-09-02 16:33:54] [INFO] Found 2 unassigned students
+[2025-09-02 16:40:40] [INFO] Assigning students to event: 1
+{ student_ids: [ 165 ] }
+[2025-09-02 16:40:40] [INFO] Database connection established
+[2025-09-02 16:40:40] [INFO] Transaction started
+[2025-09-02 16:40:40] [ERROR] Error in assigning students to event: Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`student_status`, CONSTRAINT `fk_exam_summary_student` FOREIGN KEY (`student_id`) REFERENCES `students` (`id`))
+{
+  stack: 'Error: Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`student_status`, CONSTRAINT `fk_exam_summary_student` FOREIGN KEY (`student_id`) REFERENCES `students` (`id`))\n' +
+    '    at PromisePoolConnection.query (C:\\softwares\\veda-form-project - v22\\node_modules\\mysql2\\lib\\promise\\connection.js:29:22)\n' +
+    '    at C:\\softwares\\veda-form-project - v22\\server.js:2643:43\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)',
+  message: 'Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`student_status`, CONSTRAINT `fk_exam_summary_student` FOREIGN KEY (`student_id`) REFERENCES `students` (`id`))',
+  code: 'ER_NO_REFERENCED_ROW_2',
+  errno: 1452,
+  sql: '\n' +
+    '            INSERT INTO student_status \n' +
+    '            (event_id, student_id, attandance_status, exam_status) \n' +
+    "            VALUES (1, '42', 'Present', 'Not Completed')\n" +
+    '        ',
+  sqlState: '23000',
+  sqlMessage: 'Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`student_status`, CONSTRAINT `fk_exam_summary_student` FOREIGN KEY (`student_id`) REFERENCES `students` (`id`))'
+}
+[2025-09-02 16:40:40] [INFO] Transaction rolled back due to error
+[2025-09-02 16:40:40] [INFO] Database connection released
+[2025-09-02 16:41:04] [INFO] Assigning students to event: 1
+{ student_ids: [ 163 ] }
+[2025-09-02 16:41:04] [INFO] Database connection established
+[2025-09-02 16:41:04] [INFO] Transaction started
+[2025-09-02 16:41:04] [ERROR] Error in assigning students to event: Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`student_status`, CONSTRAINT `fk_exam_summary_student` FOREIGN KEY (`student_id`) REFERENCES `students` (`id`))
+{
+  stack: 'Error: Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`student_status`, CONSTRAINT `fk_exam_summary_student` FOREIGN KEY (`student_id`) REFERENCES `students` (`id`))\n' +
+    '    at PromisePoolConnection.query (C:\\softwares\\veda-form-project - v22\\node_modules\\mysql2\\lib\\promise\\connection.js:29:22)\n' +
+    '    at C:\\softwares\\veda-form-project - v22\\server.js:2643:43\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)',
+  message: 'Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`student_status`, CONSTRAINT `fk_exam_summary_student` FOREIGN KEY (`student_id`) REFERENCES `students` (`id`))',
+  code: 'ER_NO_REFERENCED_ROW_2',
+  errno: 1452,
+  sql: '\n' +
+    '            INSERT INTO student_status \n' +
+    '            (event_id, student_id, attandance_status, exam_status) \n' +
+    "            VALUES (1, '41', 'Present', 'Not Completed')\n" +
+    '        ',
+  sqlState: '23000',
+  sqlMessage: 'Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`student_status`, CONSTRAINT `fk_exam_summary_student` FOREIGN KEY (`student_id`) REFERENCES `students` (`id`))'
+}
+[2025-09-02 16:41:04] [INFO] Transaction rolled back due to error
+[2025-09-02 16:41:04] [INFO] Database connection released
+[2025-09-02 17:58:43] [INFO] Assigning students to event: 1
+{ student_ids: [ 163 ] }
+[2025-09-02 17:58:43] [INFO] Database connection established
+[2025-09-02 17:58:43] [INFO] Transaction started
+[2025-09-02 17:58:43] [ERROR] Error in assigning students to event: Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`student_status`, CONSTRAINT `fk_exam_summary_student` FOREIGN KEY (`student_id`) REFERENCES `students` (`id`))
+{
+  stack: 'Error: Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`student_status`, CONSTRAINT `fk_exam_summary_student` FOREIGN KEY (`student_id`) REFERENCES `students` (`id`))\n' +
+    '    at PromisePoolConnection.query (C:\\softwares\\veda-form-project - v22\\node_modules\\mysql2\\lib\\promise\\connection.js:29:22)\n' +
+    '    at C:\\softwares\\veda-form-project - v22\\server.js:2643:43\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)',
+  message: 'Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`student_status`, CONSTRAINT `fk_exam_summary_student` FOREIGN KEY (`student_id`) REFERENCES `students` (`id`))',
+  code: 'ER_NO_REFERENCED_ROW_2',
+  errno: 1452,
+  sql: '\n' +
+    '            INSERT INTO student_status \n' +
+    '            (event_id, student_id, attandance_status, exam_status) \n' +
+    "            VALUES (1, '41', 'Present', 'Not Completed')\n" +
+    '        ',
+  sqlState: '23000',
+  sqlMessage: 'Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`student_status`, CONSTRAINT `fk_exam_summary_student` FOREIGN KEY (`student_id`) REFERENCES `students` (`id`))'
+}
+[2025-09-02 17:58:43] [INFO] Transaction rolled back due to error
+[2025-09-02 17:58:43] [INFO] Database connection released
+[2025-09-02 17:58:53] [INFO] Assigning students to event: 1
+{ student_ids: [ 165 ] }
+[2025-09-02 17:58:53] [INFO] Database connection established
+[2025-09-02 17:58:53] [INFO] Transaction started
+[2025-09-02 17:58:53] [ERROR] Error in assigning students to event: Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`student_status`, CONSTRAINT `fk_exam_summary_student` FOREIGN KEY (`student_id`) REFERENCES `students` (`id`))
+{
+  stack: 'Error: Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`student_status`, CONSTRAINT `fk_exam_summary_student` FOREIGN KEY (`student_id`) REFERENCES `students` (`id`))\n' +
+    '    at PromisePoolConnection.query (C:\\softwares\\veda-form-project - v22\\node_modules\\mysql2\\lib\\promise\\connection.js:29:22)\n' +
+    '    at C:\\softwares\\veda-form-project - v22\\server.js:2643:43\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)',
+  message: 'Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`student_status`, CONSTRAINT `fk_exam_summary_student` FOREIGN KEY (`student_id`) REFERENCES `students` (`id`))',
+  code: 'ER_NO_REFERENCED_ROW_2',
+  errno: 1452,
+  sql: '\n' +
+    '            INSERT INTO student_status \n' +
+    '            (event_id, student_id, attandance_status, exam_status) \n' +
+    "            VALUES (1, '42', 'Present', 'Not Completed')\n" +
+    '        ',
+  sqlState: '23000',
+  sqlMessage: 'Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`student_status`, CONSTRAINT `fk_exam_summary_student` FOREIGN KEY (`student_id`) REFERENCES `students` (`id`))'
+}
+[2025-09-02 17:58:53] [INFO] Transaction rolled back due to error
+[2025-09-02 17:58:53] [INFO] Database connection released

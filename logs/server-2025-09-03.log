@@ -1,0 +1,60 @@
+[2025-09-03 09:55:47] [INFO] Server running on http://localhost:3000
+[2025-09-03 09:55:47] [INFO] API Endpoints:
+[2025-09-03 09:55:47] [INFO] - GET    http://localhost:3000/api/vedams
+[2025-09-03 09:55:47] [INFO] - GET    http://localhost:3000/api/answer_sheets/:vedam
+[2025-09-03 09:55:47] [INFO] - GET    http://localhost:3000/api/events
+[2025-09-03 09:55:47] [INFO] - GET    http://localhost:3000/api/student/:vidhyarthiSankhya
+[2025-09-03 09:55:47] [INFO] - GET    http://localhost:3000/api/marks/grouped/:vidhyarthiSankhya
+[2025-09-03 09:55:47] [INFO] - GET    http://localhost:3000/api/student/marks-summary/:vidhyarthiSankhya
+[2025-09-03 09:55:47] [INFO] - PUT    http://localhost:3000/api/marks/:markId
+[2025-09-03 09:55:47] [INFO] - POST   http://localhost:3000/api/marks
+[2025-09-03 09:55:47] [INFO] - POST   http://localhost:3000/api/students
+[2025-09-03 09:56:49] [INFO] Fetching all events from database
+[2025-09-03 09:56:49] [INFO] Fetching unassigned students
+[2025-09-03 09:56:49] [INFO] Found 4 events
+[2025-09-03 09:56:49] [INFO] Found 2 unassigned students
+[2025-09-03 10:08:57] [INFO] Assigning students to event: 1
+{ student_ids: [ 165 ] }
+[2025-09-03 10:08:57] [INFO] Database connection established
+[2025-09-03 10:08:57] [INFO] Transaction started
+[2025-09-03 10:08:57] [ERROR] Error in assigning students to event: Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`student_status`, CONSTRAINT `fk_exam_summary_student` FOREIGN KEY (`student_id`) REFERENCES `students` (`id`))
+{
+  stack: 'Error: Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`student_status`, CONSTRAINT `fk_exam_summary_student` FOREIGN KEY (`student_id`) REFERENCES `students` (`id`))\n' +
+    '    at PromisePoolConnection.query (C:\\softwares\\veda-form-project - v22\\node_modules\\mysql2\\lib\\promise\\connection.js:29:22)\n' +
+    '    at C:\\softwares\\veda-form-project - v22\\server.js:2643:43\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)',
+  message: 'Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`student_status`, CONSTRAINT `fk_exam_summary_student` FOREIGN KEY (`student_id`) REFERENCES `students` (`id`))',
+  code: 'ER_NO_REFERENCED_ROW_2',
+  errno: 1452,
+  sql: '\n' +
+    '            INSERT INTO student_status \n' +
+    '            (event_id, student_id, attandance_status, exam_status) \n' +
+    "            VALUES (1, '42', 'Present', 'Not Completed')\n" +
+    '        ',
+  sqlState: '23000',
+  sqlMessage: 'Cannot add or update a child row: a foreign key constraint fails (`vedasabhalu`.`student_status`, CONSTRAINT `fk_exam_summary_student` FOREIGN KEY (`student_id`) REFERENCES `students` (`id`))'
+}
+[2025-09-03 10:08:57] [INFO] Transaction rolled back due to error
+[2025-09-03 10:08:57] [INFO] Database connection released
+[2025-09-03 12:48:16] [INFO] Server running on http://localhost:3000
+[2025-09-03 12:48:21] [INFO] Fetching all events from database
+[2025-09-03 12:48:21] [INFO] Fetching unassigned students
+[2025-09-03 12:48:22] [INFO] Found 4 events
+[2025-09-03 12:48:22] [INFO] Found 2 unassigned students
+[2025-09-03 12:48:27] [INFO] Assigning students to event: 1
+{ student_ids: [ 165 ] }
+[2025-09-03 12:48:27] [INFO] Database connection established
+[2025-09-03 12:48:27] [INFO] Transaction started
+[2025-09-03 12:48:27] [INFO] Transaction committed
+[2025-09-03 12:48:27] [INFO] Assigned 1 students to event 1
+[2025-09-03 12:48:27] [INFO] Database connection released
+[2025-09-03 12:48:28] [INFO] Fetching unassigned students
+[2025-09-03 12:48:28] [INFO] Found 1 unassigned students
+[2025-09-03 12:48:39] [INFO] Fetching all events from database
+[2025-09-03 12:48:39] [INFO] Fetching unassigned students
+[2025-09-03 12:48:39] [INFO] Found 4 events
+[2025-09-03 12:48:39] [INFO] Found 1 unassigned students
+[2025-09-03 12:48:40] [INFO] Fetching all events from database
+[2025-09-03 12:48:40] [INFO] Fetching unassigned students
+[2025-09-03 12:48:40] [INFO] Found 4 events
+[2025-09-03 12:48:40] [INFO] Found 1 unassigned students

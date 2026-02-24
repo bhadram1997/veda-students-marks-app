@@ -1,0 +1,3435 @@
+[2025-09-01 10:01:42] [INFO] Server running on http://localhost:3000
+[2025-09-01 10:01:42] [INFO] API Endpoints:
+[2025-09-01 10:01:42] [INFO] - GET    http://localhost:3000/api/vedams
+[2025-09-01 10:01:42] [INFO] - GET    http://localhost:3000/api/answer_sheets/:vedam
+[2025-09-01 10:01:42] [INFO] - GET    http://localhost:3000/api/events
+[2025-09-01 10:01:42] [INFO] - GET    http://localhost:3000/api/student/:vidhyarthiSankhya
+[2025-09-01 10:01:42] [INFO] - GET    http://localhost:3000/api/marks/grouped/:vidhyarthiSankhya
+[2025-09-01 10:01:42] [INFO] - GET    http://localhost:3000/api/student/marks-summary/:vidhyarthiSankhya
+[2025-09-01 10:01:42] [INFO] - PUT    http://localhost:3000/api/marks/:markId
+[2025-09-01 10:01:42] [INFO] - POST   http://localhost:3000/api/marks
+[2025-09-01 10:01:42] [INFO] - POST   http://localhost:3000/api/students
+[2025-09-01 10:03:15] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-09-01T04:33:15.915Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"e-6pR5bvutE8gGOokc9OVdI7GQQ74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 10:03:15] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-09-01 10:03:15] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-09-01 10:03:17] [INFO] Incoming request: GET /api/logs/2025-09-01?level=all&search=
+{
+  timestamp: '2025-09-01T04:33:17.972Z',
+  method: 'GET',
+  url: '/api/logs/2025-09-01?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-09-01 10:03:17] [INFO] Response: GET /api/logs/2025-09-01?level=all&search= - Status: 200
+[2025-09-01 10:03:17] [INFO] Response: GET /api/logs/2025-09-01?level=all&search= - Status: 200
+[2025-09-01 10:03:21] [INFO] Incoming request: GET /api/logs/2025-09-01?level=ERROR&search=
+{
+  timestamp: '2025-09-01T04:33:21.647Z',
+  method: 'GET',
+  url: '/api/logs/2025-09-01?level=ERROR&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'ERROR', search: '' },
+  params: {}
+}
+[2025-09-01 10:03:21] [INFO] Response: GET /api/logs/2025-09-01?level=ERROR&search= - Status: 200
+[2025-09-01 10:03:21] [INFO] Response: GET /api/logs/2025-09-01?level=ERROR&search= - Status: 200
+[2025-09-01 10:03:23] [INFO] Incoming request: GET /api/logs/2025-09-01?level=WARN&search=
+{
+  timestamp: '2025-09-01T04:33:23.318Z',
+  method: 'GET',
+  url: '/api/logs/2025-09-01?level=WARN&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'WARN', search: '' },
+  params: {}
+}
+[2025-09-01 10:03:23] [INFO] Response: GET /api/logs/2025-09-01?level=WARN&search= - Status: 200
+[2025-09-01 10:03:23] [INFO] Response: GET /api/logs/2025-09-01?level=WARN&search= - Status: 200
+[2025-09-01 10:03:24] [INFO] Incoming request: GET /api/logs/2025-09-01?level=INFO&search=
+{
+  timestamp: '2025-09-01T04:33:24.646Z',
+  method: 'GET',
+  url: '/api/logs/2025-09-01?level=INFO&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'INFO', search: '' },
+  params: {}
+}
+[2025-09-01 10:03:24] [INFO] Response: GET /api/logs/2025-09-01?level=INFO&search= - Status: 200
+[2025-09-01 10:03:24] [INFO] Response: GET /api/logs/2025-09-01?level=INFO&search= - Status: 200
+[2025-09-01 10:03:32] [INFO] Incoming request: GET /api/logs/2025-08-30?level=INFO&search=
+{
+  timestamp: '2025-09-01T04:33:32.917Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=INFO&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"7a14-HO+KE0H6PeC0PZ0EQCiphxi7z78"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'INFO', search: '' },
+  params: {}
+}
+[2025-09-01 10:03:32] [INFO] Response: GET /api/logs/2025-08-30?level=INFO&search= - Status: 200
+[2025-09-01 10:03:32] [INFO] Response: GET /api/logs/2025-08-30?level=INFO&search= - Status: 200
+[2025-09-01 10:03:43] [INFO] Incoming request: GET /api/logs/2025-08-30?level=all&search=
+{
+  timestamp: '2025-09-01T04:33:43.695Z',
+  method: 'GET',
+  url: '/api/logs/2025-08-30?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"b961-94WQkb0w3HHjmESkWzueP9alm7A"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-09-01 10:03:43] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-09-01 10:03:43] [INFO] Response: GET /api/logs/2025-08-30?level=all&search= - Status: 200
+[2025-09-01 10:07:34] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-09-01T04:37:34.505Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1b-FtLjJbxHVBhmDbJiBOYfIXQAp/U"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 10:07:34] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-09-01 10:07:34] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-09-01 10:13:19] [INFO] Fetching all events from database
+[2025-09-01 10:13:20] [INFO] Found 4 events
+[2025-09-01 10:13:20] [INFO] Response: GET /api/events - Status: 200
+[2025-09-01 10:13:20] [INFO] Response: GET /api/events - Status: 200
+[2025-09-01 10:13:24] [INFO] Incoming request: GET /api/student/13
+{
+  timestamp: '2025-09-01T04:43:24.832Z',
+  method: 'GET',
+  url: '/api/student/13',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/submit-marks.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"bd-0gqgDk3kC8eofC58+F7i/wT1FsI"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 10:13:24] [INFO] Fetching student with Vidhyarthi Sankhya: 13
+[2025-09-01 10:13:24] [INFO] Found student: {"id":13,"vidhyarthi_sankhya":"13","name_english":"vamsi krishna","name_telugu":"వంశీ కృష్ణ","name_sanskrit":"वंशी कृष्ण","aadhar_number":"945678901234"}
+[2025-09-01 10:13:24] [INFO] Response: GET /api/student/13 - Status: 200
+[2025-09-01 10:13:24] [INFO] Response: GET /api/student/13 - Status: 200
+[2025-09-01 12:06:33] [INFO] Server running on http://localhost:3000
+[2025-09-01 12:06:33] [INFO] API Endpoints:
+[2025-09-01 12:06:33] [INFO] - GET    http://localhost:3000/api/vedams
+[2025-09-01 12:06:33] [INFO] - GET    http://localhost:3000/api/answer_sheets/:vedam
+[2025-09-01 12:06:33] [INFO] - GET    http://localhost:3000/api/events
+[2025-09-01 12:06:33] [INFO] - GET    http://localhost:3000/api/student/:vidhyarthiSankhya
+[2025-09-01 12:06:33] [INFO] - GET    http://localhost:3000/api/marks/grouped/:vidhyarthiSankhya
+[2025-09-01 12:06:33] [INFO] - GET    http://localhost:3000/api/student/marks-summary/:vidhyarthiSankhya
+[2025-09-01 12:06:33] [INFO] - PUT    http://localhost:3000/api/marks/:markId
+[2025-09-01 12:06:33] [INFO] - POST   http://localhost:3000/api/marks
+[2025-09-01 12:06:33] [INFO] - POST   http://localhost:3000/api/students
+[2025-09-01 12:06:38] [INFO] Fetching all events from database
+[2025-09-01 12:06:38] [INFO] Found 4 events
+[2025-09-01 12:06:38] [INFO] Response: GET /api/events - Status: 200
+[2025-09-01 12:06:38] [INFO] Response: GET /api/events - Status: 200
+[2025-09-01 12:06:40] [INFO] Incoming request: GET /api/vedams
+{
+  timestamp: '2025-09-01T06:36:40.318Z',
+  method: 'GET',
+  url: '/api/vedams',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:06:40] [INFO] Fetching all Vedams from database
+[2025-09-01 12:06:40] [INFO] Incoming request: GET /api/sakhas
+{
+  timestamp: '2025-09-01T06:36:40.321Z',
+  method: 'GET',
+  url: '/api/sakhas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:06:40] [INFO] Fetching all Sakhas from database
+[2025-09-01 12:06:40] [INFO] Incoming request: GET /api/pathasalas
+{
+  timestamp: '2025-09-01T06:36:40.324Z',
+  method: 'GET',
+  url: '/api/pathasalas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:06:40] [INFO] Fetching all Pathasalas from database
+[2025-09-01 12:06:40] [INFO] Found 4 Vedams
+[2025-09-01 12:06:40] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:06:40] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:06:40] [INFO] Found 104 Pathasalas
+[2025-09-01 12:06:40] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:06:40] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:06:40] [INFO] Found 11 Sakhas
+[2025-09-01 12:06:40] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:06:40] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:07:12] [INFO] Incoming request: GET /api/vedams
+{
+  timestamp: '2025-09-01T06:37:12.271Z',
+  method: 'GET',
+  url: '/api/vedams',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"9b-yNtAoDdf4mxq2ZerP3t3G7+rCuU"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:07:12] [INFO] Fetching all Vedams from database
+[2025-09-01 12:07:12] [INFO] Incoming request: GET /api/sakhas
+{
+  timestamp: '2025-09-01T06:37:12.276Z',
+  method: 'GET',
+  url: '/api/sakhas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"171-R2TD53KrkNPPqA0I6SchBye0P8w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:07:12] [INFO] Fetching all Sakhas from database
+[2025-09-01 12:07:12] [INFO] Found 4 Vedams
+[2025-09-01 12:07:12] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:07:12] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:07:12] [INFO] Incoming request: GET /api/pathasalas
+{
+  timestamp: '2025-09-01T06:37:12.281Z',
+  method: 'GET',
+  url: '/api/pathasalas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1a13-CnXFPSqFp2N2HGzv4aPyoruL0Eo"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:07:12] [INFO] Fetching all Pathasalas from database
+[2025-09-01 12:07:12] [INFO] Found 11 Sakhas
+[2025-09-01 12:07:12] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:07:12] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:07:12] [INFO] Found 104 Pathasalas
+[2025-09-01 12:07:12] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:07:12] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:27:24] [INFO] Incoming request: GET /api/vedams
+{
+  timestamp: '2025-09-01T06:57:24.721Z',
+  method: 'GET',
+  url: '/api/vedams',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"9b-yNtAoDdf4mxq2ZerP3t3G7+rCuU"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:27:24] [INFO] Fetching all Vedams from database
+[2025-09-01 12:27:24] [INFO] Incoming request: GET /api/sakhas
+{
+  timestamp: '2025-09-01T06:57:24.724Z',
+  method: 'GET',
+  url: '/api/sakhas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"171-R2TD53KrkNPPqA0I6SchBye0P8w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:27:24] [INFO] Fetching all Sakhas from database
+[2025-09-01 12:27:24] [INFO] Incoming request: GET /api/pathasalas
+{
+  timestamp: '2025-09-01T06:57:24.727Z',
+  method: 'GET',
+  url: '/api/pathasalas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1a13-CnXFPSqFp2N2HGzv4aPyoruL0Eo"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:27:24] [INFO] Fetching all Pathasalas from database
+[2025-09-01 12:27:24] [INFO] Found 4 Vedams
+[2025-09-01 12:27:24] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:27:24] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:27:24] [INFO] Found 11 Sakhas
+[2025-09-01 12:27:24] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:27:24] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:27:24] [INFO] Found 104 Pathasalas
+[2025-09-01 12:27:24] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:27:24] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:30:23] [INFO] Incoming request: GET /register-student.css
+{
+  timestamp: '2025-09-01T07:00:23.866Z',
+  method: 'GET',
+  url: '/register-student.css',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: 'text/css,*/*;q=0.1',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'no-cors',
+    'sec-fetch-dest': 'style',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:30:23] [INFO] Incoming request: GET /api/vedams
+{
+  timestamp: '2025-09-01T07:00:23.908Z',
+  method: 'GET',
+  url: '/api/vedams',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"9b-yNtAoDdf4mxq2ZerP3t3G7+rCuU"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:30:23] [INFO] Fetching all Vedams from database
+[2025-09-01 12:30:23] [INFO] Incoming request: GET /api/sakhas
+{
+  timestamp: '2025-09-01T07:00:23.913Z',
+  method: 'GET',
+  url: '/api/sakhas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"171-R2TD53KrkNPPqA0I6SchBye0P8w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:30:23] [INFO] Fetching all Sakhas from database
+[2025-09-01 12:30:23] [INFO] Found 4 Vedams
+[2025-09-01 12:30:23] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:30:23] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:30:23] [INFO] Incoming request: GET /api/pathasalas
+{
+  timestamp: '2025-09-01T07:00:23.921Z',
+  method: 'GET',
+  url: '/api/pathasalas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1a13-CnXFPSqFp2N2HGzv4aPyoruL0Eo"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:30:23] [INFO] Fetching all Pathasalas from database
+[2025-09-01 12:30:23] [INFO] Found 11 Sakhas
+[2025-09-01 12:30:23] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:30:23] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:30:23] [INFO] Found 104 Pathasalas
+[2025-09-01 12:30:23] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:30:23] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:33:45] [INFO] Incoming request: GET /register-student.css
+{
+  timestamp: '2025-09-01T07:03:45.905Z',
+  method: 'GET',
+  url: '/register-student.css',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: 'text/css,*/*;q=0.1',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'no-cors',
+    'sec-fetch-dest': 'style',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:33:45] [INFO] Incoming request: GET /api/vedams
+{
+  timestamp: '2025-09-01T07:03:45.951Z',
+  method: 'GET',
+  url: '/api/vedams',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"9b-yNtAoDdf4mxq2ZerP3t3G7+rCuU"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:33:45] [INFO] Fetching all Vedams from database
+[2025-09-01 12:33:45] [INFO] Incoming request: GET /api/sakhas
+{
+  timestamp: '2025-09-01T07:03:45.953Z',
+  method: 'GET',
+  url: '/api/sakhas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"171-R2TD53KrkNPPqA0I6SchBye0P8w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:33:45] [INFO] Fetching all Sakhas from database
+[2025-09-01 12:33:45] [INFO] Incoming request: GET /api/pathasalas
+{
+  timestamp: '2025-09-01T07:03:45.954Z',
+  method: 'GET',
+  url: '/api/pathasalas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1a13-CnXFPSqFp2N2HGzv4aPyoruL0Eo"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:33:45] [INFO] Fetching all Pathasalas from database
+[2025-09-01 12:33:45] [INFO] Found 4 Vedams
+[2025-09-01 12:33:45] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:33:45] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:33:45] [INFO] Found 11 Sakhas
+[2025-09-01 12:33:45] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:33:45] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:33:45] [INFO] Found 104 Pathasalas
+[2025-09-01 12:33:45] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:33:45] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:33:46] [INFO] Incoming request: GET /register-student.css
+{
+  timestamp: '2025-09-01T07:03:46.855Z',
+  method: 'GET',
+  url: '/register-student.css',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: 'text/css,*/*;q=0.1',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'no-cors',
+    'sec-fetch-dest': 'style',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:33:46] [INFO] Incoming request: GET /api/vedams
+{
+  timestamp: '2025-09-01T07:03:46.882Z',
+  method: 'GET',
+  url: '/api/vedams',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"9b-yNtAoDdf4mxq2ZerP3t3G7+rCuU"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:33:46] [INFO] Fetching all Vedams from database
+[2025-09-01 12:33:46] [INFO] Incoming request: GET /api/sakhas
+{
+  timestamp: '2025-09-01T07:03:46.885Z',
+  method: 'GET',
+  url: '/api/sakhas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"171-R2TD53KrkNPPqA0I6SchBye0P8w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:33:46] [INFO] Fetching all Sakhas from database
+[2025-09-01 12:33:46] [INFO] Found 4 Vedams
+[2025-09-01 12:33:46] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:33:46] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:33:46] [INFO] Found 11 Sakhas
+[2025-09-01 12:33:46] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:33:46] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:33:46] [INFO] Incoming request: GET /api/pathasalas
+{
+  timestamp: '2025-09-01T07:03:46.889Z',
+  method: 'GET',
+  url: '/api/pathasalas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1a13-CnXFPSqFp2N2HGzv4aPyoruL0Eo"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:33:46] [INFO] Fetching all Pathasalas from database
+[2025-09-01 12:33:46] [INFO] Found 104 Pathasalas
+[2025-09-01 12:33:46] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:33:46] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:33:47] [INFO] Incoming request: GET /register-student.css
+{
+  timestamp: '2025-09-01T07:03:47.960Z',
+  method: 'GET',
+  url: '/register-student.css',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: 'text/css,*/*;q=0.1',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'no-cors',
+    'sec-fetch-dest': 'style',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:33:47] [INFO] Incoming request: GET /api/vedams
+{
+  timestamp: '2025-09-01T07:03:47.990Z',
+  method: 'GET',
+  url: '/api/vedams',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"9b-yNtAoDdf4mxq2ZerP3t3G7+rCuU"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:33:47] [INFO] Fetching all Vedams from database
+[2025-09-01 12:33:47] [INFO] Incoming request: GET /api/sakhas
+{
+  timestamp: '2025-09-01T07:03:47.991Z',
+  method: 'GET',
+  url: '/api/sakhas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"171-R2TD53KrkNPPqA0I6SchBye0P8w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:33:47] [INFO] Fetching all Sakhas from database
+[2025-09-01 12:33:47] [INFO] Incoming request: GET /api/pathasalas
+{
+  timestamp: '2025-09-01T07:03:47.993Z',
+  method: 'GET',
+  url: '/api/pathasalas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1a13-CnXFPSqFp2N2HGzv4aPyoruL0Eo"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:33:47] [INFO] Fetching all Pathasalas from database
+[2025-09-01 12:33:47] [INFO] Found 4 Vedams
+[2025-09-01 12:33:47] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:33:47] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:33:47] [INFO] Found 11 Sakhas
+[2025-09-01 12:33:47] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:33:47] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:33:48] [INFO] Found 104 Pathasalas
+[2025-09-01 12:33:48] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:33:48] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:44:19] [INFO] Incoming request: GET /api/vedams
+{
+  timestamp: '2025-09-01T07:14:19.257Z',
+  method: 'GET',
+  url: '/api/vedams',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"9b-yNtAoDdf4mxq2ZerP3t3G7+rCuU"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:44:19] [INFO] Fetching all Vedams from database
+[2025-09-01 12:44:19] [INFO] Incoming request: GET /api/sakhas
+{
+  timestamp: '2025-09-01T07:14:19.262Z',
+  method: 'GET',
+  url: '/api/sakhas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"171-R2TD53KrkNPPqA0I6SchBye0P8w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:44:19] [INFO] Fetching all Sakhas from database
+[2025-09-01 12:44:19] [INFO] Found 4 Vedams
+[2025-09-01 12:44:19] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:44:19] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:44:19] [INFO] Incoming request: GET /api/pathasalas
+{
+  timestamp: '2025-09-01T07:14:19.265Z',
+  method: 'GET',
+  url: '/api/pathasalas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1a13-CnXFPSqFp2N2HGzv4aPyoruL0Eo"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:44:19] [INFO] Fetching all Pathasalas from database
+[2025-09-01 12:44:19] [INFO] Found 11 Sakhas
+[2025-09-01 12:44:19] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:44:19] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:44:19] [INFO] Found 104 Pathasalas
+[2025-09-01 12:44:19] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:44:19] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:45:14] [INFO] Incoming request: GET /api/vedams
+{
+  timestamp: '2025-09-01T07:15:14.827Z',
+  method: 'GET',
+  url: '/api/vedams',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"9b-yNtAoDdf4mxq2ZerP3t3G7+rCuU"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:45:14] [INFO] Fetching all Vedams from database
+[2025-09-01 12:45:14] [INFO] Incoming request: GET /api/sakhas
+{
+  timestamp: '2025-09-01T07:15:14.828Z',
+  method: 'GET',
+  url: '/api/sakhas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"171-R2TD53KrkNPPqA0I6SchBye0P8w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:45:14] [INFO] Fetching all Sakhas from database
+[2025-09-01 12:45:14] [INFO] Incoming request: GET /api/pathasalas
+{
+  timestamp: '2025-09-01T07:15:14.830Z',
+  method: 'GET',
+  url: '/api/pathasalas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1a13-CnXFPSqFp2N2HGzv4aPyoruL0Eo"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:45:14] [INFO] Fetching all Pathasalas from database
+[2025-09-01 12:45:14] [INFO] Found 4 Vedams
+[2025-09-01 12:45:14] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:45:14] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:45:14] [INFO] Found 11 Sakhas
+[2025-09-01 12:45:14] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:45:14] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:45:14] [INFO] Found 104 Pathasalas
+[2025-09-01 12:45:14] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:45:14] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:45:35] [INFO] Incoming request: GET /api/vedams
+{
+  timestamp: '2025-09-01T07:15:35.849Z',
+  method: 'GET',
+  url: '/api/vedams',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"9b-yNtAoDdf4mxq2ZerP3t3G7+rCuU"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:45:35] [INFO] Fetching all Vedams from database
+[2025-09-01 12:45:35] [INFO] Incoming request: GET /api/sakhas
+{
+  timestamp: '2025-09-01T07:15:35.851Z',
+  method: 'GET',
+  url: '/api/sakhas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"171-R2TD53KrkNPPqA0I6SchBye0P8w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:45:35] [INFO] Fetching all Sakhas from database
+[2025-09-01 12:45:35] [INFO] Found 4 Vedams
+[2025-09-01 12:45:35] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:45:35] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:45:35] [INFO] Incoming request: GET /api/pathasalas
+{
+  timestamp: '2025-09-01T07:15:35.855Z',
+  method: 'GET',
+  url: '/api/pathasalas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1a13-CnXFPSqFp2N2HGzv4aPyoruL0Eo"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:45:35] [INFO] Fetching all Pathasalas from database
+[2025-09-01 12:45:35] [INFO] Found 11 Sakhas
+[2025-09-01 12:45:35] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:45:35] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:45:35] [INFO] Found 104 Pathasalas
+[2025-09-01 12:45:35] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:45:35] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:45:52] [INFO] Incoming request: GET /api/vedams
+{
+  timestamp: '2025-09-01T07:15:52.330Z',
+  method: 'GET',
+  url: '/api/vedams',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"9b-yNtAoDdf4mxq2ZerP3t3G7+rCuU"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:45:52] [INFO] Fetching all Vedams from database
+[2025-09-01 12:45:52] [INFO] Incoming request: GET /api/sakhas
+{
+  timestamp: '2025-09-01T07:15:52.332Z',
+  method: 'GET',
+  url: '/api/sakhas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"171-R2TD53KrkNPPqA0I6SchBye0P8w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:45:52] [INFO] Fetching all Sakhas from database
+[2025-09-01 12:45:52] [INFO] Incoming request: GET /api/pathasalas
+{
+  timestamp: '2025-09-01T07:15:52.334Z',
+  method: 'GET',
+  url: '/api/pathasalas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1a13-CnXFPSqFp2N2HGzv4aPyoruL0Eo"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:45:52] [INFO] Fetching all Pathasalas from database
+[2025-09-01 12:45:52] [INFO] Found 4 Vedams
+[2025-09-01 12:45:52] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:45:52] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:45:52] [INFO] Found 11 Sakhas
+[2025-09-01 12:45:52] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:45:52] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:45:52] [INFO] Found 104 Pathasalas
+[2025-09-01 12:45:52] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:45:52] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:47:22] [INFO] Incoming request: GET /api/vedams
+{
+  timestamp: '2025-09-01T07:17:22.004Z',
+  method: 'GET',
+  url: '/api/vedams',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"9b-yNtAoDdf4mxq2ZerP3t3G7+rCuU"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:47:22] [INFO] Fetching all Vedams from database
+[2025-09-01 12:47:22] [INFO] Incoming request: GET /api/sakhas
+{
+  timestamp: '2025-09-01T07:17:22.007Z',
+  method: 'GET',
+  url: '/api/sakhas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"171-R2TD53KrkNPPqA0I6SchBye0P8w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:47:22] [INFO] Fetching all Sakhas from database
+[2025-09-01 12:47:22] [INFO] Found 4 Vedams
+[2025-09-01 12:47:22] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:47:22] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:47:22] [INFO] Incoming request: GET /api/pathasalas
+{
+  timestamp: '2025-09-01T07:17:22.011Z',
+  method: 'GET',
+  url: '/api/pathasalas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1a13-CnXFPSqFp2N2HGzv4aPyoruL0Eo"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:47:22] [INFO] Fetching all Pathasalas from database
+[2025-09-01 12:47:22] [INFO] Found 11 Sakhas
+[2025-09-01 12:47:22] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:47:22] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:47:22] [INFO] Found 104 Pathasalas
+[2025-09-01 12:47:22] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:47:22] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:50:21] [INFO] Incoming request: GET /api/vedams
+{
+  timestamp: '2025-09-01T07:20:21.094Z',
+  method: 'GET',
+  url: '/api/vedams',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"9b-yNtAoDdf4mxq2ZerP3t3G7+rCuU"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:50:21] [INFO] Fetching all Vedams from database
+[2025-09-01 12:50:21] [INFO] Found 4 Vedams
+[2025-09-01 12:50:21] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:50:21] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:50:21] [INFO] Incoming request: GET /api/sakhas
+{
+  timestamp: '2025-09-01T07:20:21.098Z',
+  method: 'GET',
+  url: '/api/sakhas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"171-R2TD53KrkNPPqA0I6SchBye0P8w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:50:21] [INFO] Fetching all Sakhas from database
+[2025-09-01 12:50:21] [INFO] Incoming request: GET /api/pathasalas
+{
+  timestamp: '2025-09-01T07:20:21.100Z',
+  method: 'GET',
+  url: '/api/pathasalas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1a13-CnXFPSqFp2N2HGzv4aPyoruL0Eo"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:50:21] [INFO] Fetching all Pathasalas from database
+[2025-09-01 12:50:21] [INFO] Found 11 Sakhas
+[2025-09-01 12:50:21] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:50:21] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:50:21] [INFO] Found 104 Pathasalas
+[2025-09-01 12:50:21] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:50:21] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:51:05] [INFO] Incoming request: GET /api/vedams
+{
+  timestamp: '2025-09-01T07:21:05.127Z',
+  method: 'GET',
+  url: '/api/vedams',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"9b-yNtAoDdf4mxq2ZerP3t3G7+rCuU"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:51:05] [INFO] Fetching all Vedams from database
+[2025-09-01 12:51:05] [INFO] Incoming request: GET /api/sakhas
+{
+  timestamp: '2025-09-01T07:21:05.129Z',
+  method: 'GET',
+  url: '/api/sakhas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"171-R2TD53KrkNPPqA0I6SchBye0P8w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:51:05] [INFO] Fetching all Sakhas from database
+[2025-09-01 12:51:05] [INFO] Incoming request: GET /api/pathasalas
+{
+  timestamp: '2025-09-01T07:21:05.130Z',
+  method: 'GET',
+  url: '/api/pathasalas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1a13-CnXFPSqFp2N2HGzv4aPyoruL0Eo"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:51:05] [INFO] Fetching all Pathasalas from database
+[2025-09-01 12:51:05] [INFO] Found 4 Vedams
+[2025-09-01 12:51:05] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:51:05] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:51:05] [INFO] Found 11 Sakhas
+[2025-09-01 12:51:05] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:51:05] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:51:05] [INFO] Found 104 Pathasalas
+[2025-09-01 12:51:05] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:51:05] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:51:14] [INFO] Incoming request: GET /api/vedams
+{
+  timestamp: '2025-09-01T07:21:14.646Z',
+  method: 'GET',
+  url: '/api/vedams',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"9b-yNtAoDdf4mxq2ZerP3t3G7+rCuU"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:51:14] [INFO] Fetching all Vedams from database
+[2025-09-01 12:51:14] [INFO] Incoming request: GET /api/sakhas
+{
+  timestamp: '2025-09-01T07:21:14.648Z',
+  method: 'GET',
+  url: '/api/sakhas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"171-R2TD53KrkNPPqA0I6SchBye0P8w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:51:14] [INFO] Fetching all Sakhas from database
+[2025-09-01 12:51:14] [INFO] Incoming request: GET /api/pathasalas
+{
+  timestamp: '2025-09-01T07:21:14.649Z',
+  method: 'GET',
+  url: '/api/pathasalas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1a13-CnXFPSqFp2N2HGzv4aPyoruL0Eo"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:51:14] [INFO] Fetching all Pathasalas from database
+[2025-09-01 12:51:14] [INFO] Found 4 Vedams
+[2025-09-01 12:51:14] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:51:14] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:51:14] [INFO] Found 11 Sakhas
+[2025-09-01 12:51:14] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:51:14] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:51:14] [INFO] Found 104 Pathasalas
+[2025-09-01 12:51:14] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:51:14] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:51:23] [INFO] Incoming request: GET /api/vedams
+{
+  timestamp: '2025-09-01T07:21:23.772Z',
+  method: 'GET',
+  url: '/api/vedams',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"9b-yNtAoDdf4mxq2ZerP3t3G7+rCuU"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:51:23] [INFO] Fetching all Vedams from database
+[2025-09-01 12:51:23] [INFO] Incoming request: GET /api/sakhas
+{
+  timestamp: '2025-09-01T07:21:23.773Z',
+  method: 'GET',
+  url: '/api/sakhas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"171-R2TD53KrkNPPqA0I6SchBye0P8w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:51:23] [INFO] Fetching all Sakhas from database
+[2025-09-01 12:51:23] [INFO] Incoming request: GET /api/pathasalas
+{
+  timestamp: '2025-09-01T07:21:23.775Z',
+  method: 'GET',
+  url: '/api/pathasalas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1a13-CnXFPSqFp2N2HGzv4aPyoruL0Eo"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:51:23] [INFO] Fetching all Pathasalas from database
+[2025-09-01 12:51:23] [INFO] Found 4 Vedams
+[2025-09-01 12:51:23] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:51:23] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:51:23] [INFO] Found 11 Sakhas
+[2025-09-01 12:51:23] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:51:23] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:51:23] [INFO] Found 104 Pathasalas
+[2025-09-01 12:51:23] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:51:23] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:51:56] [INFO] Incoming request: GET /api/vedams
+{
+  timestamp: '2025-09-01T07:21:56.517Z',
+  method: 'GET',
+  url: '/api/vedams',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"9b-yNtAoDdf4mxq2ZerP3t3G7+rCuU"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:51:56] [INFO] Fetching all Vedams from database
+[2025-09-01 12:51:56] [INFO] Incoming request: GET /api/sakhas
+{
+  timestamp: '2025-09-01T07:21:56.520Z',
+  method: 'GET',
+  url: '/api/sakhas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"171-R2TD53KrkNPPqA0I6SchBye0P8w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:51:56] [INFO] Fetching all Sakhas from database
+[2025-09-01 12:51:56] [INFO] Found 4 Vedams
+[2025-09-01 12:51:56] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:51:56] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:51:56] [INFO] Incoming request: GET /api/pathasalas
+{
+  timestamp: '2025-09-01T07:21:56.527Z',
+  method: 'GET',
+  url: '/api/pathasalas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1a13-CnXFPSqFp2N2HGzv4aPyoruL0Eo"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:51:56] [INFO] Fetching all Pathasalas from database
+[2025-09-01 12:51:56] [INFO] Found 11 Sakhas
+[2025-09-01 12:51:56] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:51:56] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:51:56] [INFO] Found 104 Pathasalas
+[2025-09-01 12:51:56] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:51:56] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:52:07] [INFO] Incoming request: GET /api/vedams
+{
+  timestamp: '2025-09-01T07:22:07.215Z',
+  method: 'GET',
+  url: '/api/vedams',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"9b-yNtAoDdf4mxq2ZerP3t3G7+rCuU"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:52:07] [INFO] Fetching all Vedams from database
+[2025-09-01 12:52:07] [INFO] Incoming request: GET /api/sakhas
+{
+  timestamp: '2025-09-01T07:22:07.219Z',
+  method: 'GET',
+  url: '/api/sakhas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"171-R2TD53KrkNPPqA0I6SchBye0P8w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:52:07] [INFO] Fetching all Sakhas from database
+[2025-09-01 12:52:07] [INFO] Found 4 Vedams
+[2025-09-01 12:52:07] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:52:07] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 12:52:07] [INFO] Incoming request: GET /api/pathasalas
+{
+  timestamp: '2025-09-01T07:22:07.222Z',
+  method: 'GET',
+  url: '/api/pathasalas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1a13-CnXFPSqFp2N2HGzv4aPyoruL0Eo"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:52:07] [INFO] Fetching all Pathasalas from database
+[2025-09-01 12:52:07] [INFO] Found 11 Sakhas
+[2025-09-01 12:52:07] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:52:07] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 12:52:07] [INFO] Found 104 Pathasalas
+[2025-09-01 12:52:07] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:52:07] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 12:56:24] [INFO] Incoming request: POST /api/students
+{
+  timestamp: '2025-09-01T07:26:24.726Z',
+  method: 'POST',
+  url: '/api/students',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'content-length': '424',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'content-type': 'application/json',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    origin: 'http://localhost:3000',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: {
+    name_english: 'pesapati Arun kumar sharma',
+    vidhyarthi_sankhya: '41',
+    sakha_id: '6',
+    gotram: 'koundinaiyasa',
+    sutram: 'apsathamba',
+    aadhar_number: '645758786757',
+    date_of_birth: '2-7-2003',
+    veda_id: '3',
+    pathasala_id: '6',
+    father_name: 'pesapati kanukar sharma',
+    guruvu_name: 'harihara ganapathi',
+    address: 'road no1, jublihils, hyderabad',
+    city: 'hyderabad',
+    state: 'telangana',
+    pincode: '5000067',
+    cell_no: '6478399568'
+  },
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:56:24] [INFO] Received student registration request:
+{
+  name_english: 'pesapati Arun kumar sharma',
+  vidhyarthi_sankhya: '41',
+  sakha_id: '6',
+  gotram: 'koundinaiyasa',
+  sutram: 'apsathamba',
+  aadhar_number: '645758786757',
+  date_of_birth: '2-7-2003',
+  veda_id: '3',
+  pathasala_id: '6',
+  father_name: 'pesapati kanukar sharma',
+  guruvu_name: 'harihara ganapathi',
+  address: 'road no1, jublihils, hyderabad',
+  city: 'hyderabad',
+  state: 'telangana',
+  pincode: '5000067',
+  cell_no: '6478399568'
+}
+[2025-09-01 12:56:24] [INFO] Checking for existing student with Vidhyarthi Sankhya: 41
+[2025-09-01 12:56:24] [ERROR] Error in registering student: vidhyarthiSankhya is not defined
+{
+  stack: 'ReferenceError: vidhyarthiSankhya is not defined\n' +
+    '    at C:\\softwares\\veda-form-project - v22\\server.js:2008:56\n' +
+    '    at Layer.handleRequest (C:\\softwares\\veda-form-project - v22\\node_modules\\router\\lib\\layer.js:152:17)\n' +
+    '    at next (C:\\softwares\\veda-form-project - v22\\node_modules\\router\\lib\\route.js:157:13)\n' +
+    '    at Route.dispatch (C:\\softwares\\veda-form-project - v22\\node_modules\\router\\lib\\route.js:117:3)\n' +
+    '    at handle (C:\\softwares\\veda-form-project - v22\\node_modules\\router\\index.js:435:11)\n' +
+    '    at Layer.handleRequest (C:\\softwares\\veda-form-project - v22\\node_modules\\router\\lib\\layer.js:152:17)\n' +
+    '    at C:\\softwares\\veda-form-project - v22\\node_modules\\router\\index.js:295:15\n' +
+    '    at processParams (C:\\softwares\\veda-form-project - v22\\node_modules\\router\\index.js:582:12)\n' +
+    '    at next (C:\\softwares\\veda-form-project - v22\\node_modules\\router\\index.js:291:5)\n' +
+    '    at responseLogger (C:\\softwares\\veda-form-project - v22\\logger.js:114:5)'
+}
+[2025-09-01 12:56:24] [ERROR] Error in unhandled error: vidhyarthiSankhya is not defined
+{
+  stack: 'ReferenceError: vidhyarthiSankhya is not defined\n' +
+    '    at C:\\softwares\\veda-form-project - v22\\server.js:2008:56\n' +
+    '    at Layer.handleRequest (C:\\softwares\\veda-form-project - v22\\node_modules\\router\\lib\\layer.js:152:17)\n' +
+    '    at next (C:\\softwares\\veda-form-project - v22\\node_modules\\router\\lib\\route.js:157:13)\n' +
+    '    at Route.dispatch (C:\\softwares\\veda-form-project - v22\\node_modules\\router\\lib\\route.js:117:3)\n' +
+    '    at handle (C:\\softwares\\veda-form-project - v22\\node_modules\\router\\index.js:435:11)\n' +
+    '    at Layer.handleRequest (C:\\softwares\\veda-form-project - v22\\node_modules\\router\\lib\\layer.js:152:17)\n' +
+    '    at C:\\softwares\\veda-form-project - v22\\node_modules\\router\\index.js:295:15\n' +
+    '    at processParams (C:\\softwares\\veda-form-project - v22\\node_modules\\router\\index.js:582:12)\n' +
+    '    at next (C:\\softwares\\veda-form-project - v22\\node_modules\\router\\index.js:291:5)\n' +
+    '    at responseLogger (C:\\softwares\\veda-form-project - v22\\logger.js:114:5)'
+}
+[2025-09-01 12:56:24] [ERROR] Unhandled error details:
+{
+  timestamp: '2025-09-01T07:26:24.731Z',
+  error: 'vidhyarthiSankhya is not defined',
+  stack: undefined,
+  request: {
+    method: 'POST',
+    url: '/api/students',
+    params: {},
+    query: [Object: null prototype] {},
+    body: {
+      name_english: 'pesapati Arun kumar sharma',
+      vidhyarthi_sankhya: '41',
+      sakha_id: '6',
+      gotram: 'koundinaiyasa',
+      sutram: 'apsathamba',
+      aadhar_number: '645758786757',
+      date_of_birth: '2-7-2003',
+      veda_id: '3',
+      pathasala_id: '6',
+      father_name: 'pesapati kanukar sharma',
+      guruvu_name: 'harihara ganapathi',
+      address: 'road no1, jublihils, hyderabad',
+      city: 'hyderabad',
+      state: 'telangana',
+      pincode: '5000067',
+      cell_no: '6478399568'
+    }
+  }
+}
+[2025-09-01 12:56:24] [INFO] Response: POST /api/students - Status: 500
+[2025-09-01 12:56:24] [INFO] Response: POST /api/students - Status: 500
+[2025-09-01 12:58:31] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-09-01T07:28:31.104Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1b-FtLjJbxHVBhmDbJiBOYfIXQAp/U"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 12:58:31] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-09-01 12:58:31] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-09-01 12:58:35] [INFO] Incoming request: GET /api/logs/2025-09-01?level=all&search=
+{
+  timestamp: '2025-09-01T07:28:35.108Z',
+  method: 'GET',
+  url: '/api/logs/2025-09-01?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"684-3n1nFMGyGL9cIrfrt6FbxjbQ8dc"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-09-01 12:58:35] [INFO] Response: GET /api/logs/2025-09-01?level=all&search= - Status: 200
+[2025-09-01 12:58:35] [INFO] Response: GET /api/logs/2025-09-01?level=all&search= - Status: 200
+[2025-09-01 12:58:38] [INFO] Incoming request: GET /api/logs/2025-09-01?level=ERROR&search=
+{
+  timestamp: '2025-09-01T07:28:38.363Z',
+  method: 'GET',
+  url: '/api/logs/2025-09-01?level=ERROR&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"2-l9Fw4VUO7kr8CvBlt4zaMCqXZ0w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'ERROR', search: '' },
+  params: {}
+}
+[2025-09-01 12:58:38] [INFO] Response: GET /api/logs/2025-09-01?level=ERROR&search= - Status: 200
+[2025-09-01 12:58:38] [INFO] Response: GET /api/logs/2025-09-01?level=ERROR&search= - Status: 200
+[2025-09-01 13:23:52] [INFO] Incoming request: GET /api/logs/2025-09-01?level=all&search=
+{
+  timestamp: '2025-09-01T07:53:52.557Z',
+  method: 'GET',
+  url: '/api/logs/2025-09-01?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"8820-ntvVuixR44Q09I7MflHFGqMgWBc"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-09-01 13:23:52] [INFO] Response: GET /api/logs/2025-09-01?level=all&search= - Status: 200
+[2025-09-01 13:23:52] [INFO] Response: GET /api/logs/2025-09-01?level=all&search= - Status: 200
+[2025-09-01 13:26:15] [INFO] Incoming request: GET /api/vedams
+{
+  timestamp: '2025-09-01T07:56:15.704Z',
+  method: 'GET',
+  url: '/api/vedams',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"9b-yNtAoDdf4mxq2ZerP3t3G7+rCuU"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 13:26:15] [INFO] Fetching all Vedams from database
+[2025-09-01 13:26:15] [INFO] Found 4 Vedams
+[2025-09-01 13:26:15] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 13:26:15] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 13:26:15] [INFO] Incoming request: GET /api/sakhas
+{
+  timestamp: '2025-09-01T07:56:15.711Z',
+  method: 'GET',
+  url: '/api/sakhas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"171-R2TD53KrkNPPqA0I6SchBye0P8w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 13:26:15] [INFO] Fetching all Sakhas from database
+[2025-09-01 13:26:15] [INFO] Incoming request: GET /api/pathasalas
+{
+  timestamp: '2025-09-01T07:56:15.712Z',
+  method: 'GET',
+  url: '/api/pathasalas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1a13-CnXFPSqFp2N2HGzv4aPyoruL0Eo"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 13:26:15] [INFO] Fetching all Pathasalas from database
+[2025-09-01 13:26:15] [INFO] Found 11 Sakhas
+[2025-09-01 13:26:15] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 13:26:15] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 13:26:15] [INFO] Found 104 Pathasalas
+[2025-09-01 13:26:15] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 13:26:15] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 14:22:18] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-09-01T08:52:18.233Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1b-FtLjJbxHVBhmDbJiBOYfIXQAp/U"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 14:22:18] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-09-01 14:22:18] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-09-01 14:22:21] [INFO] Incoming request: GET /api/logs/2025-09-01?level=ERROR&search=
+{
+  timestamp: '2025-09-01T08:52:21.578Z',
+  method: 'GET',
+  url: '/api/logs/2025-09-01?level=ERROR&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"154-46qjwMuCvJyQVlmNfAP31X3rt74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'ERROR', search: '' },
+  params: {}
+}
+[2025-09-01 14:22:21] [INFO] Response: GET /api/logs/2025-09-01?level=ERROR&search= - Status: 200
+[2025-09-01 14:22:21] [INFO] Response: GET /api/logs/2025-09-01?level=ERROR&search= - Status: 200
+[2025-09-01 14:28:00] [INFO] Incoming request: GET /api/vedams
+{
+  timestamp: '2025-09-01T08:58:00.527Z',
+  method: 'GET',
+  url: '/api/vedams',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"9b-yNtAoDdf4mxq2ZerP3t3G7+rCuU"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 14:28:00] [INFO] Fetching all Vedams from database
+[2025-09-01 14:28:00] [INFO] Incoming request: GET /api/sakhas
+{
+  timestamp: '2025-09-01T08:58:00.529Z',
+  method: 'GET',
+  url: '/api/sakhas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"171-R2TD53KrkNPPqA0I6SchBye0P8w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 14:28:00] [INFO] Fetching all Sakhas from database
+[2025-09-01 14:28:00] [INFO] Incoming request: GET /api/pathasalas
+{
+  timestamp: '2025-09-01T08:58:00.530Z',
+  method: 'GET',
+  url: '/api/pathasalas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1a13-CnXFPSqFp2N2HGzv4aPyoruL0Eo"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 14:28:00] [INFO] Fetching all Pathasalas from database
+[2025-09-01 14:28:00] [INFO] Found 4 Vedams
+[2025-09-01 14:28:00] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 14:28:00] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 14:28:00] [INFO] Found 11 Sakhas
+[2025-09-01 14:28:00] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 14:28:00] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 14:28:00] [INFO] Found 104 Pathasalas
+[2025-09-01 14:28:00] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 14:28:00] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 14:29:31] [INFO] Incoming request: POST /api/students
+{
+  timestamp: '2025-09-01T08:59:31.698Z',
+  method: 'POST',
+  url: '/api/students',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'content-length': '418',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'content-type': 'application/json',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    origin: 'http://localhost:3000',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: {
+    name_english: 'pesapati Arun kumar sharma',
+    vidhyarthi_sankhya: '41',
+    sakha_id: '6',
+    gotram: 'koundinaiyasa',
+    sutram: 'apsathamba',
+    aadhar_number: '645758786757',
+    date_of_birth: '',
+    veda_id: '3',
+    pathasala_id: '101',
+    father_name: 'pesapati kanukar sharma',
+    guruvu_name: 'harihara ganapathi',
+    address: 'road no-1,jublehills,hyderabad',
+    city: 'hyderabad',
+    state: 'telangana',
+    pincode: '5000067',
+    cell_no: '6478399568'
+  },
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 14:29:31] [INFO] Received student registration request:
+{
+  name_english: 'pesapati Arun kumar sharma',
+  vidhyarthi_sankhya: '41',
+  sakha_id: '6',
+  gotram: 'koundinaiyasa',
+  sutram: 'apsathamba',
+  aadhar_number: '645758786757',
+  date_of_birth: '',
+  veda_id: '3',
+  pathasala_id: '101',
+  father_name: 'pesapati kanukar sharma',
+  guruvu_name: 'harihara ganapathi',
+  address: 'road no-1,jublehills,hyderabad',
+  city: 'hyderabad',
+  state: 'telangana',
+  pincode: '5000067',
+  cell_no: '6478399568'
+}
+[2025-09-01 14:29:31] [INFO] Checking for existing student with Vidhyarthi Sankhya: 41
+[2025-09-01 14:29:31] [ERROR] Error in registering student: vidhyarthiSankhya is not defined
+{
+  stack: 'ReferenceError: vidhyarthiSankhya is not defined\n' +
+    '    at C:\\softwares\\veda-form-project - v22\\server.js:2008:56\n' +
+    '    at Layer.handleRequest (C:\\softwares\\veda-form-project - v22\\node_modules\\router\\lib\\layer.js:152:17)\n' +
+    '    at next (C:\\softwares\\veda-form-project - v22\\node_modules\\router\\lib\\route.js:157:13)\n' +
+    '    at Route.dispatch (C:\\softwares\\veda-form-project - v22\\node_modules\\router\\lib\\route.js:117:3)\n' +
+    '    at handle (C:\\softwares\\veda-form-project - v22\\node_modules\\router\\index.js:435:11)\n' +
+    '    at Layer.handleRequest (C:\\softwares\\veda-form-project - v22\\node_modules\\router\\lib\\layer.js:152:17)\n' +
+    '    at C:\\softwares\\veda-form-project - v22\\node_modules\\router\\index.js:295:15\n' +
+    '    at processParams (C:\\softwares\\veda-form-project - v22\\node_modules\\router\\index.js:582:12)\n' +
+    '    at next (C:\\softwares\\veda-form-project - v22\\node_modules\\router\\index.js:291:5)\n' +
+    '    at responseLogger (C:\\softwares\\veda-form-project - v22\\logger.js:114:5)'
+}
+[2025-09-01 14:29:31] [ERROR] Error in unhandled error: vidhyarthiSankhya is not defined
+{
+  stack: 'ReferenceError: vidhyarthiSankhya is not defined\n' +
+    '    at C:\\softwares\\veda-form-project - v22\\server.js:2008:56\n' +
+    '    at Layer.handleRequest (C:\\softwares\\veda-form-project - v22\\node_modules\\router\\lib\\layer.js:152:17)\n' +
+    '    at next (C:\\softwares\\veda-form-project - v22\\node_modules\\router\\lib\\route.js:157:13)\n' +
+    '    at Route.dispatch (C:\\softwares\\veda-form-project - v22\\node_modules\\router\\lib\\route.js:117:3)\n' +
+    '    at handle (C:\\softwares\\veda-form-project - v22\\node_modules\\router\\index.js:435:11)\n' +
+    '    at Layer.handleRequest (C:\\softwares\\veda-form-project - v22\\node_modules\\router\\lib\\layer.js:152:17)\n' +
+    '    at C:\\softwares\\veda-form-project - v22\\node_modules\\router\\index.js:295:15\n' +
+    '    at processParams (C:\\softwares\\veda-form-project - v22\\node_modules\\router\\index.js:582:12)\n' +
+    '    at next (C:\\softwares\\veda-form-project - v22\\node_modules\\router\\index.js:291:5)\n' +
+    '    at responseLogger (C:\\softwares\\veda-form-project - v22\\logger.js:114:5)'
+}
+[2025-09-01 14:29:31] [ERROR] Unhandled error details:
+{
+  timestamp: '2025-09-01T08:59:31.700Z',
+  error: 'vidhyarthiSankhya is not defined',
+  stack: undefined,
+  request: {
+    method: 'POST',
+    url: '/api/students',
+    params: {},
+    query: [Object: null prototype] {},
+    body: {
+      name_english: 'pesapati Arun kumar sharma',
+      vidhyarthi_sankhya: '41',
+      sakha_id: '6',
+      gotram: 'koundinaiyasa',
+      sutram: 'apsathamba',
+      aadhar_number: '645758786757',
+      date_of_birth: '',
+      veda_id: '3',
+      pathasala_id: '101',
+      father_name: 'pesapati kanukar sharma',
+      guruvu_name: 'harihara ganapathi',
+      address: 'road no-1,jublehills,hyderabad',
+      city: 'hyderabad',
+      state: 'telangana',
+      pincode: '5000067',
+      cell_no: '6478399568'
+    }
+  }
+}
+[2025-09-01 14:29:31] [INFO] Response: POST /api/students - Status: 500
+[2025-09-01 14:29:31] [INFO] Response: POST /api/students - Status: 500
+[2025-09-01 14:29:41] [INFO] Server running on http://localhost:3000
+[2025-09-01 14:29:41] [INFO] API Endpoints:
+[2025-09-01 14:29:41] [INFO] - GET    http://localhost:3000/api/vedams
+[2025-09-01 14:29:41] [INFO] - GET    http://localhost:3000/api/answer_sheets/:vedam
+[2025-09-01 14:29:41] [INFO] - GET    http://localhost:3000/api/events
+[2025-09-01 14:29:41] [INFO] - GET    http://localhost:3000/api/student/:vidhyarthiSankhya
+[2025-09-01 14:29:41] [INFO] - GET    http://localhost:3000/api/marks/grouped/:vidhyarthiSankhya
+[2025-09-01 14:29:41] [INFO] - GET    http://localhost:3000/api/student/marks-summary/:vidhyarthiSankhya
+[2025-09-01 14:29:41] [INFO] - PUT    http://localhost:3000/api/marks/:markId
+[2025-09-01 14:29:41] [INFO] - POST   http://localhost:3000/api/marks
+[2025-09-01 14:29:41] [INFO] - POST   http://localhost:3000/api/students
+[2025-09-01 14:29:47] [INFO] Incoming request: GET /api/vedams
+{
+  timestamp: '2025-09-01T08:59:47.842Z',
+  method: 'GET',
+  url: '/api/vedams',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"9b-yNtAoDdf4mxq2ZerP3t3G7+rCuU"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 14:29:47] [INFO] Fetching all Vedams from database
+[2025-09-01 14:29:47] [INFO] Incoming request: GET /api/sakhas
+{
+  timestamp: '2025-09-01T08:59:47.869Z',
+  method: 'GET',
+  url: '/api/sakhas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"171-R2TD53KrkNPPqA0I6SchBye0P8w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 14:29:47] [INFO] Fetching all Sakhas from database
+[2025-09-01 14:29:47] [INFO] Incoming request: GET /api/pathasalas
+{
+  timestamp: '2025-09-01T08:59:47.875Z',
+  method: 'GET',
+  url: '/api/pathasalas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1a13-CnXFPSqFp2N2HGzv4aPyoruL0Eo"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 14:29:47] [INFO] Fetching all Pathasalas from database
+[2025-09-01 14:29:47] [INFO] Found 11 Sakhas
+[2025-09-01 14:29:47] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 14:29:47] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 14:29:47] [INFO] Found 4 Vedams
+[2025-09-01 14:29:47] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 14:29:47] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 14:29:47] [INFO] Found 104 Pathasalas
+[2025-09-01 14:29:47] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 14:29:47] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 14:30:57] [INFO] Incoming request: POST /api/students
+{
+  timestamp: '2025-09-01T09:00:57.132Z',
+  method: 'POST',
+  url: '/api/students',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'content-length': '427',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'content-type': 'application/json',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    origin: 'http://localhost:3000',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: {
+    name_english: 'pesapati Arun kumar sharma',
+    vidhyarthi_sankhya: '42',
+    sakha_id: '5',
+    gotram: 'koundinaiyasa',
+    sutram: 'apsathamba',
+    aadhar_number: '645758786757',
+    date_of_birth: '2-7-2003',
+    veda_id: '3',
+    pathasala_id: '101',
+    father_name: 'pesapati kanukar sharma',
+    guruvu_name: 'harihara ganapathi',
+    address: 'reoad no-1, ameerpet, hyderabad',
+    city: 'hyderabad',
+    state: 'telangana',
+    pincode: '5000067',
+    cell_no: '6478399568'
+  },
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 14:30:57] [INFO] Received student registration request:
+{
+  name_english: 'pesapati Arun kumar sharma',
+  vidhyarthi_sankhya: '42',
+  sakha_id: '5',
+  gotram: 'koundinaiyasa',
+  sutram: 'apsathamba',
+  aadhar_number: '645758786757',
+  date_of_birth: '2-7-2003',
+  veda_id: '3',
+  pathasala_id: '101',
+  father_name: 'pesapati kanukar sharma',
+  guruvu_name: 'harihara ganapathi',
+  address: 'reoad no-1, ameerpet, hyderabad',
+  city: 'hyderabad',
+  state: 'telangana',
+  pincode: '5000067',
+  cell_no: '6478399568'
+}
+[2025-09-01 14:30:57] [INFO] Checking for existing student with Vidhyarthi Sankhya: 42
+[2025-09-01 14:30:57] [INFO] Inserting new student into database
+[2025-09-01 14:30:57] [ERROR] Error in registering student: Incorrect date value: '2-7-2003' for column 'date_of_birth' at row 1
+{
+  stack: "Error: Incorrect date value: '2-7-2003' for column 'date_of_birth' at row 1\n" +
+    '    at PromisePool.query (C:\\softwares\\veda-form-project - v22\\node_modules\\mysql2\\lib\\promise\\pool.js:36:22)\n' +
+    '    at pool.query (C:\\softwares\\veda-form-project - v22\\db.js:91:26)\n' +
+    '    at C:\\softwares\\veda-form-project - v22\\server.js:2136:35\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)',
+  message: "Incorrect date value: '2-7-2003' for column 'date_of_birth' at row 1",
+  code: 'ER_TRUNCATED_WRONG_VALUE',
+  errno: 1292,
+  sql: '\n' +
+    '            INSERT INTO students \n' +
+    '            (name_english, vidhyarthi_sankhya, sakha_id, gotram, sutram, aadhar_number, \n' +
+    '             date_of_birth, veda_id, pathasala_id, father_name, guruvu_name, address, \n' +
+    '             pincode, city, state, cell_no) \n' +
+    "            VALUES ('pesapati Arun kumar sharma', '42', '5', 'koundinaiyasa', 'apsathamba', '645758786757', '2-7-2003', '3', '101', 'pesapati kanukar sharma', 'harihara ganapathi', 'reoad no-1, ameerpet, hyderabad', '5000067', 'hyderabad', 'telangana', '6478399568')\n" +
+    '        ',
+  sqlState: '22007',
+  sqlMessage: "Incorrect date value: '2-7-2003' for column 'date_of_birth' at row 1"
+}
+[2025-09-01 14:30:57] [ERROR] Error in unhandled error: Incorrect date value: '2-7-2003' for column 'date_of_birth' at row 1
+{
+  stack: "Error: Incorrect date value: '2-7-2003' for column 'date_of_birth' at row 1\n" +
+    '    at PromisePool.query (C:\\softwares\\veda-form-project - v22\\node_modules\\mysql2\\lib\\promise\\pool.js:36:22)\n' +
+    '    at pool.query (C:\\softwares\\veda-form-project - v22\\db.js:91:26)\n' +
+    '    at C:\\softwares\\veda-form-project - v22\\server.js:2136:35\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)',
+  message: "Incorrect date value: '2-7-2003' for column 'date_of_birth' at row 1",
+  code: 'ER_TRUNCATED_WRONG_VALUE',
+  errno: 1292,
+  sql: '\n' +
+    '            INSERT INTO students \n' +
+    '            (name_english, vidhyarthi_sankhya, sakha_id, gotram, sutram, aadhar_number, \n' +
+    '             date_of_birth, veda_id, pathasala_id, father_name, guruvu_name, address, \n' +
+    '             pincode, city, state, cell_no) \n' +
+    "            VALUES ('pesapati Arun kumar sharma', '42', '5', 'koundinaiyasa', 'apsathamba', '645758786757', '2-7-2003', '3', '101', 'pesapati kanukar sharma', 'harihara ganapathi', 'reoad no-1, ameerpet, hyderabad', '5000067', 'hyderabad', 'telangana', '6478399568')\n" +
+    '        ',
+  sqlState: '22007',
+  sqlMessage: "Incorrect date value: '2-7-2003' for column 'date_of_birth' at row 1"
+}
+[2025-09-01 14:30:57] [ERROR] Unhandled error details:
+{
+  timestamp: '2025-09-01T09:00:57.140Z',
+  error: "Incorrect date value: '2-7-2003' for column 'date_of_birth' at row 1",
+  stack: undefined,
+  request: {
+    method: 'POST',
+    url: '/api/students',
+    params: {},
+    query: [Object: null prototype] {},
+    body: {
+      name_english: 'pesapati Arun kumar sharma',
+      vidhyarthi_sankhya: '42',
+      sakha_id: '5',
+      gotram: 'koundinaiyasa',
+      sutram: 'apsathamba',
+      aadhar_number: '645758786757',
+      date_of_birth: '2-7-2003',
+      veda_id: '3',
+      pathasala_id: '101',
+      father_name: 'pesapati kanukar sharma',
+      guruvu_name: 'harihara ganapathi',
+      address: 'reoad no-1, ameerpet, hyderabad',
+      city: 'hyderabad',
+      state: 'telangana',
+      pincode: '5000067',
+      cell_no: '6478399568'
+    }
+  }
+}
+[2025-09-01 14:30:57] [INFO] Response: POST /api/students - Status: 500
+[2025-09-01 14:30:57] [INFO] Response: POST /api/students - Status: 500
+[2025-09-01 14:31:28] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-09-01T09:01:28.701Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1b-FtLjJbxHVBhmDbJiBOYfIXQAp/U"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 14:31:28] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-09-01 14:31:28] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-09-01 14:31:34] [INFO] Incoming request: GET /api/logs/2025-09-01?level=all&search=
+{
+  timestamp: '2025-09-01T09:01:34.851Z',
+  method: 'GET',
+  url: '/api/logs/2025-09-01?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"8b26-AtrEQ+OKd/H9+1vNJ+ZJ8m7fhSo"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-09-01 14:31:34] [INFO] Response: GET /api/logs/2025-09-01?level=all&search= - Status: 200
+[2025-09-01 14:31:34] [INFO] Response: GET /api/logs/2025-09-01?level=all&search= - Status: 200
+[2025-09-01 14:31:37] [INFO] Incoming request: GET /api/logs/2025-09-01?level=ERROR&search=
+{
+  timestamp: '2025-09-01T09:01:37.147Z',
+  method: 'GET',
+  url: '/api/logs/2025-09-01?level=ERROR&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"154-46qjwMuCvJyQVlmNfAP31X3rt74"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'ERROR', search: '' },
+  params: {}
+}
+[2025-09-01 14:31:37] [INFO] Response: GET /api/logs/2025-09-01?level=ERROR&search= - Status: 200
+[2025-09-01 14:31:37] [INFO] Response: GET /api/logs/2025-09-01?level=ERROR&search= - Status: 200
+[2025-09-01 14:38:15] [INFO] Incoming request: GET /api/vedams
+{
+  timestamp: '2025-09-01T09:08:15.047Z',
+  method: 'GET',
+  url: '/api/vedams',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"9b-yNtAoDdf4mxq2ZerP3t3G7+rCuU"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 14:38:15] [INFO] Fetching all Vedams from database
+[2025-09-01 14:38:15] [INFO] Incoming request: GET /api/sakhas
+{
+  timestamp: '2025-09-01T09:08:15.050Z',
+  method: 'GET',
+  url: '/api/sakhas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"171-R2TD53KrkNPPqA0I6SchBye0P8w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 14:38:15] [INFO] Fetching all Sakhas from database
+[2025-09-01 14:38:15] [INFO] Incoming request: GET /api/pathasalas
+{
+  timestamp: '2025-09-01T09:08:15.051Z',
+  method: 'GET',
+  url: '/api/pathasalas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1a13-CnXFPSqFp2N2HGzv4aPyoruL0Eo"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 14:38:15] [INFO] Fetching all Pathasalas from database
+[2025-09-01 14:38:15] [INFO] Found 4 Vedams
+[2025-09-01 14:38:15] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 14:38:15] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 14:38:15] [INFO] Found 11 Sakhas
+[2025-09-01 14:38:15] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 14:38:15] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 14:38:15] [INFO] Found 104 Pathasalas
+[2025-09-01 14:38:15] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 14:38:15] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 14:38:37] [INFO] Incoming request: GET /api/vedams
+{
+  timestamp: '2025-09-01T09:08:37.252Z',
+  method: 'GET',
+  url: '/api/vedams',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"9b-yNtAoDdf4mxq2ZerP3t3G7+rCuU"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 14:38:37] [INFO] Fetching all Vedams from database
+[2025-09-01 14:38:37] [INFO] Found 4 Vedams
+[2025-09-01 14:38:37] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 14:38:37] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 14:38:37] [INFO] Incoming request: GET /api/sakhas
+{
+  timestamp: '2025-09-01T09:08:37.258Z',
+  method: 'GET',
+  url: '/api/sakhas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"171-R2TD53KrkNPPqA0I6SchBye0P8w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 14:38:37] [INFO] Fetching all Sakhas from database
+[2025-09-01 14:38:37] [INFO] Incoming request: GET /api/pathasalas
+{
+  timestamp: '2025-09-01T09:08:37.259Z',
+  method: 'GET',
+  url: '/api/pathasalas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1a13-CnXFPSqFp2N2HGzv4aPyoruL0Eo"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 14:38:37] [INFO] Fetching all Pathasalas from database
+[2025-09-01 14:38:37] [INFO] Found 11 Sakhas
+[2025-09-01 14:38:37] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 14:38:37] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 14:38:37] [INFO] Found 104 Pathasalas
+[2025-09-01 14:38:37] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 14:38:37] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 14:40:07] [INFO] Incoming request: POST /api/students
+{
+  timestamp: '2025-09-01T09:10:07.406Z',
+  method: 'POST',
+  url: '/api/students',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'content-length': '427',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'content-type': 'application/json',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    origin: 'http://localhost:3000',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: {
+    name_english: 'pesapati Arun kumar sharma',
+    vidhyarthi_sankhya: '42',
+    sakha_id: '6',
+    gotram: 'koundinaiyasa',
+    sutram: 'apsathamba',
+    aadhar_number: '645758786757',
+    date_of_birth: '2-7-2003',
+    veda_id: '3',
+    pathasala_id: '101',
+    father_name: 'pesapati kanukar sharma',
+    guruvu_name: 'harihara ganapathi',
+    address: 'jublehills, road no1, hyderabad',
+    city: 'hyderabad',
+    state: 'telangana',
+    pincode: '5000067',
+    cell_no: '6478399568'
+  },
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 14:40:07] [INFO] Received student registration request:
+{
+  name_english: 'pesapati Arun kumar sharma',
+  vidhyarthi_sankhya: '42',
+  sakha_id: '6',
+  gotram: 'koundinaiyasa',
+  sutram: 'apsathamba',
+  aadhar_number: '645758786757',
+  date_of_birth: '2-7-2003',
+  veda_id: '3',
+  pathasala_id: '101',
+  father_name: 'pesapati kanukar sharma',
+  guruvu_name: 'harihara ganapathi',
+  address: 'jublehills, road no1, hyderabad',
+  city: 'hyderabad',
+  state: 'telangana',
+  pincode: '5000067',
+  cell_no: '6478399568'
+}
+[2025-09-01 14:40:07] [INFO] Checking for existing student with Vidhyarthi Sankhya: 42
+[2025-09-01 14:40:07] [INFO] Inserting new student into database
+[2025-09-01 14:40:07] [ERROR] Error in registering student: Incorrect date value: '2-7-2003' for column 'date_of_birth' at row 1
+{
+  stack: "Error: Incorrect date value: '2-7-2003' for column 'date_of_birth' at row 1\n" +
+    '    at PromisePool.query (C:\\softwares\\veda-form-project - v22\\node_modules\\mysql2\\lib\\promise\\pool.js:36:22)\n' +
+    '    at pool.query (C:\\softwares\\veda-form-project - v22\\db.js:91:26)\n' +
+    '    at C:\\softwares\\veda-form-project - v22\\server.js:2136:35\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)',
+  message: "Incorrect date value: '2-7-2003' for column 'date_of_birth' at row 1",
+  code: 'ER_TRUNCATED_WRONG_VALUE',
+  errno: 1292,
+  sql: '\n' +
+    '            INSERT INTO students \n' +
+    '            (name_english, vidhyarthi_sankhya, sakha_id, gotram, sutram, aadhar_number, \n' +
+    '             date_of_birth, veda_id, pathasala_id, father_name, guruvu_name, address, \n' +
+    '             pincode, city, state, cell_no) \n' +
+    "            VALUES ('pesapati Arun kumar sharma', '42', '6', 'koundinaiyasa', 'apsathamba', '645758786757', '2-7-2003', '3', '101', 'pesapati kanukar sharma', 'harihara ganapathi', 'jublehills, road no1, hyderabad', '5000067', 'hyderabad', 'telangana', '6478399568')\n" +
+    '        ',
+  sqlState: '22007',
+  sqlMessage: "Incorrect date value: '2-7-2003' for column 'date_of_birth' at row 1"
+}
+[2025-09-01 14:40:07] [ERROR] Error in unhandled error: Incorrect date value: '2-7-2003' for column 'date_of_birth' at row 1
+{
+  stack: "Error: Incorrect date value: '2-7-2003' for column 'date_of_birth' at row 1\n" +
+    '    at PromisePool.query (C:\\softwares\\veda-form-project - v22\\node_modules\\mysql2\\lib\\promise\\pool.js:36:22)\n' +
+    '    at pool.query (C:\\softwares\\veda-form-project - v22\\db.js:91:26)\n' +
+    '    at C:\\softwares\\veda-form-project - v22\\server.js:2136:35\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)',
+  message: "Incorrect date value: '2-7-2003' for column 'date_of_birth' at row 1",
+  code: 'ER_TRUNCATED_WRONG_VALUE',
+  errno: 1292,
+  sql: '\n' +
+    '            INSERT INTO students \n' +
+    '            (name_english, vidhyarthi_sankhya, sakha_id, gotram, sutram, aadhar_number, \n' +
+    '             date_of_birth, veda_id, pathasala_id, father_name, guruvu_name, address, \n' +
+    '             pincode, city, state, cell_no) \n' +
+    "            VALUES ('pesapati Arun kumar sharma', '42', '6', 'koundinaiyasa', 'apsathamba', '645758786757', '2-7-2003', '3', '101', 'pesapati kanukar sharma', 'harihara ganapathi', 'jublehills, road no1, hyderabad', '5000067', 'hyderabad', 'telangana', '6478399568')\n" +
+    '        ',
+  sqlState: '22007',
+  sqlMessage: "Incorrect date value: '2-7-2003' for column 'date_of_birth' at row 1"
+}
+[2025-09-01 14:40:07] [ERROR] Unhandled error details:
+{
+  timestamp: '2025-09-01T09:10:07.410Z',
+  error: "Incorrect date value: '2-7-2003' for column 'date_of_birth' at row 1",
+  stack: undefined,
+  request: {
+    method: 'POST',
+    url: '/api/students',
+    params: {},
+    query: [Object: null prototype] {},
+    body: {
+      name_english: 'pesapati Arun kumar sharma',
+      vidhyarthi_sankhya: '42',
+      sakha_id: '6',
+      gotram: 'koundinaiyasa',
+      sutram: 'apsathamba',
+      aadhar_number: '645758786757',
+      date_of_birth: '2-7-2003',
+      veda_id: '3',
+      pathasala_id: '101',
+      father_name: 'pesapati kanukar sharma',
+      guruvu_name: 'harihara ganapathi',
+      address: 'jublehills, road no1, hyderabad',
+      city: 'hyderabad',
+      state: 'telangana',
+      pincode: '5000067',
+      cell_no: '6478399568'
+    }
+  }
+}
+[2025-09-01 14:40:07] [INFO] Response: POST /api/students - Status: 500
+[2025-09-01 14:40:07] [INFO] Response: POST /api/students - Status: 500
+[2025-09-01 14:40:17] [INFO] Incoming request: GET /api/logs/dates
+{
+  timestamp: '2025-09-01T09:10:17.261Z',
+  method: 'GET',
+  url: '/api/logs/dates',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1b-FtLjJbxHVBhmDbJiBOYfIXQAp/U"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 14:40:17] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-09-01 14:40:17] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-09-01 14:40:21] [INFO] Incoming request: GET /api/logs/2025-09-01?level=all&search=
+{
+  timestamp: '2025-09-01T09:10:21.136Z',
+  method: 'GET',
+  url: '/api/logs/2025-09-01?level=all&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"ae00-flNYO3uLGd6eQd/ZYVwGXrZMo84"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'all', search: '' },
+  params: {}
+}
+[2025-09-01 14:40:21] [INFO] Response: GET /api/logs/2025-09-01?level=all&search= - Status: 200
+[2025-09-01 14:40:21] [INFO] Response: GET /api/logs/2025-09-01?level=all&search= - Status: 200
+[2025-09-01 14:40:23] [INFO] Incoming request: GET /api/logs/2025-09-01?level=ERROR&search=
+{
+  timestamp: '2025-09-01T09:10:23.951Z',
+  method: 'GET',
+  url: '/api/logs/2025-09-01?level=ERROR&search=',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/view-logs.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"442-8nFkwKDYUqjpGTHHsjmd+6t37dY"'
+  },
+  body: undefined,
+  query: [Object: null prototype] { level: 'ERROR', search: '' },
+  params: {}
+}
+[2025-09-01 14:40:23] [INFO] Response: GET /api/logs/2025-09-01?level=ERROR&search= - Status: 200
+[2025-09-01 14:40:23] [INFO] Response: GET /api/logs/2025-09-01?level=ERROR&search= - Status: 200
+[2025-09-01 14:41:45] [INFO] Server running on http://localhost:3000
+[2025-09-01 14:41:45] [INFO] API Endpoints:
+[2025-09-01 14:41:45] [INFO] - GET    http://localhost:3000/api/vedams
+[2025-09-01 14:41:45] [INFO] - GET    http://localhost:3000/api/answer_sheets/:vedam
+[2025-09-01 14:41:45] [INFO] - GET    http://localhost:3000/api/events
+[2025-09-01 14:41:45] [INFO] - GET    http://localhost:3000/api/student/:vidhyarthiSankhya
+[2025-09-01 14:41:45] [INFO] - GET    http://localhost:3000/api/marks/grouped/:vidhyarthiSankhya
+[2025-09-01 14:41:45] [INFO] - GET    http://localhost:3000/api/student/marks-summary/:vidhyarthiSankhya
+[2025-09-01 14:41:45] [INFO] - PUT    http://localhost:3000/api/marks/:markId
+[2025-09-01 14:41:45] [INFO] - POST   http://localhost:3000/api/marks
+[2025-09-01 14:41:45] [INFO] - POST   http://localhost:3000/api/students
+[2025-09-01 14:41:50] [INFO] Incoming request: GET /api/vedams
+{
+  timestamp: '2025-09-01T09:11:50.975Z',
+  method: 'GET',
+  url: '/api/vedams',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"9b-yNtAoDdf4mxq2ZerP3t3G7+rCuU"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 14:41:50] [INFO] Fetching all Vedams from database
+[2025-09-01 14:41:50] [INFO] Incoming request: GET /api/sakhas
+{
+  timestamp: '2025-09-01T09:11:50.997Z',
+  method: 'GET',
+  url: '/api/sakhas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"171-R2TD53KrkNPPqA0I6SchBye0P8w"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 14:41:50] [INFO] Fetching all Sakhas from database
+[2025-09-01 14:41:51] [INFO] Incoming request: GET /api/pathasalas
+{
+  timestamp: '2025-09-01T09:11:51.002Z',
+  method: 'GET',
+  url: '/api/pathasalas',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    'if-none-match': 'W/"1a13-CnXFPSqFp2N2HGzv4aPyoruL0Eo"'
+  },
+  body: undefined,
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 14:41:51] [INFO] Fetching all Pathasalas from database
+[2025-09-01 14:41:51] [INFO] Found 104 Pathasalas
+[2025-09-01 14:41:51] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 14:41:51] [INFO] Response: GET /api/pathasalas - Status: 200
+[2025-09-01 14:41:51] [INFO] Found 4 Vedams
+[2025-09-01 14:41:51] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 14:41:51] [INFO] Response: GET /api/vedams - Status: 200
+[2025-09-01 14:41:51] [INFO] Found 11 Sakhas
+[2025-09-01 14:41:51] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 14:41:51] [INFO] Response: GET /api/sakhas - Status: 200
+[2025-09-01 14:42:22] [INFO] Incoming request: POST /api/students
+{
+  timestamp: '2025-09-01T09:12:22.217Z',
+  method: 'POST',
+  url: '/api/students',
+  headers: {
+    host: 'localhost:3000',
+    connection: 'keep-alive',
+    'content-length': '408',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+    'sec-ch-ua': '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    'content-type': 'application/json',
+    'sec-ch-ua-mobile': '?0',
+    accept: '*/*',
+    origin: 'http://localhost:3000',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:3000/register-student.html',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9'
+  },
+  body: {
+    name_english: 'pesapati Arun kumar sharma',
+    vidhyarthi_sankhya: '42',
+    sakha_id: '6',
+    gotram: 'koundinaiyasa',
+    sutram: 'apsathamba',
+    aadhar_number: '645758786757',
+    date_of_birth: '2-7-2003',
+    veda_id: '3',
+    pathasala_id: '1',
+    father_name: 'pesapati kanukar sharma',
+    guruvu_name: 'harihara ganapathi',
+    address: 'vsdg wgwr gwqs',
+    city: 'hyderabad',
+    state: 'telangana',
+    pincode: '5000067',
+    cell_no: '6478399568'
+  },
+  query: [Object: null prototype] {},
+  params: {}
+}
+[2025-09-01 14:42:22] [INFO] Received student registration request:
+{
+  name_english: 'pesapati Arun kumar sharma',
+  vidhyarthi_sankhya: '42',
+  sakha_id: '6',
+  gotram: 'koundinaiyasa',
+  sutram: 'apsathamba',
+  aadhar_number: '645758786757',
+  date_of_birth: '2-7-2003',
+  veda_id: '3',
+  pathasala_id: '1',
+  father_name: 'pesapati kanukar sharma',
+  guruvu_name: 'harihara ganapathi',
+  address: 'vsdg wgwr gwqs',
+  city: 'hyderabad',
+  state: 'telangana',
+  pincode: '5000067',
+  cell_no: '6478399568'
+}
+[2025-09-01 14:42:22] [INFO] Checking for existing student with Vidhyarthi Sankhya: 42
+[2025-09-01 14:42:22] [INFO] Inserting new student into database
+[2025-09-01 14:42:22] [INFO] Student registered successfully with ID: 165
+[2025-09-01 14:42:22] [INFO] Response: POST /api/students - Status: 200
+[2025-09-01 14:42:22] [INFO] Response: POST /api/students - Status: 200
+[2025-09-01 15:36:03] [INFO] Server running on http://localhost:3000
+[2025-09-01 15:36:03] [INFO] API Endpoints:
+[2025-09-01 15:36:03] [INFO] - GET    http://localhost:3000/api/vedams
+[2025-09-01 15:36:03] [INFO] - GET    http://localhost:3000/api/answer_sheets/:vedam
+[2025-09-01 15:36:03] [INFO] - GET    http://localhost:3000/api/events
+[2025-09-01 15:36:03] [INFO] - GET    http://localhost:3000/api/student/:vidhyarthiSankhya
+[2025-09-01 15:36:03] [INFO] - GET    http://localhost:3000/api/marks/grouped/:vidhyarthiSankhya
+[2025-09-01 15:36:03] [INFO] - GET    http://localhost:3000/api/student/marks-summary/:vidhyarthiSankhya
+[2025-09-01 15:36:03] [INFO] - PUT    http://localhost:3000/api/marks/:markId
+[2025-09-01 15:36:03] [INFO] - POST   http://localhost:3000/api/marks
+[2025-09-01 15:36:03] [INFO] - POST   http://localhost:3000/api/students
+[2025-09-01 15:39:29] [INFO] Fetching all events from database
+[2025-09-01 15:39:29] [INFO] Found 4 events
+[2025-09-01 15:39:29] [INFO] Response: GET /api/events - Status: 200
+[2025-09-01 15:39:29] [INFO] Response: GET /api/events - Status: 200
+[2025-09-01 15:39:32] [INFO] Fetching all events from database
+[2025-09-01 15:39:32] [INFO] Found 4 events
+[2025-09-01 15:39:32] [INFO] Response: GET /api/events - Status: 200
+[2025-09-01 15:39:32] [INFO] Response: GET /api/events - Status: 200
+[2025-09-01 15:42:15] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-09-01 15:42:15] [INFO] Response: GET /api/logs/dates - Status: 200
+[2025-09-01 15:42:15] [INFO] Response: GET /api/logs/students/list - Status: 200
+[2025-09-01 15:42:15] [INFO] Response: GET /api/logs/students/list - Status: 200
+[2025-09-01 15:42:18] [INFO] Response: GET /api/logs/2025-09-01?level=all - Status: 200
+[2025-09-01 15:42:18] [INFO] Response: GET /api/logs/2025-09-01?level=all - Status: 200
+[2025-09-01 17:29:43] [INFO] Server running on http://localhost:3000
+[2025-09-01 17:29:43] [INFO] API Endpoints:
+[2025-09-01 17:29:43] [INFO] - GET    http://localhost:3000/api/vedams
+[2025-09-01 17:29:43] [INFO] - GET    http://localhost:3000/api/answer_sheets/:vedam
+[2025-09-01 17:29:43] [INFO] - GET    http://localhost:3000/api/events
+[2025-09-01 17:29:43] [INFO] - GET    http://localhost:3000/api/student/:vidhyarthiSankhya
+[2025-09-01 17:29:43] [INFO] - GET    http://localhost:3000/api/marks/grouped/:vidhyarthiSankhya
+[2025-09-01 17:29:43] [INFO] - GET    http://localhost:3000/api/student/marks-summary/:vidhyarthiSankhya
+[2025-09-01 17:29:43] [INFO] - PUT    http://localhost:3000/api/marks/:markId
+[2025-09-01 17:29:43] [INFO] - POST   http://localhost:3000/api/marks
+[2025-09-01 17:29:43] [INFO] - POST   http://localhost:3000/api/students
+[2025-09-01 17:30:01] [INFO] Server running on http://localhost:3000
+[2025-09-01 17:30:01] [INFO] API Endpoints:
+[2025-09-01 17:30:01] [INFO] - GET    http://localhost:3000/api/vedams
+[2025-09-01 17:30:01] [INFO] - GET    http://localhost:3000/api/answer_sheets/:vedam
+[2025-09-01 17:30:01] [INFO] - GET    http://localhost:3000/api/events
+[2025-09-01 17:30:01] [INFO] - GET    http://localhost:3000/api/student/:vidhyarthiSankhya
+[2025-09-01 17:30:01] [INFO] - GET    http://localhost:3000/api/marks/grouped/:vidhyarthiSankhya
+[2025-09-01 17:30:01] [INFO] - GET    http://localhost:3000/api/student/marks-summary/:vidhyarthiSankhya
+[2025-09-01 17:30:01] [INFO] - PUT    http://localhost:3000/api/marks/:markId
+[2025-09-01 17:30:01] [INFO] - POST   http://localhost:3000/api/marks
+[2025-09-01 17:30:01] [INFO] - POST   http://localhost:3000/api/students

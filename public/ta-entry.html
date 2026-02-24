@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TA Entry</title>
+    <link rel="icon" type="image/png" href="notebook-pen.png">
+    <style>
+        /* Base styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: #f7fafc;
+            color: #2d3748;
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #2563eb;
+            color: white;
+            padding: 1rem;
+            border-radius: 0.375rem;
+            margin-bottom: 1rem;
+        }
+
+
+        /* Headings */
+        h1 {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        h2 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Form elements */
+        label {
+            display: block;
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: #374151;
+            margin-bottom: 0.25rem;
+        }
+
+        select,
+        input[type="number"] {
+            display: block;
+            width: 100%;
+            padding: 0.5rem;
+            border: 1px solid #d1d5db;
+            border-radius: 0.375rem;
+            font-size: 0.875rem;
+        }
+
+        select:focus,
+        input[type="number"]:focus {
+            outline: none;
+            border-color: #3b82f6;
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+        }
+
+        /* Buttons */
+        button {
+            padding: 0.5rem 1rem;
+            border: none;
+            border-radius: 0.375rem;
+            font-size: 0.875rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .btn-primary {
+            background-color: #3b82f6;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: #2563eb;
+        }
+
+        .btn-success {
+            background-color: #10b981;
+            color: white;
+        }
+
+        .btn-success:hover {
+            background-color: #059669;
+        }
+
+        .btn-danger {
+            background-color: #ef4444;
+            color: white;
+        }
+
+        .btn-danger:hover {
+            background-color: #dc2626;
+        }
+
+        /* Cards */
+        .card {
+            background-color: white;
+            padding: 1rem;
+            border-radius: 0.375rem;
+            box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+            margin-bottom: 1rem;
+        }
+
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+        }
+
+        th,
+        td {
+            border: 1px solid #e5e7eb;
+            padding: 0.5rem;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f9fafb;
+            font-weight: 600;
+        }
+
+        tr:hover {
+            background-color: #f9fafb;
+        }
+
+        /* Utility classes */
+        .hidden {
+            display: none;
+        }
+
+        .text-gray-500 {
+            color: #6b7280;
+        }
+
+        .text-red-600 {
+            color: #dc2626;
+        }
+
+        .text-green-600 {
+            color: #059669;
+        }
+
+        .mt-1 {
+            margin-top: 0.25rem;
+        }
+
+        .mt-2 {
+            margin-top: 0.5rem;
+        }
+
+        .mt-4 {
+            margin-top: 1rem;
+        }
+
+        .mb-2 {
+            margin-bottom: 0.5rem;
+        }
+
+        .mb-4 {
+            margin-bottom: 1rem;
+        }
+
+        .ml-2 {
+            margin-left: 0.5rem;
+        }
+
+        .bg-yellow-50 {
+            background-color: #fffbeb;
+        }
+
+        .border-yellow-300 {
+            border-color: #fcd34d;
+        }
+
+        .bg-gray-100 {
+            background-color: #f3f4f6;
+        }
+
+        .border-gray-300 {
+            border-color: #d1d5db;
+        }
+
+        .overflow-x-auto {
+            overflow-x: auto;
+        }
+
+        .min-w-full {
+            min-width: 100%;
+        }
+
+        .w-full {
+            width: 100%;
+        }
+
+        .p-1 {
+            padding: 0.25rem;
+        }
+
+        .rounded {
+            border-radius: 0.25rem;
+        }
+
+        /* Edit mode styles */
+        .edit-mode input:not([disabled]) {
+            border: 1px solid #000;
+            background-color: #fffbeb;
+            border-color: #fcd34d;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+
+            .container {
+                padding: 0.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- Navigation -->
+        <div class="tab-container">
+            <!-- Repeat tabs from index.html for consistency -->
+            <button class="tab-button" onclick="window.location.href='index.html'">Home</button>
+            <button class="tab-button" onclick="window.location.href='submit-marks.html'">Submit Marks</button>
+            <button class="tab-button" onclick="window.location.href='fetch-Student.html'">Fetch Student Data</button>
+            <button class="tab-button" onclick="window.location.href='patta-list.html'">Patta List Students</button>
+            <button class="tab-button" onclick="window.location.href='register-student.html'">Register Student</button>
+            <button class="tab-button" onclick="window.location.href='assign-students.html'">Assign Students</button>
+            <button class="tab-button active" onclick="window.location.href='admin-actions.html'">Admin Actions</button>
+            <button class="tab-button" onclick="window.location.href='view-logs.html'">View Logs</button>
+        </div>
+
+        <div class="home-header">
+        <h1>Admin Actions</h1>
+        <button onclick="window.location.href='ta-entry.html'">TA Amount</button>
+        <button onclick="window.location.href='aadara-entry.html'">Aadara Amount</button>
+    </div>
+
+        <!-- Main Content -->
+        <h1>Enter TA Amounts</h1>
+
+        <!-- Event Selection -->
+        <div class="mb-4">
+            <label for="event-select">Select Event:</label>
+            <select id="event-select" class="mt-1">
+                <option value="">Select Event</option>
+            </select>
+        </div>
+
+        <!-- Edit Mode Toggle -->
+        <div class="mb-4">
+            <button id="edit-mode-btn" class="btn-primary">Enable Edit Mode</button>
+            <div id="edit-controls" class="hidden mt-2">
+                <button id="save-btn" class="btn-success">Save All Changes</button>
+                <button id="cancel-btn" class="btn-danger ml-2">Cancel</button>
+            </div>
+        </div>
+
+        <!-- Existing TA Amounts (Pathashalas with non-null and non-zero TA) -->
+        <div class="mb-4">
+            <h2>Existing TA Amounts (Pathashalas)</h2>
+            <div id="ta-amounts" class="card">
+                <p class="text-gray-500">No records</p>
+            </div>
+        </div>
+
+        <!-- All Pathashalas (Editable, only null or 0 TA) -->
+        <div class="mb-4">
+            <h2>All Pathashalas</h2>
+            <button id="add-ta-to-all-btn" class="btn-primary mb-2">Add TA to All</button>
+            <div id="all-pathashalas" class="card">
+                <p class="text-gray-500">No records</p>
+            </div>
+        </div>
+
+        <!-- Other Students (Unassociated) -->
+        <div class="mb-4">
+            <h2>Other Students (No Pathashala Association)</h2>
+            <div id="other-students" class="card">
+                <p class="text-gray-500">No records</p>
+            </div>
+        </div>
+
+        <!-- Student TA Summary (Read-Only with PathashalaName) -->
+        <div class="mb-4">
+            <h2>Student TA Summary (Read-Only)</h2>
+            <div id="student-summary" class="card">
+                <p class="text-gray-500">No records</p>
+            </div>
+        </div>
+
+        <!-- Status Message -->
+        <div id="status-message" class="mt-4 hidden"></div>
+    </div>
+
+    <script>
+        // Your existing JavaScript code remains the same
+        let editMode = false;
+        let originalData = { taRecords: [], allPathashalas: [], studentRecords: [], studentSummary: [] };
+
+        // Populate event dropdown
+        async function loadEvents() {
+            try {
+                console.log('Loading events...');
+                const response = await fetch('/api/events');
+                if (!response.ok) throw new Error('Failed to fetch events');
+                const events = await response.json();
+                console.log('Events fetched:', events);
+                const select = document.getElementById('event-select');
+                select.innerHTML = '<option value="">Select Event</option>' +
+                    events.map(event => `<option value="${event.event_id}">${event.year} - ${event.location}</option>`).join('');
+                if (events.length > 0) {
+                    select.value = events[0].event_id;
+                    await loadTaData(events[0].event_id);
+                }
+            } catch (err) {
+                console.error('Error loading events:', err);
+                showStatusMessage('Failed to load events', 'error');
+            }
+        }
+
+        // Fetch and display TA data
+        async function loadTaData(eventId) {
+            if (!eventId || isNaN(eventId)) {
+                showStatusMessage('Please select a valid event', 'error');
+                clearContainers();
+                return;
+            }
+            try {
+                showStatusMessage('Loading TA data...', 'info');
+                const response = await fetch(`/api/ta/fetch?event_id=${eventId}`);
+                if (!response.ok) throw new Error('Failed to fetch TA data');
+                const data = await response.json();
+                console.log('Loaded TA data:', data);
+                originalData = JSON.parse(JSON.stringify(data));
+                renderTaData(data.taRecords);
+                renderAllPathashalas(data.allPathashalas);
+                renderOtherStudents(data.studentRecords);
+                renderStudentSummary(data.studentSummary);
+                showStatusMessage('TA data loaded successfully', 'success');
+            } catch (err) {
+                console.error('Error fetching TA data:', err);
+                showStatusMessage('Failed to load TA data: ' + err.message, 'error');
+                clearContainers();
+            }
+        }
+
+        // Render Existing TA Amounts (Pathashalas with non-null and non-zero TA)
+        function renderTaData(records) {
+            const taContainer = document.getElementById('ta-amounts');
+            taContainer.innerHTML = records.length === 0
+                ? '<p class="text-gray-500">No records</p>'
+                : `
+                    <div class="overflow-x-auto">
+                        <table class="min-w-full">
+                            <thead>
+                                <tr>
+                                    <th>Pathashala ID</th>
+                                    <th>Pathashala Name</th>
+                                    <th>TA Amount</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                ${records.map(record => `
+                                    <tr data-id="${record.id}" data-pathashala-id="${record.pathashala_id}" class="hover:bg-gray-50">
+                                        <td>${record.pathashala_id}</td>
+                                        <td>${record.pathashala_name}</td>
+                                        <td>
+                                            <input type="number" value="${record.ta_amount || ''}" 
+                                                   class="ta-amount w-full p-1 border rounded ${editMode ? 'bg-yellow-50 border-yellow-300' : 'bg-gray-100 border-gray-300'}" 
+                                                   ${editMode ? '' : 'disabled'}>
+                                        </td>
+                                        <td>${record.status || 'N/A'}</td>
+                                    </tr>
+                                `).join('')}
+                            </tbody>
+                        </table>
+                    </div>
+                `;
+        }
+
+        // Render All Pathashalas (Editable, only null or 0 TA)
+        function renderAllPathashalas(records) {
+            const allPathashalaContainer = document.getElementById('all-pathashalas');
+            allPathashalaContainer.innerHTML = records.length === 0
+                ? '<p class="text-gray-500">No records</p>'
+                : `
+                    <div class="overflow-x-auto">
+                        <table class="min-w-full">
+                            <thead>
+                                <tr>
+                                    <th>Pathashala ID</th>
+                                    <th>Pathashala Name</th>
+                                    <th>TA Amount</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                ${records.map(record => `
+                                    <tr data-id="${record.id}" data-pathashala-id="${record.pathashala_id}" class="hover:bg-gray-50">
+                                        <td>${record.pathashala_id}</td>
+                                        <td>${record.pathashala_name}</td>
+                                        <td>
+                                            <input type="number" value="${record.ta_amount || ''}" 
+                                                   class="ta-amount w-full p-1 border rounded ${editMode ? 'bg-yellow-50 border-yellow-300' : 'bg-gray-100 border-gray-300'}" 
+                                                   ${editMode ? '' : 'disabled'}>
+                                        </td>
+                                        <td>${record.status || 'N/A'}</td>
+                                    </tr>
+                                `).join('')}
+                            </tbody>
+                        </table>
+                    </div>
+                `;
+        }
+
+        // Render Other Students (Unassociated)
+        function renderOtherStudents(records) {
+            const studentContainer = document.getElementById('other-students');
+            studentContainer.innerHTML = records.length === 0
+                ? '<p class="text-gray-500">No unassociated students</p>'
+                : `
+                    <div class="overflow-x-auto">
+                        <table class="min-w-full">
+                            <thead>
+                                <tr>
+                                    <th>Student ID</th>
+                                    <th>Student Name</th>
+                                    <th>Pathashala Name</th>
+                                    <th>TA Amount</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                ${records.map(record => `
+                                    <tr data-pathashala-id="${record.pathashala_id || ''}" data-student-id="${record.student_id}" class="hover:bg-gray-50">
+                                        <td>${record.student_id}</td>
+                                        <td>${record.student_name || 'N/A'}</td>
+                                        <td>${record.pathashala_name}</td>
+                                        <td>
+                                            <input type="number" value="${record.ta_amount || ''}" 
+                                                   class="ta-amount w-full p-1 border rounded ${editMode ? 'bg-yellow-50 border-yellow-300' : 'bg-gray-100 border-gray-300'}" 
+                                                   ${editMode ? '' : 'disabled'}>
+                                        </td>
+                                        <td>${record.status || 'N/A'}</td>
+                                    </tr>
+                                `).join('')}
+                            </tbody>
+                        </table>
+                    </div>
+                `;
+        }
+
+        // Render read-only student TA summary with PathashalaName
+        function renderStudentSummary(students) {
+            const summaryContainer = document.getElementById('student-summary');
+            summaryContainer.innerHTML = students.length === 0
+                ? '<p class="text-gray-500">No student TA data available</p>'
+                : `
+                    <div class="overflow-x-auto">
+                        <table class="min-w-full">
+                            <thead>
+                                <tr>
+                                    <th>Student ID</th>
+                                    <th>Event ID</th>
+                                    <th>Student Name</th>
+                                    <th>Pathashala Name</th>
+                                    <th>TA Amount</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                ${students.map(s => `
+                                    <tr class="hover:bg-gray-50">
+                                        <td>${s.student_id}</td>
+                                        <td>${s.event_id}</td>
+                                        <td>${s.student_name || 'N/A'}</td>
+                                        <td>${s.pathashala_name || 'Not Available'}</td>
+                                        <td>${s.ta || ''}</td>
+                                        <td>${s.status}</td>
+                                    </tr>
+                                `).join('')}
+                            </tbody>
+                        </table>
+                    </div>
+                `;
+        }
+
+        // Toggle Edit Mode
+        document.getElementById('edit-mode-btn').addEventListener('click', () => {
+            editMode = !editMode;
+            document.getElementById('edit-mode-btn').textContent = editMode ? 'Disable Edit Mode' : 'Enable Edit Mode';
+            document.getElementById('edit-controls').classList.toggle('hidden', !editMode);
+            renderTaData(originalData.taRecords);
+            renderAllPathashalas(originalData.allPathashalas);
+            renderOtherStudents(originalData.studentRecords);
+        });
+
+        // Add TA to All button handler
+        document.getElementById('add-ta-to-all-btn').addEventListener('click', async () => {
+            const eventId = document.getElementById('event-select').value;
+            if (!eventId || isNaN(eventId)) {
+                showStatusMessage('Please select a valid event', 'error');
+                return;
+            }
+
+            // Get the currently selected Pathashala (e.g., from the first row of all-pathashalas if in context)
+            const allPathashalaRows = document.querySelectorAll('#all-pathashalas tbody tr');
+            if (allPathashalaRows.length === 0) {
+                showStatusMessage('No Pathashalas available to add TA', 'error');
+                return;
+            }
+            const firstRow = allPathashalaRows[0];
+            const pathashalaId = parseInt(firstRow.getAttribute('data-pathashala-id'));
+
+            try {
+                showStatusMessage('Adding TA to all students...', 'info');
+                const response = await fetch('/api/ta/add-to-all', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ event_id: eventId, pathashala_id: pathashalaId })
+                });
+                const result = await response.json();
+                if (result.success) {
+                    showStatusMessage(result.message, 'success');
+                    await loadTaData(eventId); // Refresh data to reflect updates
+                } else {
+                    throw new Error(result.error || 'Failed to add TA');
+                }
+            } catch (err) {
+                showStatusMessage(`Failed to add TA: ${err.message}`, 'error');
+            }
+        });
+
+        // Save changes
+        document.getElementById('save-btn').addEventListener('click', async () => {
+            const eventId = document.getElementById('event-select').value;
+            if (!eventId) {
+                showStatusMessage('Please select an event', 'error');
+                return;
+            }
+
+            const taEntries = [];
+            // Collect from Existing TA Amounts (Pathashalas)
+            const pathashalaRows = document.querySelectorAll('#ta-amounts tbody tr');
+            pathashalaRows.forEach(row => {
+                const pathashalaId = row.getAttribute('data-pathashala-id');
+                const input = row.querySelector('.ta-amount');
+                if (input) {
+                    taEntries.push({
+                        pathashala_id: parseInt(pathashalaId),
+                        student_id: null,
+                        ta_amount: parseFloat(input.value) || 0
+                    });
+                }
+            });
+            // Collect from All Pathashalas
+            const allPathashalaRows = document.querySelectorAll('#all-pathashalas tbody tr');
+            allPathashalaRows.forEach(row => {
+                const pathashalaId = row.getAttribute('data-pathashala-id');
+                const input = row.querySelector('.ta-amount');
+                if (input) {
+                    taEntries.push({
+                        pathashala_id: parseInt(pathashalaId),
+                        student_id: null,
+                        ta_amount: parseFloat(input.value) || 0
+                    });
+                }
+            });
+            // Collect from Other Students
+            const studentRows = document.querySelectorAll('#other-students tbody tr');
+            studentRows.forEach(row => {
+                const studentId = row.getAttribute('data-student-id');
+                const input = row.querySelector('.ta-amount');
+                if (input) {
+                    taEntries.push({
+                        pathashala_id: null,
+                        student_id: parseInt(studentId),
+                        ta_amount: parseFloat(input.value) || 0
+                    });
+                }
+            });
+
+            if (taEntries.length === 0) {
+                showStatusMessage('No data to save', 'error');
+                return;
+            }
+
+            try {
+                const response = await fetch('/api/ta/submit', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ event_id: eventId, ta_entries: taEntries })
+                });
+                const result = await response.json();
+                if (result.success) {
+                    showStatusMessage('TA amounts saved successfully', 'success');
+                    await loadTaData(eventId);
+                    editMode = false;
+                    document.getElementById('edit-mode-btn').textContent = 'Enable Edit Mode';
+                    document.getElementById('edit-controls').classList.add('hidden');
+                } else {
+                    throw new Error(result.error);
+                }
+            } catch (err) {
+                showStatusMessage('Failed to save TA amounts: ' + err.message, 'error');
+            }
+        });
+
+        // Cancel edits
+        document.getElementById('cancel-btn').addEventListener('click', () => {
+            editMode = false;
+            document.getElementById('edit-mode-btn').textContent = 'Enable Edit Mode';
+            document.getElementById('edit-controls').classList.add('hidden');
+            renderTaData(originalData.taRecords);
+            renderAllPathashalas(originalData.allPathashalas);
+            renderOtherStudents(originalData.studentRecords);
+        });
+
+        // Load data on event selection
+        document.getElementById('event-select').addEventListener('change', (e) => {
+            const eventId = e.target.value;
+            if (eventId) {
+                loadTaData(eventId);
+            } else {
+                clearContainers();
+                document.getElementById('status-message').classList.add('hidden');
+            }
+        });
+
+        // Utility functions
+        function showStatusMessage(message, type) {
+            const statusEl = document.getElementById('status-message');
+            statusEl.innerHTML = message;
+            statusEl.classList.remove('hidden', 'text-green-600', 'text-red-600');
+            statusEl.classList.add(type === 'error' ? 'text-red-600' : 'text-green-600');
+        }
+
+        function clearContainers() {
+            document.getElementById('ta-amounts').innerHTML = '<p class="text-gray-500">No records</p>';
+            document.getElementById('all-pathashalas').innerHTML = '<p class="text-gray-500">No records</p>';
+            document.getElementById('other-students').innerHTML = '<p class="text-gray-500">No records</p>';
+            document.getElementById('student-summary').innerHTML = '<p class="text-gray-500">No records</p>';
+        }
+
+        // Initialize
+        loadEvents();
+    </script>
+</body>
+
+</html>
